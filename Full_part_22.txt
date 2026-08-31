@@ -1,0 +1,2000 @@
+"Our eyes widen immediately, and we remain unmoving."
+PM "solemn" fadein 3.0
+"A deep but smooth voice makes its appearance right next to our ears, followed at the same moment by a cold, hard and thin object, pressed against my throat."
+"I dare not speak, or move, but my pupil has to turn towards my friend."
+"He has the same reaction as me, but his surprise turns quickly to anger and annoyance."
+un "He was pretty sneaky, impressive ambush."
+"You could make yourself useful and protect us."
+"A barrier for our necks would be nice, in case he tries anything."
+un "Sure, let a demon of destruction, lust and chaos use protection magic."
+un "I could kill him before he can react, if you want."
+"No, just make sure we don't die."
+un eyeroll"Fine, your death would definitely be an inconvenience to me."
+"Because he's touching us both, there is no way we can teleport away and be safe at the same time."
+"A spotted snout gets closer, from in between our heads, making it easier to see with the side of my eye."
+st "I apologize for the rude welcome, I just wanted to make sure not to startle you, so you don't immediately blink away."
+t "I'd say you startled us more this way than with a regular greeting."
+st "But it worked, didn't it?"
+st "You're still here."
+t "It's not like we have a choice."
+st "That is true, but I do."
+st "And now that both your lives are in my hands, and I can end them at any moment-"
+y bored"Very welcoming indeed."
+st "Will you promise not to run away when I let go?"
+st "It should be proof enough we don't want to bring you any harm, since there won't be a better opportunity than this to do so."
+t "Yeah yeah, we get it."
+"The cat lets go of my hand, with a little resistance on my part."
+stop music fadeout 3.0
+st "Thank you very much."
+scene forest22 with dissolve
+"The knives are removed, together with a small fur patch, cleanly cut by the blades."
+"The man takes a few steps back, as we both turn to face him."
+PL "celtic" volume 0.6
+show ragnar with longdissolve
+"My friend beside me is still clinging to his sour expression, he clearly didn't like being taken by surprise."
+PM "littlehappy2" fadein 3.0 volume 0.9
+st "I once again apologize for my threat, I hope you can find it in your hearts to forgive me."
+show ragnar bow with dissolve
+"He bows to us deeply."
+"To be fair, although my heart was racing when he first appeared, it's true that I don't feel even a tiny bit threatened, since what's deadlier around here than having a knife pressed against your neck?"
+show ragnar with dissolve
+"Not to mention he has a very calm, polite and even joyful attitude."
+"Ignoring his well defined muscles and size, I feel safe around him."
+show ragnar sad
+t "I don't think so."
+y angry"Don't antagonize him please!"
+st "That is a shame to hear."
+"He looks genuinely sad."
+show ragnar
+y awkward"I-I forgive you."
+"My response was automatic, but at least it made him light up a little."
+"Can't say the same about the cat's needle-like stare directed towards me."
+st "I know why you're here."
+y "You do?"
+t "Then you know we have problems to solve here."
+show ragnar sadsmile
+"He nods."
+if scam <= 0:
+"Unlike the other Nightfallen we fought before, this one has no mask, and speaks fluently."
+else:
+pass
+st "You must be the one that found Ki'vaathi."
+y confused"Ki- what?"
+show ragnar ec
+st "The dragon."
+t "SO HE IS A DRAGON!"
+y pf"Too loud."
+st "Why of course, what else could he be?"
+show ragnar bow with dissolve
+"He bows again."
+st "We are very thankful for the care you provided and your collaboration."
+show ragnar sadsmile with dissolve
+t "You LITERALLY stole him from me!"
+t "You kidnapped him!"
+t "Why?"
+st "Ki'vaathi is very important for our tribe, you see."
+st "We worship the dragons."
+st "Anything other than complete luxury is a sin."
+st "We wanted to provide that for him."
+st "I'm glad you had the same instincts of protecting him, despite your friend's denial of his nature."
+"He glances at me."
+st "After all, it's in our blood, brother."
+y confused"Brother?"
+t "Oh no, I'm not falling for this one again."
+t "We're here to take my friend home, and that's what we'll do."
+show ragnar surprised
+"He appears panicked."
+st "Please understand that we can not allow you to do that."
+st "The next time our parties go searching for him, I won't be able to convince them not to be violent."
+y angry"Why couldn't you just try to negotiate?"
+show ragnar sadsmile
+st "Do you believe that would have worked?"
+t "..."
+t "No."
+st "We have been expecting your arrival, so that we can explain the situation better."
+st "We do not wish to be enemies, but we do want Ki'vaathi to be safe, and fulfill his destiny."
+y "What... destiny?"
+show ragnar
+st "If you wish, we can talk more inside, my father, our Chief, would be happy to see you, both of you."
+t "Is it safe to just walk in?"
+st "Yes, after all, we made sure our guards and scouts know about you."
+st "Otherwise you would've gotten an arrow in the knees and dragged in the camp by force for questioning long ago."
+Y simple"Not a fan of that imagery."
+t "Lead the way then."
+y worried"W-wait we're actually going in?"
+t "He proved a point, we're not in any danger here."
+t "And I want to see my friend closer."
+st "Wonderful, follow me then."
+"He walks along the fence, looking back and waiting for us with a smile and nods of encouragement."
+scene forest20 with dissolve
+"We look at each other and follow."
+show ragnar with moveinleft
+st "I realize I didn't introduce myself yet."
+show ragnar bow with dissolve
+ra "My name is Ragnar, future Chief of the Nightgale tribe."
+ra "You can also call me by my adventurer's name, Bob."
+y simple"Totally different sounding names."
+show ragnar
+t "Why two of them?"
+y bored"And why Bob...?"
+ra "Names are precious to us, they are given only after finding our calling or individuality within our tribe."
+ra "Since I was away from my tribe before I got my name, I had to use a replacement."
+ra "Your kind doesn't take 'I haven't deserved my name yet' as a serious answer, so a very nice gentleman picked this one for me."
+ra "So what about you two?"
+y s"My name is Cody."
+ra "Pleased to meet you, Cody."
+show ragnar smug
+ra "And you? The one with the persistent frown?"
+ra "Let me guess, Athan?"
+t "What makes you guess that?"
+ra "As far as the history of your kind goes, that is a name that is associated with 'fury', and I thought your continuous anger might be part of you enough to get you that name."
+t "We don't choose names based on personality traits."
+show ragnar simple
+t "Maybe I appear angry because I'm being guided by my friend's kidnapper, towards the entrance of the camp full of my friend's kidnappers."
+t "Did you consider that in your naming philosophy?"
+ra "I... have not."
+ra "I'm sorry, may I ask your real name, in that case?"
+t "I'd rather keep that one for myself for now."
+show ragnar sadsmile
+ra "I understand, you must value names as much as we do."
+t "..."
+t "I guess."
+y pf"Why Bob though?"
+stop music fadeout 3.0
+scene gate with dissolve
+PL "celtic" volume 0.6
+ra "Here we are."
+"Two people, or... Nightfallen, stand atop two low towers on either side of the main gate, and give a signal for it to open as soon as they spot Ragnar."
+scene camp1 with longdissolve
+PM "celtic1" fadein 4.0 volume 0.3
+"As we step inside, I notice that this whole part of the camp is... very welcoming looking."
+"The tall fence is only visible behind me, and the rest is obscured either by trees, huts, or is simply too far away to see, giving the whole place a very open vibe."
+"Additionally, the other Nightfallen here either pay us no mind, as if they knew we'll come by, or even approach us happily."
+show cat21simple at center with moveinright
+show wild2 at left5 with moveinleft
+"They exchange some words with Ragnar, before extending their hands for a shake, which we both accept out of politeness."
+show wild2 at left2 with ease
+"Although hand shakes are not the only way they greet, apparently."
+show wild2 at left3 with ease
+hide cat21simple
+show cat21mad2 at center
+show cat21mad2 at right2 with move
+t "Hey, HEY!"
+show wild2 at center with ease
+t "Get your paw off my ass you perv, NO STOP!"
+hide cat21mad2
+show cat21mad3 at right2
+show cat21mad3 at right with move
+show wild2 at right2 with ease
+t "BOB, TELL YOUR CHILD STEALING WEIRDOS TO GET AWAY!"
+show ragnar angry at left2 with moveinleft
+ra "Zinvok, halgulda!"
+show wild2 at left5 with ease
+st "Ah, tula... meghima."
+ra "Forgive us."
+hide cat21mad3
+show cat21mad2 at right2
+show cat21mad2 at center with ease
+ra "I thought I told them to keep our usual traditions out of your way, but SOME didn't get the memo."
+"He squints his eyes at the handsy Nightfallen, which moves back, chuckling awkwardly."
+hide wild2 with moveoutleft
+show ragnar sadsmile at left2
+t "Yeah, ok, can I see my friend now?"
+ra "Ki'vaathi is right this way."
+scene camp1 with dissolve
+"Not much guidance is needed, since the flowery pillar was always in sight, we just want to keep close to Ragnar."
+"For safety reasons at first, but now, I'm just enjoying the view."
+"I never knew just how mesmerizing spots can be, and those hip and shoulder movements, paired with the tail swings, contoured muscles and big smile..."
+"I should try to snap out of it before I drool."
+"To be fair, I am in a camp full of sexy monsters that resemble people the most out of any species of Nightfallen out there, so can you blame my lust?"
+scene camp3 with dissolve
+show ragnar at right with moveinright
+show cat21bored at left with moveinleft
+ra "Here he is."
+show wyvern with dissolve
+ra "Don't get too close now, waking him up would be a big mistake."
+t "Yes, I know, unlike the smartass you sent to get him yesterday."
+show ragnar sadsmile at right
+ra "If it makes you feel better, he lost two fingers in the process."
+t "It does, just a little bit."
+hide cat21bored
+show cat20smile at left
+show cat20smile at left3 with ease
+"He gets about ten feet away from the little tent where the wyvern, or dragon, is sleeping, then sits down crisscrossed, watching attentively, not making a sound or movement."
+ra "I think he'll be at it for a while."
+y simple"Can you blame him?"
+hide ragnar sadsmile with moveoutright
+"He gestures for me to follow him, a little way off, and I do just that."
+"I presume it's just so we don't talk about him right in his ear's reach."
+scene camp1 with dissolve
+show ragnar sadsmile with moveinleft
+ra "I do feel bad about our approach, I really do."
+ra "But it's one of the things I just had to agree with my father about."
+ra "That your town's people like Nightfallen even less than the towns I've been in."
+ra "So we couldn't just knock on your door and ask for our deity back."
+y simple"How did it end up randomly in the woods anyway?"
+ra "Beats me, the egg was never in our possession, so I can't tell."
+ra "My father had a premonition about him, so he sent in scouts to retrieve him."
+show ragnar
+y confused"What kind of 'destiny' were you talking about earlier?"
+ra "It is said that each tribe of the Night will be led someday by a powerful dragon, that will make our lives easier and help us defeat any enemy threatening us."
+ra "At least that's what the Chief says."
+ra "He's been obsessed with the idea of protecting the tribe through whatever means necessary."
+y "You do know that dragons went extinct long ago, right?"
+ra "Isn't your kind worshiping hundreds of different deities you've never seen before and have no proof they ever existed?"
+y simple"..."
+y bored"Yes."
+y "I suppose at least dragons did exist once."
+ra "Exactly, so when there is a chance that the child of a God has been born, you can't take any risks."
+y "I doubt my friend will see it the same way."
+ra "But do you?"
+y simple"I... I think so."
+show ragnar ec
+ra "I'm glad you're reasonable."
+show cat20smile at left with moveinleft
+show ragnar ec at right with ease
+"Soon the cat joins us, with a new smile on his face, rivaling the one Ragnar has."
+show ragnar simple at right
+t "Alright, I'm done."
+y "Done with what?"
+t "Assessing the situation."
+t "Ki'vaathi, or whatever, looks fine."
+t "He's well fed, breathes normally, and doesn't seem to have any injuries."
+ra "Does that mean-"
+t "Yes, I give you permission to take care of him, under one condition."
+show ragnar ec at right
+ra "Anything!"
+t "I get to visit him whenever I want."
+ra "Of course!"
+y ec"Does that mean we're celebrating?"
+ra "Absolutely, we're holding a big feast today, and you two HAVE to be our guests of honor."
+show ragnar at right
+ra "Ah, I just knew you had to see it the right way."
+ra "After all, we're like kin, perhaps closer."
+hide cat20smile
+show cat20simple at left
+t "What does that mean?"
+show ragnar sadsmile at right
+ra "Of course, I forgot I'm the only one in our tribe you ever spoke to."
+ra "You, with the hidden name, you do not have parents, correct?"
+hide cat20simple
+show cat21simple at left
+t "I-"
+t "What?"
+t "Why do you ask, and why do you know that?"
+ra "In that case, let me present myself again."
+show ragnar ec at right
+ra "I am Ragnar, son of the Nightgale tribe's Chief, and your older step brother, nice to meet you."
+hide cat21simple
+show cat21weird at left
+"My jaw drops, which seemed like the appropriate response to that revelation, but a certain cat didn't think so."
+"He gives us both a weird, light smile."
+show ragnar simple at right
+t "That's pretty cool."
+y confused"I-is that it?"
+y "That's your reaction?"
+t "Yeah, I mean, it sounds awesome, that a tribe of Nightfallen took care of me when I was little, works well with my future hunter career's backstory."
+ra "I'm... a bit confused."
+y simple"You can say that twice."
+ra "Did you know all along?"
+hide cat21weird
+show cat21simple at left
+t "Not really."
+ra "Then how come you are not happier?"
+hide cat21simple
+show cat20simple at left
+t "Because I don't remember any of this."
+t "No offense, but I have no idea if you're telling the truth, it's not really something I can just take to heart from the start."
+t "My whole life started when Mister Mandrate found me, as far as I'm concerned."
+t "I wouldn't mind hearing more about this, but I'm only going to express my emotions once I know the argument I'm hearing has some weight to it."
+"He does have a point, I can't believe I just believed Ragnar's words immediately."
+"Not to call him a liar, but information needs to be verified."
+show ragnar at right
+ra "You've grown into a fine, and just man."
+ra "In that case, perhaps you should hear the story from someone that was here at the time, instead of your adventure seeking step brother."
+ra "My father resides in a large hut just further in."
+y surprised"Yes, we should go there right now."
+t "Actually, we're going to be late to our battle if we stay any longer."
+"I want to protest, but I don't want to push him further just to fill my own curiosity."
+ra "A battle you say?"
+ra "So you two are noble warriors as well?"
+y awkward"Uhm, something like that."
+ra "You can call upon us any time, we'd be happy to assist defeating any enemy of yours."
+y "We'll keep that in mind."
+ra "You will be back after, yes?"
+"I look at my friend before responding."
+hide cat20simple
+show cat20smile at left
+t "Yes."
+show ragnar ec at right
+ra "I'm happy to hear it, I can't wait to introduce you to everyone else."
+ra "They're dying to meet you, but I had to hold them off for our first meeting, they can be a bit much sometimes."
+ra "And Cody."
+y "Y-yes?"
+show ragnar ec at center with ease
+"He takes my hands in his, holding them tight and looking into my eyes."
+ra "Thank you, and good luck."
+"The warm and genuine smile is almost too much for me to handle."
+y blush"N-no problem, and thanks to you too."
+show ragnar ec at right with ease
+show ragnar at right
+hide cat20smile
+show cat20smug1 at left
+t "I should have enough information to teleport us back without having to fly."
+t "Come on lover boy."
+y "Bye Ragnar, see you later!"
+stop music fadeout 3.0
+PL "teleport"
+hide cat20smug1 with moveoutleft
+scene teleport
+"He snatches my hands away and a bright flash takes away my vision the next second."
+scene arena2 with llongdissolve
+"Then, the front gate of the arena comes into view."
+PM "outside" fadein 3.0 volume 0.3
+"Our departure was quick, and maybe even a bit rude, although I'll be honest when I say I can't help but breathe relieved to be back in society, at last."
+"The cat radiates dozens of emotions each second, ranging from happy, to angry, to sad, to exasperated."
+y simple"Hey..."
+y "I don't want to make a big deal out of nothing, or the other way around, but..."
+y worried"Are you ok?"
+y "You know you can rely on me."
+y "If you want to talk, or just vent, I'm here."
+show cat20sadsmile with dissolve
+t "It's alright."
+t "I appreciate you just being here."
+t "I admit, it was unexpected, and big news, some might say."
+t "But this isn't a telenovela, the story of my life won't be altered forever, because frankly, I don't really care that much about the past."
+t "I do want to know more, I'm just curious, that's why we're definitely going back."
+t "Other than that, as I said before, I don't want pity, not from you, not from myself, not from my possibly lost adoptive family."
+t "Besides, you can't take everything a Nightfallen says at face value."
+y "I understand."
+y s"And you know what?"
+y smug"I think you should write a book."
+hide cat20sadsmile
+show cat20confused
+t "A book?"
+y "Yeah, an autobiography, your life is proving to be WAY more interesting than I thought."
+y simple"At least compared to my city boy life, the most exciting thing that ever happened was my mom's divorce."
+hide cat20confused
+show cat20smug
+t "You don't give yourself enough credit."
+t "I bet the custody battle was an interesting season."
+y pf"Nah, it was done in one episode, my dad just kinda gave up from the start."
+hide cat20smug
+show cat20simple
+t "Ouch... well, speaking of battles."
+y ec"Yeah, it's time to demolish some first years, huh?"
+hide cat20simple
+show cat21smug
+t "I need an outlet."
+t "I'm almost sorry about how hard we'll beat them."
+stop music fadeout 2.0
+scene arena2 with longdissolve
+PM "fight" fadein 2.0 volume 0.2
+"As we walk inside, we're met with silence from the crowd, everyone is just too focused on the next battle announcement from Chelsie."
+"And who can blame them?"
+"The contestants are no other than Merina and Coal, teaming up against Oliver and Rose."
+y simple"Can anyone possibly win against Merina?"
+show cat20smile with moveinleft
+t "Dallan could, for sure."
+y "Then is anyone ever defeating Dallan?"
+t "Haima."
+t "It's kind of like a game of rock, paper, scissors between those three."
+t "Dallan beats Merina, Merina beats Haima and Haima beats Dallan."
+t "But right now, if Oliver has something up his sleeve, or if Merina can't bring herself to hurt him, then she might even lose."
+y s"Should we go register for a battle while they're at it?"
+t "Nah, I told Dallan yesterday to put us as the last pair."
+t "I told you I don't want to miss it."
+hide cat20smile
+show cat20simple
+t "Now, I wonder how Rose will protect herself from those ice attacks..."
+stop music fadeout 2.0
+y simple"I don't think we'll get to focus on that battle, unfortunately."
+t "Hmm? Why do you say tha-"
+t "oh..."
+"From between the crowd, two worried and angry figures rush towards us."
+hide cat20simple
+show cat21scared
+t "What are the chances those frowns are there because they missed us so much?"
+PM "littlehappy" fadein 3.0 volume 0.3
+show tiger20angry at left with moveinleft
+show wolf20angry3 at right with moveinright
+y awkward"Hey guys, how's it hanging?"
+a "Don't try to sway us with your friendly words, you sexy... spotted... dork."
+y simple"What?"
+hide cat21scared
+show cat20bored
+t "Why so moody this time?"
+t "Didn't get head in a while?"
+hide tiger20angry
+show tiger20iritated at left
+a "N-no...yes? Shut up."
+d "Tate, we have problems."
+y worried"What's wrong?"
+hide wolf20angry3
+show wolf20angry2 at right
+d "What's wrong is that you two are very late, everyone wants to see you participate because of what you managed to do at practice."
+t "So?"
+hide cat20bored
+show cat21bored
+t "Didn't you sign us up for last? You didn't forget, did you?"
+a "No, we didn't, but since you are last, you can't choose your opponents..."
+a "Since there is only one pair remaining as well, obviously."
+hide cat21bored
+show cat21smug
+t "That was never a problem for us."
+t "Who are the unfortunate suckers?"
+t "Me and Cody are going to demolish anyone!"
+hide tiger20iritated
+show tiger20bored at left
+hide wolf20angry2
+show wolf20bored at right
+a "..."
+d "..."
+stop music
+d "It's... me and Aiden."
+hide cat21smug
+show cat21simple
+y simple"..."
+t "..."
+t "What?"
+hide tiger20bored
+show tiger20angry at left with hpunch
+PL "wack"
+a "YOU'RE GONNA HAVE TO FIGHT US, IDIOTS!" with hpunch
+hide cat21simple
+show cat20bored
+t "Ok, geez we heard you the first time."
+y worried"W-why? Was there nobody else for you to choose from?"
+hide tiger20angry
+show tiger20bored at left
+hide wolf20bored
+show wolf20simple at right
+PM "guitar" fadein 3.0 volume 0.3
+d "We asked Chelsie to sign us up together to fight first years, so I can show them what defeat means, and teach them that there is always somebody stronger, but they shouldn't give up or feel discouraged to fight on!"
+a "I just wanted to beat the shit out of some first years."
+d "Every pair that was told they have to fight us forfeited before we even began!"
+d "And so we were left for last."
+y bored"And we are the last pair as well..."
+a "Yep."
+hide wolf20simple
+show wolf20sadsmile at right
+d "It's alright Cody, we understand if you want to give up."
+d "There is always next year."
+d "We didn't think everyone would just run away like that..."
+a "Yeah, let's just hope that next time we-"
+hide tiger20bored
+show tiger20simple at left
+hide wolf20sadsmile
+show wolf20simple at right
+hide cat20bored
+show cat20smug
+t "Hey hey hey hey hey!"
+t "Hey."
+t "You don't think we'll back away from a challenge, do you?"
+d "You-"
+d "You're not serious, right?"
+a "You know we won't hold back."
+y smug"We are not asking you to."
+d "Cody, you too?"
+"Their panicked news were a bit of a surprise, not gonna lie, but seeing the cat's confidence makes me think we won't get completely obliterated."
+"We do a one-armed hug and stand our ground with irrational smiles of poise in the face of danger."
+hide tiger20simple
+show tiger20iritated at left
+a "We're going in right after this battle ends, do you even have a plan?"
+y "Yeah, the plan is to win."
+t "Hell yeah!"
+hide wolf20simple
+show wolf20sadsmile at right
+d "I suppose Tate's blind optimism rubbed off on you as well, huh?"
+a "More like idiocy."
+t "Call it whatever you want, our magic is just as good as yours, if not better."
+hide wolf20sadsmile
+show wolf20 at right
+hide tiger20iritated
+show tiger20bored at left
+d "Speaking of, I meant to ask this before, but what are your powers, Cody?"
+a "We noticed electricity in your auditions, is it safe to assume you're an elementalist?"
+y ec"Well I-"
+hide cat20smug
+show cat20surprised with hpunch
+t "SHHH!"
+t "ShshshSHSHSHdhh!"
+"He grabs my muzzle with both hands and holds it tightly shut."
+t "Don't tell them!"
+t "That's the only advantage we have on them!"
+d "I mean, we could just ask Merina..."
+hide cat20surprised
+show cat20smug1
+t "Ha! Good luck!"
+t "She would not betray me like that."
+hide tiger20bored
+show tiger20smug at left
+a "Then I'll ask Oliver."
+a "He usually cracks if I ask him nicely while looking down at him."
+t "Merina would kill you if you intimidated Oliver again!"
+t "I know because I was there when she told you."
+hide tiger20smug
+show tiger20bored at left
+a "Damn it."
+hide wolf20
+show wolf20sadsmile at right
+d "Well then, guess you do have a good advantage after all."
+d "Good luck against...us."
+a "You'll need it."
+stop music fadeout 3.0
+scene arena2 with dissolve
+"For the first time, I don't have to be dragged along into a crazy plan, since I'm in sync with my battle partner on that matter."
+"It seems like we are both set on doing our best even if the odds are against us."
+"Meanwhile..."
+"Coal is trying desperately to protect himself from Rose's axe attacks, while Merina creates ice surfaces under Oliver's feet, making him slip and fall, but not attacking much."
+"I would've loved to see the end of this battle, but we need to talk tactics in a private place."
+scene lobby with longdissolve
+PM "catjazz" fadein 3.0 volume 0.3
+"The familiar cold air of the back rooms fills my lungs as we step inside, losing the two men among the crowd outside."
+"Soon, after making our way to a more secluded and inviting break room, the cat becomes dead weight behind me."
+"Then falls to the floor on his knees, turning his laughter into sobbing."
+y simple"What's wrong?"
+y worried"Why are you crying?"
+show cat21cry with moveinright
+t "Because neither of us will be virgins anymore after today!"
+y worried"W-why?"
+t "Because we're going to get FUCKED by those two!" with hpunch
+y blush2"Do you mean that literally oooor-"
+hide cat21cry
+show cat21mad with hpunch
+PL "wack"
+t "IN THE ASS!"
+hide cat21mad
+show cat20tired
+PL "wack"
+t "FUCKED SO HARD!"
+hide cat20tired
+show cat20tired2
+t "WE'LL BOTH BE SLOPPY CUM MESSES ON THE ARENA'S FLOOR!"
+y screamblush"I CAN'T TELL IF YOU'RE BEING LITERAL OR NOT!"
+y "YOU'RE SCARING ME!"
+"And exciting me..."
+hide cat20tired2
+show cat20tired
+t "Aiden will absolutely not have any mercy, at least not towards me."
+hide cat20tired
+show cat21mad with hpunch
+t "WHY DID YOU BRING ME INTO THIS?!"
+y angry"IT WAS YOUR IDEA!"
+y blushmad"AND ARE WE GETTING ACTUALLY FUCKED OR NOT?!"
+t "NO, WE'RE GETTING MURDERED!"
+y angry"THAT IS SO MUCH WORSE!"
+hide cat21mad
+show cat21mad2
+t "I KNOW!"
+y worried"So what's the plan?"
+hide cat21mad2
+show cat20bored
+t "Thankfully those four are not hurrying to end the battle, so we have a little time to discuss..."
+t "But I doubt there is much discussion to be made, we'll just have to accept a beating like the losers we are."
+t "Luck just isn't on my side these days."
+t "Unless you have some kind of ace up your sleeve?"
+t "'Recommended' student."
+"I do, in fact, have one, but a certain demon just refuses to tell me what the hell this ace even does."
+un "You didn't ask."
+"I DID, MULTIPLE TIMES!"
+un eyeroll"Well, you should've been clearer about your demands."
+"Can I know what it does NOW?"
+"It feels like a good time for an apogee, don't you think?"
+un bored"Here's the bottom line."
+un "It's pretty simple really, touching someone while having the medallion on your person will absorb magic from them and any item, spell or summon as well."
+un "You just have to think really hard about sucking them off while doing so."
+"Do you mean that-"
+un squint"No... I don't mean that literally, you fucking slut."
+un "The reason why I wanted you to have this, even though it is a precious gift given to me long ago, is because it is perfect for energy manipulation."
+un bored"AS you might know, your magic doesn't consume... well, magic, it feeds on energy, which can be hard to acquire on your own."
+un "This little item lets you not only have almost unlimited energy, but also weaken your enemies."
+un "While also having no suspicions cast upon you, since this should already be part of your power kit."
+"This is...awesome, actually, it might just be what we need."
+un suspicious"You're welcome, by the way."
+"I didn't say thank you."
+un squint"Ungrateful bitch."
+un "I do hope you get literally double penetrated out there."
+"Me too..."
+un surprised"What?"
+"What?"
+un bored"..."
+un squint"I'll be away for a while."
+y smug"I might just have something."
+hide cat20bored
+show cat20
+t "That's my partner!"
+t "Whatcha got?"
+t "A gun?"
+y confused "What? No."
+hide cat20
+show cat20simple
+y "How would I even get one of those?"
+t "Chelsie?"
+y bored"That...makes sense."
+y simple"But no."
+y s"You know I have energy manipulation as my ability, right?"
+t "Are you gonna nuke the arena?"
+y bored"No, I'll drain their magic."
+hide cat20simple
+show cat20
+t "Ooooh, that sounds useful."
+t "Those two do have a lot of magic."
+t "How will you do that?"
+y s"If I touch someone, I can suck- I mean, drain their magic, simple as that, which becomes energy for my manipulation ability."
+hide cat20
+show cat21smug
+t "And you kept an ability like THAT from me?"
+y sadsmile"I just didn't have an opportunity to use it, and I don't like showing off."
+t "Whatever, yeah, that will come in handy."
+hide cat21smug
+show cat20simple
+t "Let's think of other things..."
+show cat20simple at left with move
+"He starts pacing the room as I sit down on one of the soft, so very soft, couches."
+show cat20simple at right with move
+"After some thinking he becomes more and more irritated."
+show cat20simple at center with move
+show cat21mad2
+hide cat20simple
+t "How is that fair?!"
+T "Aiden can straight up take away my whole deal, by canceling my teleportation, and Dallan is immune to magic all together."
+y simple"Well what else can you do? Let's review it back."
+hide cat21mad2
+show cat21bored
+t "I can shoot teleportation balls, you saw them in practice against Merina, which are actually not canceled by Aiden's spell."
+t "But they're pretty hard to hit on an expecting target..."
+t "And Dallan is, again, immune to them."
+hide cat21bored
+show cat21smile1
+t "I also know how to fight pretty well, even if I might not look like it."
+t "Dallan taught me, actually."
+y "So you know his fighting style?"
+t "Pretty much."
+t "And you can electrocute people and drain magic."
+t "Alright, now who fights who?"
+t "Obviously it's a pair battle, but usually the norm is that you focus on one opponent, then the winner gangs up on the other."
+t "That's not always the case, but Dallan's and Aiden's styles are way too different for them to work together."
+y "I think the obvious choice is that you have to fight Dallan and I'll do Aiden."
+hide cat21smile1
+show cat20angry
+t "Why do I get the strongest one?"
+t "Shouldn't you fight Dallan, since there is a small chance that your draining ability might even work on him?"
+y simple"He might be the strongest and you're right, it might work, but Aiden will be less inclined to hurt me."
+hide cat20angry
+show cat21simple
+t "Oh."
+t "You're super right..."
+t "Our nurse can mend bones and even reattach limbs, so I don't want Aiden to get any funny ideas..."
+y simple"Yikes..."
+hide cat21simple
+show cat21smug
+t "Look at you, looking after me and caring about my well being."
+t "Set on being my third adoptive father?"
+y pf"I doubt you want that."
+y "You'll just have to hold your own against Dallan until I get to drain Aiden off, then we gang up on Dallan."
+hide cat21smug
+show cat20tired
+t "Doubt it's that easy."
+t "If only I could teleport...Aiden would be out in a heartbeat."
+if spell >=1:
+y smug"Actually, I have yet another, perhaps stronger ace in hand."
+hide cat20tired
+show cat20
+t "Ooooh, let's hear it."
+"It's my time to test this new spell for the first...well, technically second time."
+"I raise my hand and snap my fingers in his face, thinking really hard about Scribbles."
+PL "cancel"
+hide cat20
+show cat20surprised
+"The sound my fingers made had a loud, unnatural echo to it, as well as a little spark."
+"The cat recognized the spell immediately, shooting his ears up."
+t "I remember now! You used this on me yesterday! I still can't believe you know it too."
+hide cat20surprised
+show cat20simple
+t "Ah, right, energy manipulation...I believe canceling magic does fall in your category."
+t "But how would that help us?"
+t "You just made me not able to teleport."
+"Oh right, I never explained to him the second part of the spell."
+y "The funny part is that..."
+y ec"It works both ways."
+hide cat20simple
+show cat20smug1
+t "I'm listening..."
+"I spend the next minute or so explaining how the spell really works, the cat's smile growing wider and wider."
+hide cat20smug1
+show cat21simple
+t "I wonder who Aiden's anchor is... perhaps his dad? Or an ex?"
+t "In any case, we shouldn't use it inside the arena."
+y "Do you mean-"
+hide cat21simple
+show cat20smug
+t "Yep."
+"With one last grin and a perfect plan in hand, we're ready for our battle announcement."
+jump battleee
+else:
+scene lobby with dissolve
+y simple"Yeah..."
+un "Imagine if you had some kind of spell that lets you cancel teleportation cancellation spells."
+un "Wouldn't that be useful?"
+"There's nothing we can do about it when the battle starts any minute now."
+"There were only three teams remaining ahead of us, which gave us about fifteen minutes of talking."
+"In the meantime, we came up with the perfect plan."
+"Although what is a plan against what I can only describe as demigods...?"
+"Still, we'll do our best."
+jump battleee
+label battleee:
+stop music fadeout 3.0
+scene arena2 with longdissolve
+PM "crowdnoisee" fadein 3.0 volume 0.3
+"Chelsie's loud, excited voice can be heard throughout the arena, the backrooms, and perhaps even in the Wild Fur's camp we visited earlier."
+"That girl is loud, but it's understandable, since apparently the pair before us did a number on each other, with the winner being Coal."
+"No, not Coal and Merina, just Coal, since the fox and mouse couldn't bring themselves to hurt one another."
+"Rose put out a great fight, but in the end, magic won."
+"The crowd already started to stir again, anticipating the last battle."
+ch "WHAT AN INCREDIBLE FIGHT!"
+ch "IT WAS THE MOST CLIMATIC AND ALSO WHOLESOME FIGHT SO FAR!"
+ch "IT HAD ACTION, IT HAD DRAMA, IT HAD COMEDY, IT HAD LOVE, WHAT ELSE IS THERE TO WANT, OTHER THAN THE NEW XR-98 PROTOTYPE BATTLESUIT GLOVES, THAT WILL MAKE CUTTING DOWN NIGHTFALLEN A BREEZE, WHILE ALSO PROTECTING YOUR HANDS FROM ANYTHING, FOR ONLY 298.99, YOU CAN ALSO-"
+"The whole crowd groaned simultaneously upon hearing the ad break."
+"Not even in magic sex schools, can you take a break from the ads."
+PL "cheering"
+"Soon the excitement came back alongside the cheers, as Chelsie finally decided to get to the final battle of the day."
+ch "WITHOUT FURTHER ADO, I'M PROUD TO PRESENT TO YOU ALL, THE BEST, MOST HANDSOMEST, SMARTEST, SEXIEST, MOST TALENTED INDIVIDUAL OF THE DAY, DALLAN, LEADER OF THE DEFENDER'S SHARD!"
+PL "cheering"
+"If the crowd was loud before, now it goes completely wild."
+ch "ALONGSIDE HIS BATTLE PARTNER, AIDEN, VICE LEADER OF THE SLAYER'S SHARD!"
+PL "cheering"
+"Of course Aiden wouldn't get the same treatment as her best friend."
+ch "AGAINST OUR INFAMOUS TROUBLEMAKING FIRST YEARS-"
+"I'm already a troublemaker alongside him?"
+ch "UHMM..."
+ch "DARKSTAR?..."
+ch "OF THE SORCERY SHARD."
+t "YEEEEEEEEEEEEEEEES, SHE USED ONE OF MY TRIAL NAMES!"
+PL "cheering"
+ch "PARTNERED UP WITH HIS SHARDMATE AND FIRST YEAR, Cody!"
+"The people cheered for us two almost as hard as for Dallan and Aiden."
+un "Those must be pity cheers, they know you're about to die."
+scene arena with llongdissolve
+"We all jumped inside the arena as our names were being presented."
+"But something is wrong..."
+t "Why do they look so angry?"
+y worried"I don't know, and they're coming closer..."
+t "Was my new name that bad?"
+y simple"Yeah, but not bad enough to put a frown on Dallan's face."
+t "I think they're both looking at you, actually."
+y worried"W-what?"
+y "Why?"
+y "That can't be."
+PL "wack"
+scene arena with hpunch
+a "Cody!"
+PL "wack"
+scene arena with hpunch
+d "Cody!"
+y pf"Yep, somehow I pissed them off."
+show tiger20angry at left with moveinleft
+show wolf20angry2 at right with moveinright
+t "The bell didn't ring yet!"
+show cat21mad2 with moveinleft
+"The cat gets in front of me protectively, extending his arms to block their path."
+y awkward"Can I...help you?"
+a "WHY DIDN'T YOU TELL US?"
+y "Tell you what?"
+d "THAT YOU JOINED THE SORCERY SHARD!"
+hide wolf20angry2
+show wolf20sad at right
+hide cat21mad2
+show cat21simple
+"Dallan's face turns to disappointment, then sadness, while Aiden stays as red as ever."
+y worried"I'm sorry! I forgot."
+y "Didn't think it was a big deal."
+hide tiger20angry
+show tiger20bored at left
+a "And here I thought I still had a chance..."
+hide cat21simple
+show cat21bored
+t "A chance at what?"
+hide tiger20bored
+show tiger202 at left
+a "N-nothing, I mean-"
+a "Getting a recommended student in my shard, that's what I meant, of course."
+d "Now the Sorcery Shard has two..."
+hide tiger202
+show tiger20bored at left
+a "At least yours has one..."
+t "I knew you two would get butt-hurt if we told you, so we decided it's best to keep quiet."
+hide tiger20bored
+show tiger20iritated at left
+a "Should've known you'd try to keep him all to yourself."
+d "You didn't get scammed a second time, did you, Cody?"
+y bored"You don't give me enough credit..."
+hide tiger20iritated
+show tiger20bored at left
+hide wolf20sad
+show wolf20simple at right
+PL "bell"
+"Our arguing is cut short by the resounding ring of a bell."
+a "Looks like we'll solve the rest of this dispute with fists."
+hide cat21bored
+show cat20angry
+t "What dispute?!"
+t "You created a problem that never existed!"
+PM "fight" fadein 3.0 volume 0.5
+scene tarena1 with longdissolve
+"We split up, getting about fifty feet away from each other, facing the guys we agreed on."
+"As expected, the first thing Aiden does is snap his fingers, leaving my partner useless."
+t "Great."
+t "Time to fight a huge wolf with my bare hands."
+scene tarena11 with dissolve
+"Aiden looks pleasantly surprised to see me approach."
+a "I must admit, I really thought I'd have to fight Tate."
+a "He must really hate getting his powers erased so easily."
+a "Was revenge not on his mind?"
+y "Ha."
+y smug"I know we've only known each other for a couple of days, but I realized pretty fast that it's not wise to match him against you."
+a "True, Dallan can't bring himself to hurt people if he can help it."
+y "Can you?"
+a "..."
+a "Yes."
+scene tarena111 with dissolve
+"Dozens of bright daggers, made of light, appear around him, shooting at all at once."
+"Scribbles?"
+un "Yes, I remember the plan."
+scene tarena11
+show tarenadaggers
+hide tarenadaggers with moveoutleft
+"I dodge as many as I can, the ones I'm too slow for, Scribbles deflects in a subtle manner, some of them grazing and cutting my clothes."
+"It's safe to assume he's not messing around."
+a "You're very flexible."
+y "I get that a lot."
+y "I was the best in my Tango class."
+a "Then let's dance."
+y simple"W-wait I was joking."
+scene tarena11 with dissolve
+"He stops any long range attacks he was about to throw, and gestures for me to get closer, while doing an inviting tango pose."
+"He takes a quick look behind him, at the Headmaster, who watches us both like a predator, while Chelsie's focused on the other pair."
+"If he wants to engage in hand to hand combat, I will not say no."
+un "Unless you get fatal damage to the brain from a single punch, and fall limp before doing anything."
+"The pessimist king..."
+"The power dynamic in this battle is so one-sided, that nobody questions neither Aiden, nor me, when I follow his lead and approach with my own dance moves."
+"A funny move for a joke of a battle."
+scene tarena21 with dissolve
+"In the meantime..."
+d "Tate, you can't teleport."
+d "Why are you approaching me, instead of running away?"
+d "All I have to do is trap you in a cage and get you out of the arena."
+d "I don't even have to hurt you."
+t"'Victory is not always about winning the battle but having the courage to fight against all odds.'"
+d "You...you truly feel that way?"
+t "'Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength.'"
+d "I-I don't know what to say."
+d "I never knew you were so determined and honorable."
+t"'Never give up on something that you can't go a day without thinking about.'"
+d "Alright, I made up my mind."
+d "I'm going to fight you with dignity as well."
+d "People like to see others getting dominated in the arena, but I can't refuse your request for an honorarble defeat."
+"Our plan of softening Dallan with inspirational quotes from famous people worked."
+"This gives us yet another one percent chance towards victory."
+"About ninety six more to go..."
+"Dallan lets his shields down, everything except for his anti magic barrier, and gestures for the cat to come at him, with a wrestling move, not dance."
+d "Let's see if those fighting lessons I gave you paid off."
+"Without having to get a response from Dallan, I can safely assume that those lessons worked wonders."
+"The large, muscular wolf is finding it hard to get a grip on the small, lithe and agile cat, running circles around him and managing to score some very nice hits."
+"If that were me, or even Aiden, those kicks and claw strikes would hurt."
+"Unfortunately, It barely affects Dallan...his pelt is thick and the muscles are not just for show."
+"Their fight is another hint that we're in the midst of a losing battle, but hey, maybe we can still impress the Headmaster and entertain the crowd."
+scene tarena11 with dissolve
+"Back to my side..."
+"Unlike Dallan, this tiger did not agree to a non magical fight, but what he did decide on his own, is that he's going to toy with me as much as he can..."
+"I try to touch him or grab him, but he dodges like a phantom, literally."
+"Phasing through me or turning body parts into smoke whenever I come even close to contact."
+"His dance was not just a metaphor, grabbing my wrists and waist, twirling me around and even catching me before I fall and putting me back on my feet."
+"Is there also a dance where your partner grabs your ass with both hands and squeezes like a fresh batch of slime or bubble wrap?"
+"No? Yeah, that's what I thought."
+y hurt"Damn you..."
+a "What?"
+a "I didn't draw blood so far, you should be thankful."
+y "That's it!"
+"Scribbles, do the thing."
+un "On it."
+"The sand around me suddenly shoots up as I slam my foot in the ground."
+"The sand is moved by Scribbles' wind spell, but my foot slam should make it so, for the crowd, it appears like I did it."
+"The move takes Aiden by surprise, since in his eyes, I'm a lightning mage or something."
+scene tarena13 with dissolve
+"I then dash towards him through the sand, appearing in the tiger's face."
+scene tarena14 with dissolve
+"With yet another spell from Scribbles, I throw a mighty punch in his chest, making him fly and tumble out of the arena."
+"Of course, my happiness was short-lived, as his body turns to sand and a voice speaks from behind me."
+scene tarena15 with dissolve
+a "Good trick, my turn."
+y surprised"!"
+scene arenaa1 with longdissolve
+"He once again grabs my wrists, but this time, instead of a dance move, he holds both my arms above my head with one hand, then, to my surprise, falls over me."
+"Pinning my hands to the ground, light shackles sprouting from the sand holding them there."
+"He then gets on his knees and raises my feet in the air, so that there is basically no way for me to hurt him, not with hands, nor with feet."
+"I wonder if my partner had better luck than m-"
+scene arenaa2
+t "..."
+t "Hey..."
+y simple"Hey..."
+"The cat is being held just a couple of feet from me, in Dallan's arms, completely immobilized without a sweat."
+t "How did it happen?"
+y "Tango into sexual harassment..."
+y "You?"
+t "Inspirational quotes into bear grab..."
+scene arenaa3 with dissolve
+d "Sorry Tate, your fighting is actually really good, it's a shame you got paired up against someone that finds those moves more annoying than threatening."
+t "Were you impressed though?"
+d "Very, you put some nice spins on them."
+d "I did not see anyone do an uppercut from ABOVE me, wow."
+scene tatearena2 with dissolve
+scene CGc21
+scene tatearena2
+d "And, ermm, Aiden?"
+a "He was a bit of trouble for me as well."
+a "So I had to put him in jail."
+d "Yeah, but... do you have to hold him like that?"
+a "What do you mean?"
+a "I studied him closely both at auditions and while fighting, and concluded that all, or at least most of his powers come from his hands and feet, so I'm making sure he can't use them."
+scene tatearena4 with dissolve
+"The two guys look at him unimpressed, while I only now realized how awkward this stance really is."
+"Aiden's big hands are holding my thighs, or you could just say my ass, at this point, with the rest of his body standing above me, looking directly at it."
+d "Not cool Aiden."
+t "Can't you keep it in your pants for one battle?"
+a "I don't get it, what's wrong with what I'm doing?"
+d "Look at him, he's totally defenseless!"
+a "So is the cat!"
+t "At least Dallan doesn't look like he's going to take a bite out of my ass or stick some fingers in whenever he feels like it."
+t "Cody's pants are the only thing keeping your tongue from his hole."
+a "If Dallan took his dick out he could stick it in you in the blink of an eye!"
+d "*GASP*"
+d "I would NEVER do that to Tate, not without his consent!"
+a "AND I WOULD?!"
+t "Yeah."
+d "Most likely."
+y blush2"Please?"
+y awkward"I-I mean, how awful..."
+a "NO! I WOULD NOT!"
+"The crowd is cheering on, even though they can't hear our conversation, while the Headmaster continues watching."
+t "Prove it."
+a "What?"
+t "Let him go to prove you're not doing it just to get a look and feel of his sweet, juicy ass."
+y bored"Easy on the adjectives."
+d "Yeah, prove it."
+a "DALLAN!"
+d "What? I truly believe a less sexual pose could've been chosen."
+a "It's a trap!"
+a "Obviously they want us to let go, so they can continue fighting."
+a "As it stands now, they're going to lose as soon as the bell rings, in about four minutes."
+d "Oooohh."
+d "You're right, they are a mischievous pair."
+a "Yeah, no shit."
+t "Well, it was worth a try."
+y sadsmile"It's been a pleasure fighting alongside you, partner."
+t "Aye, same here, partner."
+if spell>=1:
+y "I guess the battle is over."
+y "Would you like to do the honor of ending it?"
+t "It would be my pleasure."
+a "What are you two talk-"
+PL "teleport"
+scene tatearena6
+"In the blink of an eye, the cat disappears with a flash of blue light from the wolf's grasp."
+"Reappears near Aiden, touches him, and teleports away again, taking him with."
+scene tatearena7 with dissolve
+"In less than a second, the tiger's feet went from being tucked away near me, to outside of the arena, while his kidnapper's feet are still inside."
+stop music fadeout 2.0
+"The cat then lets go, leaving the confused tiger to fall on his ass in the sand, out of the match."
+"The crowd was silent, I was silent, Dallan was still looking at his empty arms perplexed."
+"The cat wipes a dribble of sweat from his forehead and rearranges his hood, turning towards the announcement tower with a grin."
+ch "ERMMM..."
+ch "IT APPEARS THAT... THE SLAYER'S VICE LEADER USED AN ILLUSION SPELL TO TRICK HIS OPPONENTS INTO THINKING THEY WON!"
+ch "R-RIGHT?"
+ch "Dallan?"
+"Dallan looks again at the flabbergasted tiger, still laying in the sand, then looks at Chelsie and shakes his head."
+ch "N-NO?"
+ch "THEN, THE SCORE SO FAR IS ONE TO ZERO IN FAVOR OF... THE FIRST YEARS?"
+PM "fight" volume 0.5
+"Among the silence, one loud laugh echoes throughout the arena, a mature and deep laugh, coming from Chelsie's side."
+"The Headmaster enjoyed our half victory."
+PL "cheering"
+"Following his lead, the people start to applaud and cheer and laugh and scream."
+scene tarena3 with longdissolve
+d "But...how?"
+d "Aiden's spell never failed, for years and years."
+d "We always stopped you from teleporting whenever necessary, you couldn't possibly have been faking its effects all this time."
+y smug"*cough cough*"
+d "Cody?"
+y "Yeah, a little less known thing about me, I can get rid of that spell pretty easily."
+a "A cancellation spell can be nullified by another one of the same kind..."
+y "Yep."
+d "But, he didn't snap."
+y "No, but Aiden did."
+d "What?"
+t "I came into the arena with my teleportation already missing, so when Aiden snapped, I got it back."
+d "Then why not use it from the start?"
+t "It wouldn't work on you, and if I targeted Aiden, he would just replace his body with something else, I couldn't possibly touch him in time."
+d "So you gave us a false sense of victory, making him get flustered on top of that."
+t "Bingo."
+y "We knew he'll try something lewd against me, even if not on purpose."
+d "That's all fun and all, but what was the point?" with longdissolve
+t "W-what do you mean?"
+d "You will not win against me, so your efforts still remain meaningless."
+d "Except now, I'll have to be a bit more serious."
+"The cat rejoins me, to get ready for this one vs two."
+scene tarena4 with dissolve
+"Dallan takes off his jacket, revealing muscles I didn't know people could develop, and his pelt growing thicker."
+"He takes the bandanna he always carries around his waist, and ties it around his eyes."
+un "So that's not just a fashion item."
+y simple"Uhm, what is he doing?"
+t "As far as I know, it makes all his senses incredibly sharp."
+t "Whatever it does, I know there is no way to win a one on one fight against him in that state."
+y smug"Good thing we're a team then."
+t "Are you sure you can handle it?"
+y determined"Yes, if he catches you, then it's game over, I can easily get out."
+"I hope."
+t "Alright, win, so that we can brag about winning to those Wild Furs."
+y smug"Oh, we will, even if it will be dirty."
+scene tarena5 with dissolve
+"With these final good lucks and Dallan's finished transformation, the cat runs on the other side of the arena, where he'll be safe, waiting his turn."
+d "Are you sure you don't need help, Cody?"
+y determined"His magic doesn't work on you, so for now, it's better he stays there."
+d "I'm guessing he'll just teleport away if I try to go for him."
+y "Precisely."
+d "Then I'm sorry, I have to end this quickly."
+scene tarena6 with hpunch
+"He extends his hand towards me, then my vision becomes a translucent gold color, as I'm being trapped in a box."
+y "Yeah, I expected this."
+y "Let's see how this will work."
+"The box starts moving rapidly towards the edge of the arena, so I touch two of the cube's sides, and think about sucking it off more than I ever fantasized about anybody."
+scene tarena5 with dissolve
+"To my surprise, it takes less than a second for the walls to crack and shatter, letting me jump right out, before my body leaves the arena."
+"Dallan looks impressed, stunned, shocked, amazed."
+d "I didn't know you could do that."
+d "Haima's been the only one who ever shattered my barriers that easily."
+d "No wonder you're a recommended student."
+scene tarena6 with dissolve
+pause 0.5
+scene tarena5 with dissolve
+pause 0.5
+scene tarena6 with dissolve
+pause 0.5
+scene tarena5 with dissolve
+"He tries to repeat the move twice more, but I get out even quicker with each attempt."
+"The original plan was that my friend will teleport me on top of Dallan as many times as it takes, until I get to touch him enough to break his barrier."
+"But a particular demon had another idea, so we can conserve the cat's energy."
+un "Now, after absorbing his spells, try to use your own energy powers."
+"I do as he says, channeling energy into my feet, alongside some more speed enchantments."
+"Meanwhile, Dallan switches his tactics, hitting me from below, from the side, from above, from everywhere with magic shields that disappear as fast as they appear, not letting me touch them."
+scene tarena7 with dissolve
+y hurt"Ow- who knew that-OUCH-shields can hurt-FUCK-that much!?"
+"I dodge as many as I can and the rest, I either try to outrun or ignore."
+"Easier said than done."
+"Each strike, a new bruise, each step forward means heavier, more desperate attacks from Dallan."
+"Until my advances are stopped completely, in favor of defending the numerous attacks."
+un eyeroll"This just goes to show that no amount of magical powers would even make you win."
+un "At least you looked less pathetic than you would've looked otherwise."
+y "I-am-not-done-yet."
+"A shield sweeps my legs while others hit me from the side."
+"Before realizing the continuous blows managed to push me, step by step towards the edge of the arena again."
+"Despite everything, this wolf still doesn't want to hurt me more than he has to."
+"If I were a Nightfallen, one of those shields would've smashed my head into little pieces a long time ago."
+"This is not how this was supposed to go."
+"The plan was that he'd stop attacking after a while."
+un bored"You showed off too much, now he considers you worthy."
+"Damn it."
+"I watched Dallan from a distance, he took a couple of steps back, removing any progress I made running until now."
+"His face beneath the eye cover shows...no emotions."
+"He's not enjoying this, he's not regretting this, he's just doing it because this is expected of him."
+"Just a determined face..."
+"A face, that is now..."
+scene tarena8 with dissolve
+"Two inches from my muzzle?"
+d "!"
+y smug"Got you."
+"I grab onto him with all my grip strength, enchanting my ability to do so as well. I am NOT letting this opportunity slip, as I rotate my body so I'm attached to his back."
+d "How did you-"
+"I start sucking him off, real hard."
+"One." with dissolve
+"That is not how I should've expressed that thought."
+"I can't be certain, but I believe my cat partner decided to ignore our plan, and shoot a teleportation ball towards me."
+un "Yes, you were just about to leave the arena, so he saved your ass."
+"The reason why I never wanted something like that, was because Dallan would've blocked the spell."
+"Two." with dissolve
+"Fortunately, he was too busy making sure not to accidentally kill me or let me go, so there wasn't time to focus on anyone else."
+"The wolf struggles to reach me, although I'm not as agile as my friend, I'm still small and flexible, so that is proving difficult for him."
+"Three." with dissolve
+"More shields, turned projectiles hit me from all sides, but I take advantage of Dallan's pacifistic nature once again, confident I'll be alright."
+"Four." with dissolve
+"At last, Dallan decides to take the most effective, but dangerous counter measure he has, which he should've used from the start."
+"That is, falling over me."
+"I can see my life flash before my eyes as this mountain of a man topples over, as I brace for impact."
+"I served as a good sacrificial pawn."
+scene black with dissolve
+"Five." with longdissolve
+scene tarena9 with hpunch
+"The barrier protecting him from all magic is now broken."
+"Goodbye, cruel world, at least I won against a leader, yes, he only used about twenty percent of his power, but still."
+un "So dramatic for no reason."
+stop music fadeout 2.0
+scene black with dissolve
+"I close my eyes in my last moments."
+scene arena with longdissolve
+show cat20sadsmile with dissolve
+"Then open them, with the most handsome, smiling angel looking down on me."
+PL "button"
+y hurt2"Huh?"
+PL "button"
+t "Look."
+PL "button"
+"I lay in my friend's arms, as he points towards our second opponent, sitting on his ass right next to the tiger that still hasn't recovered from the shock."
+PL "button"
+d "My..."
+PL "button"
+d "My barrier...was destroyed?"
+PL "button"
+d "But..."
+PL "button"
+d "But no..."
+PL "button"
+y surprised"Don't tell me-"
+PL "button"
+t "We won, yes."
+PL "button"
+"He helps me up by one shoulder, the shield strikes proving to have done a lot more damage than I thought, but I manage to stand with his help."
+PL "button"
+t "*Cough Cough*"
+PL "button"
+t "In case the audience didn't catch up yet..."
+PL "button"
+"He raises a fist in the air."
+PL "button"
+hide cat20sadsmile
+show cat20ec with vpunch
+t "WE WON, BITCHEEEEEEES!"
+PL "button"
+"The dead silent crowd keeps quiet for at least a couple more seconds."
+PL "button"
+ch "..."
+PL "button"
+ch "WELL?"
+PL "button"
+ch "YOU HEARD THE CAT!"
+PL "button"
+ch "THEY WON, BITCHEEEEEEEES!!!"
+PM "cheering"
+hide cat20ec
+show cat20smile
+"Among the loud crowd, the Headmaster's full on belly laughter can be heard clearly."
+y smug"Do you still think you're an unlucky person?"
+hide cat20smile
+show cat20ec
+t "Yes, because now I know for sure, all my luck was exhausted the day I met you."
+hide cat20ec with moveoutright
+"He jumps to hug me, big mistake considering my sorry state."
+"But that did not matter, nothing can ruin this moment for us."
+scene arena2 with dissolve
+show cat20smile with dissolve
+stop music fadeout 3.0
+PM "happy20" fadein 3.0
+"We walk back in the crowd, being congratulated by dozens of strangers, some asking how we did it, others asking how we got so good so quickly."
+"One answer."
+"The power of friendship and teamwork!"
+"No, it is not childish or cliché, since this time, our bond and teamwork really did do the dream work."
+"The groups of strangers are being pushed aside by our friends."
+show roseec at right with moveinright
+show coalec at left with moveinleft
+"Rose and Coal are the first ones to appear like rockets, telling us how amazing we are and how cool we looked, before running off to whatever business they had to attend to."
+hide roseec with moveoutright
+hide coalec with moveoutleft
+show merina20ex at right with moveinright
+show ollie2ex at left with moveinleft
+"Merina and Oliver were next, the fox was a little too excited that we beat Aiden, specifically, while the mouse used all his strength to congratulate us with all the anxiety inside him."
+hide merina20ex with moveoutright
+hide ollie2ex with moveoutleft
+"All this time, Chelsie is busy closing out the battles, while her announcement partner makes his way towards us."
+hide cat20smile
+show cat21smile
+show headmaster20smile1 at right with moveinright
+"Unlike the first two days here, surprisingly, his presence does not intimidate either of us anymore."
+h "What a performance."
+h "Winning against a leader and a vice leader as first years."
+h "Shouldn't be too surprised, since you did make a point about managing the impossible with that list."
+t "Why thank you, sir."
+y sadsmile"To be fair, I'm pretty sure Dallan didn't go all out, not even close."
+h "I do not doubt that."
+h "I'm new around here as well, but I know that man's talent."
+hide cat21smile
+show cat21smug
+t "I bet you feel really stupid trying to give me detention, huh?"
+y angry"Shutupyouidiot!"
+hide headmaster20smile1
+show headmaster20foxy at right
+h "I'll bat my ears at this one, for the sake of your victory."
+h "It was a very amusing match."
+h "Carry on this way and I foresee a bright future for the both of you."
+hide headmaster20foxy with moveoutleft
+"He walks away satisfied."
+hide cat21smug
+show cat20simple
+t "Sheesh, finally, we managed to impress him."
+y bored"And it only took two miracles."
+hide cat20simple
+show cat21scared
+t "Speaking of two miracles, they're coming towards us right now."
+t "Hey, you'll protect me against Aiden if anything, right?"
+y smug"I won't let anyone touch you."
+t "After this battle, I actually believe you can do it."
+show tiger20smile4 at left with moveinleft
+show wolf20 at right with moveinright
+"The two guys approach us way less angry than they entered the arena, in fact, they're smiling."
+"People around watch them attentively while getting out of their way."
+a "Well."
+a "That just happened."
+d "You guys..."
+hide wolf20
+show wolf20stars at right
+d "WERE AMAZING!"
+show wolf20stars at left3 with move
+hide cat21scared
+show cat20simple
+hide tiger20smile4
+show tiger20simple at left
+"Dallan takes us both into a big hug, reaching his arm towards Aiden and trapping him as well."
+a "Why am I being congratulated?"
+d "Because you did a great job as well."
+y awkward"To be fair, we only won with cheap tricks."
+hide cat20simple
+show cat20smug
+t "Nah, nothing about you is cheap, Dallan is right, we were awesome."
+show wolf20stars at right with move
+show wolf20 at right
+hide wolf20stars
+hide tiger20simple
+show tiger20bored at left
+a "I have to agree with everyone here."
+a "You did good."
+a "Our failure could've been avoided if only we took you more seriously, but that's a lesson for us in the future."
+d "Yes, even if we didn't go all out, you can be sure we won't underestimate you in the future."
+d "Besides, teleportation canceling and blocking you in a cage are cheap moves as well."
+d "When we fight in the arena, I can't really use my trump card, since I'd probably destroy half the town, haha."
+y pf"Just what can you do, exactly?"
+t"We all have our special moves."
+a "I still can't believe I didn't see that plot twist coming."
+d "Cody is full of surprises."
+t "You have no idea."
+hide cat20smug
+show cat20smile
+t "Now, we should probably get going, you know, so we don't miss the thing?"
+y s"Oh right, the thing."
+a "What thing?"
+d "You two have been so mysterious since you met each other."
+d "How long will we be left in the shadows for?"
+t "It's not my fault nobody ever wanted to go on adventures with me."
+a "The last 'adventure' you took me to was worm hunting."
+hide cat20smile
+show cat20
+t "The worms ended up being great bait!"
+a "You didn't even fish, you just kept screaming at the edge of the lake about how disgusting fishing is, scaring away all the fish..."
+hide cat20
+show cat20smile
+t "Details, details."
+t "What's important is that now I have a real, important and fun thing to attend to because of Cody."
+t "So if you'll excuse us."
+hide wolf20
+show wolf20sadsmile at right
+d "Good luck wherever you're heading to then."
+a "And Tate...bring back Cody safe, or we'll have problems."
+a "Make sure to respond to our texts as well, if you're outside the barrier for long."
+hide cat20
+show cat20bored
+t "Alright, mom."
+y ec"Bye guys, might see you for dinner later!"
+jump nightfallencamp
+else:
+scene tatearena3 with dissolve
+scene CGc21
+"I wait a minute, trying to struggle free."
+"Another minute passes, I plead my way out, but it fails."
+"Yet another one, I wait for a miracle to happen."
+"Then... the fourth."
+"No more ideas come to mind, Scribbles can't help in a discreet way, we're both being pinned down, in very sexual positions, mind you."
+"All that's left is to be proud we got this far, against a leader and vice leader."
+PL "bell"
+stop music fadeout 3.0
+scene black with dissolve
+"At last, the bell rings, signaling the end of the match."
+"The rest of our time there was a bit of a blur."
+"I am grateful to our friends that instead of completely murdering us, or hurting us in any way, they simply waited out the timer."
+"In their words: 'Hope you had time to think about this match while you were being held captive.'"
+"We sure did...don't bring a toothpick to a gun fight..."
+PM "slowpiano" fadein 3.0 volume 0.2
+scene arena2 with dissolve
+"I was disappointed in myself, and sad that I couldn't bring my friend to victory."
+"To be fair, it was a long shot."
+"A veeeeeery long shot."
+"The Headmaster's previous curious gaze turns back to apathy once our loss is established."
+"At least our friends expressed their sympathy, and congratulated us on doing a good job regardless."
+"They truly believe that if it were anyone else other than them, we could've won."
+"I mean...yeah, anyone that doesn't cancel teleportation and/or is immune to magic would've been great..."
+"Coal and Rose were first to come by, being quick as rockets, since they're going to be late for something, whatever it was."
+"Then Merina and Oliver, followed by Aiden and Dallan."
+"I didn't even feel like I was in a battle."
+"Nothing hurts, other than my pride."
+stop music fadeout 3.0
+scene arena2 with dissolve
+"We say our goodbyes, and that's as far as my mind feels like remembering."
+"Something way more exciting than the pity party for our loss is about to happen, so why use brain storage for that?"
+jump nightfallencamp
+File: tatecamp
+ tatecamp
+label nightfallencamp:
+scene black with dissolve
+"Still, my friend takes me back to my dorm to get a change of clothes, before visiting the nurse's office, to get patched up."
+"The cat takes my hand and holds on tightly, before the usual flash of light covers my vision, but instead of the Nightfallen camp, my dorm room appears in front of us."
+"I get it, he's more thoughtful than I am."
+stop music fadeout 2.0
+"I get a new change of clothing, before visiting the nurse's office as well."
+PL "teleport"
+scene teleport with dissolve
+scene gate with dissolve
+PM "forestwalk" fadein 3.0 volume 0.2
+"Only then, does he take us both in front of the Nightfallen camp's main gate."
+"A masked Nightfallen guarding the gate gets the scare of his life, pointing a spear at us before recognizing who we are and relaxing."
+y ec"Hello again."
+show cat20smug1 with moveinleft
+t "Your prestigious guests have arrived."
+ra "Cody! Unnamed cat!"
+ra "You came."
+show ragnar ec at right with moveinright
+show cat20smug1 at left with ease
+"Ragnar jumps down from a tree, greeting us with his usual smile."
+t "You sure like taking us from behind, don't you?"
+ra "Behinds are my area of expertise."
+y confused"What were you doing in the tree?"
+show ragnar at right
+ra "Just came back from a scouting mission."
+ra "I decided to stay out of camp specifically to wait for you."
+ra "I thought you'd appear on the same path as this morning, so my surprise appearance is technically your fault."
+y simple"Before I forget, what does your magic level feel like?"
+y "After the battle?"
+hide cat20smug1
+show cat20smile at left
+t "It's fine, I still have a lot of energy in me, don't worry."
+ra "Ah, the battle, you mentioned it before."
+ra "How did it go?"
+if spell>=1:
+hide cat20smile
+show cat20ec at left
+t "We won!"
+y ec"We sure did!"
+jump won
+else:
+hide cat20smile
+show cat20ec at left
+t "We won!"
+y simple"N-no we didn-"
+hide cat20ec
+show cat20simple at left
+t "Shhhhh!"
+y pf"Uhmm...yeah, we won."
+jump won
+label won:
+show ragnar ec at right
+hide cat20simple
+hide cat20ec
+show cat20smile at left
+ra "Fantastic, I knew you could do it."
+ra "It must've been a very easy fight to be left unharmed after it."
+y sadsmile"Oh no, we were very much harmed, but we have good medics."
+show ragnar simple at right
+ra "Wow, VERY good medics, if your wounds are already healed."
+show ragnar at right
+ra "Speaking of medics, you have to meet our herbalist as well!"
+hide cat20smile
+show cat21bored at left
+t "Not before I see my friend again."
+ra "Certainly."
+hide cat21bored
+show cat21smile1 at left
+ra "How much time do you have on your hands right now?"
+y s"We are free for today, actually."
+y ec"So let the celebration begin."
+show ragnar ec at right
+ra "Couldn't say it better myself."
+ra "Gigyki sa!"
+stop music fadeout 2.0
+scene camp1 with llongdissolve
+PM "celtic1" fadein 2.0 volume 0.4
+"The Nightfallen guarding the gate opens it for us, revealing the same busy and peaceful landscape we left behind in the morning."
+show wilddance with moveinright
+"But now, a small crowd surrounds and greets us in their weird language."
+"Or threaten, or harass, they could say anything really, not like we understand any of it."
+show cat20 with moveinright
+hide cat20 with moveoutleft
+"The cat pushes past them, unimpressed, and rushes towards the wyvern, which is no longer asleep."
+"He is chewing on a thick animal bone, with multiple smaller ones around him."
+"Somebody just had a royal meal."
+show ragnar at right with moveinright
+show wild1 with moveinright
+show wild2 at left with moveinleft
+y awkward"H-hi everyone."
+wf "Kinta'sh va seela?"
+y simple"What did he say?"
+ra "He's asking if you'll stay for the celebration."
+"I nod then bow slowly with my hands tucked down."
+y ec"Yes, thank you for having us."
+"Fascinated by my gestures, they all emit an intrigued, synchronized murmur of awe, then repeat the bow to me."
+show ragnar ec at right
+"Ragnar chuckles at us."
+ra "We usually only bow at individuals that are higher rank, and guests are always just below the Chief in that regard."
+ra "It is certainly interesting for them to see you bow to them first."
+y simple"Sorry, I don't know the norms yet."
+y pf"Actually, we don't even bow that much in my culture, I'm not sure why I did it."
+hide wild1
+hide wild2
+with moveoutleft
+ra "It is alright, as long as you don't kill anybody, we can't blame you for... how do you say, cultural mistakes?"
+y smug"Killing someone is universally frowned upon, huh?"
+ra "Obviously, now let's regroup with my brother."
+y surprised"Your broth- oh, right, I have to remember he's your step sibling."
+ra "Honestly, I am very surprised he cares so little about his past, about us, about me."
+ra "Do you think he has a stigma against my kind?"
+ra "Or perhaps just me in particular?"
+y bored"You did kidnap his friend."
+y "Wouldn't you be upset if we kidnapped a friend of yours?"
+show ragnar sadsmile at right
+ra "..."
+ra "If I found out you gave a friend of mine a better life, took good care of them and protected them from all danger while worshiping him, I would thank you."
+y simple"Then we have different moral agendas."
+ra "It is only natural, although hard to understand, we just have to accept these differences."
+ra "I did live among your kind for many moons, and that just made me realize how different our morals really are."
+"We push past the Nightfallen surrounding me, some of them desperately wanting to touch me, but abstaining, while others gave in to their intrusive thoughts."
+"My tail specifically is a big attraction, being the longest and thickest one around."
+scene camp3 with dissolve
+show cat20smile at left
+show ragnar at right
+with dissolve
+y s"Hey, how is Ki'vaathi doing?"
+t "He let me pet him."
+show ragnar simple at right
+ra "While eating?"
+t "Yeah, he growled at first, but calmed down when I went for it."
+t "I don't want to bother him anymore, so I'll let him eat in peace."
+show ragnar at right
+ra "You truly have a strong bond with Ki'vaathi."
+t "I suppose."
+show cat21sad at left with dissolve
+hide cat20smile with dissolve
+t "I...I'm sorry."
+show ragnar simple at right
+ra "What for?"
+t "You were right, even though taking him away like that was an asshole move, I have to admit, you're offering him way more than I could ever."
+t "If he were with me, he'd have to sleep in worry of predators, eat old, butchered, cheap meat, and stay in constant hiding from hunters..."
+hide cat21sad
+show cat21sadsmile at left
+t "He is happy here."
+t "And the fact that I can visit him whenever, it's just the best thing that could've happened to him."
+t "I was too blind by anger to see it from the start."
+show ragnar tear at right
+ra "All is forgiven, I am happy the bad blood between us can stay behind- ah- look, I'm tearing up."
+"My heart is fluttering from excitement, Ragnar is almost crying from happiness and the cat is getting a wider smile by the second."
+show ragnar sadsmile at right
+hide cat21sadsmile
+show cat21smile1 at left
+y ec"This calls for a group hug!"
+show ragnar sadsmile at right2 with ease
+show cat21smile1 at center with ease
+"I grab the big, hard bicep on my right, and the soft and delicate one from my left, dragging them closer."
+"I squeeze them both as close as I can, until the new confusion on their faces disappears."
+"They return the hug, cementing the new bond created by the cat's acceptance."
+hide cat21smile1
+show cat21simple at center
+t "I think this is enough."
+y "Just one more second."
+t "Since when did you become so handsy?"
+"Since I get to hold a mostly naked, buff man in my arms."
+y smug"You did a one eighty on your opinion, why can't I turn around on my handsiness?"
+hide cat21simple
+show cat21bored at center
+t "Suuure."
+show cat21bored at left with ease
+show ragnar sadsmile at right with ease
+t "Back to the elephant in the camp."
+show ragnar simple at right
+ra "Where?!"
+hide cat21bored
+show cat20smile at left
+t "It's just a saying, means I want to talk about something important."
+ra "Interesting."
+t "I would kind of like to know more about your sibling theory, Ragnar."
+show ragnar ec at right
+ra"Yes!"
+ra "About that, lets go answer some questions!"
+hide ragnar ec with moveoutleft
+hide cat20smile with moveoutleft
+"He takes our hands, and for the first time I realize how strong these Nightfallen are."
+"Like feathers in the wind, our bodies were swept after him with no chance of resisting."
+show bear with moveinright
+ra "Ruth, get the lizard to clean up Ki'vaathi's bones."
+"He addresses a large bear with only half a mask, who grunts in response."
+"So far, he's the biggest around."
+"Will have to remember that in case I need to take out the biggest one among them to assert dominance."
+show bear at left with ease
+show lizard at right with moveinright
+"The 'lizard', apparently being a savage Nightfallen in shackles, who I only see for a couple of seconds before I'm dragged away."
+"The bear says something to the lizard in the Wild Fur's language."
+"The first thing I notice is that the lizard understands his orders."
+"The second is that the bear sounds like he's ashamed or embarrassed to tell him what to do, fidgeting with his fingers and almost whispering those orders."
+"The lizard dips his head in understanding and walks away, leaving the bear relieved the interaction is over."
+hide bear with moveoutleft
+hide lizard with moveoutright
+scene black with dissolve
+"I would ask some questions if there weren't more important things on my mind right now."
+scene forestpath with dissolve
+y simple"Where exactly are we going?"
+ra "You're going to meet my father, the Chief."
+ra "He knows the full story of my brother better than I do."
+t "So my supposed stepfather?"
+ra "Right."
+ra "Plus, obviously the Chief has to greet guests, especially the ones that found Ki'vaathi."
+ra "Some thank you's are in order."
+y simple"Ermm, sorry if I'm being too judging, but aren't Nightfallen very...lustful and stuff..."
+ra "Yes, we are, in fact, the first thing you have to do when entering the Chief's quarters is dropping off your pants and bending over to him, letting him choose his favorite guest to penetrate."
+y blush"O-ok, I guess if it's cultural, we can't be rude and refuse, haha."
+t "He's joking, Cody."
+"Ragnar looks back at me with a smirk."
+y "I-I knew that."
+y "Obviously."
+y "Double joke, that's what I was doing."
+ra "Do not worry, I am quite familiar with your kind, so I made sure to pause any traditions that are seen as vulgar for you."
+ra "The hardest part was convincing the women to cover up their breasts."
+ra "Nobody, including me, could understand why your kind hides them away, but let the males hold theirs free."
+t "Meh, I'm gay, I don't know anything about that."
+y "I know too little to talk."
+y "But I appreciate the thought."
+scene camp2 with dissolve
+stop music fadeout 3.0
+"Soon, the main camp is left behind, as we walk further through the trees, arriving at yet another clearing, with a larger building as the main attraction."
+ra "Come, come."
+"He excitedly drags us close to the large, wooden door, guarded by two fully masked Nightfallen with spears."
+"As soon as they spot Ragnar approaching, they both bow deeply, before one of them knocks on the door."
+c "Commence."
+"A deep man's voice, with an accent similar to Ragnar gives us permission to enter, then the other guard opens the door with an inviting gesture."
+PM "chief" fadeout 3.0 volume 0.2
+scene chiefoffice with llongdissolve
+"We step inside warily but curiously."
+"The interior is well illuminated by the many glassless windows, with shadows cast by the few makeshift bamboo blinds."
+"The main room is spacious and empty, save for the few cabinets and a large table in the middle, with chairs all around and a throne facing the door, on top of which a Nightfallen is sitting."
+"He lets go of a piece of charcoal he's been using, dusts his paws off, then rises up to reveal a monster of a man."
+show chief with longdissolve
+"This Nightfallen makes Dallan look like a child, especially with that excuse of a loincloth, that I would argue makes his overall demeanor much more suggestive than being simply naked."
+"He holds a confident and imposing stance, eyeing us carefully through his skull mask, even with no eye holes, but I'm sure there is an explanation for that."
+"His super revealing 'clothes' don't make it any easier to look directly at him."
+show ragnar bow at right with moveinright
+ra "Father."
+c "Ragnar."
+"Ragnar bows, while the Chief gives a curt nod."
+c "Are these Ki'vaathi's caretakers?"
+show cat21simple at left with moveinleft
+show ragnar at right
+ra "Yes, this is Cody, and this is..."
+c "..."
+show chief ec
+c "You have finally returned home."
+t "Yeeeah."
+t "Just a heads up, I don't remember anything or anyone here, especially not you, so if we could keep this less personal and more informative, that would be great."
+y pf"*Cough Cough*"
+t "Oh, right."
+hide cat21simple
+show cat21bow at left
+"We both bow to the Chief, since as Ragnar said, our importance here is below the Chief."
+c "Heh, I appreciate the thought."
+c "I wasn't going to demand our ways be followed down to greetings, but I see you already made a point to impress me, and it is working."
+c "Rise up, children."
+hide cat21bow
+show cat21simple at left
+show chief
+c "I understand this must be complicated for you, so sudden too."
+c "Ragnar told me all about the two of you, and it would be my pleasure to bring back those lost memories of your childhood."
+hide cat21simple
+show cat21smile1 at left
+c "But first, I want to focus on the present."
+c "You, Cody, was it?"
+y simple"Yes sir."
+c "As a stranger to our tribe, you didn't have to show us kindness, but here you are."
+c "We want to thank you, specifically, for Ki'vaathi's safety."
+c "And, as my stepson's mate, we will-"
+y blush2"What?"
+hide cat21smile1
+show cat21simple at left
+t "What?"
+y blush"W-we're not, uhm, 'mates'."
+show chief simple
+show ragnar simple at right
+"The Chief's looks at Ragnar confused."
+ra "That's my fault."
+show ragnar ec at right
+ra "My apologies, you two reminded me so much of my mate and I, that I must've gotten confused and jumped to conclusions."
+c"Just comrades then?"
+y awkward"Yeah, you can say that."
+show chief ec
+"He grins subtly."
+show ragnar at right
+c "Now, as you might know, if my son didn't get confused about delivering this information as well, we're holding a celebration."
+c "The preparations are already ongoing, you just lay back and relax, our home is your home."
+y ec"Thank you sir, we are already feeling very welcomed."
+y s"I am actually very curious to find out more about your lifestyle."
+y "I hope my presence and curiosity won't bother anyone."
+c "On the contrary, you were the talk of the tribe the whole day, everyone wants a piece of you."
+y pf "Literally or metaphorically?"
+show chief simple
+c "Meta-?"
+ra "I believe it means using words to talk about one thing, but meaning something else."
+show chief
+c "Ah, I understand."
+c "All of these words in this intriguing language."
+c "So, family history time."
+c "Where shall we start?"
+"So literally oor...."
+ra "The beginning would be preferable."
+t "Wait."
+hide cat21simple
+show cat20sadsmile at left
+t "Before you begin..."
+t "Cody?"
+t "Do you mind if I listen alone?"
+y surprised"What? But why?"
+t "I want to form my own thoughts, opinions and conclusions about this whole thing."
+t "With you here, I'm afraid I'll think too much with my heart and not enough with my brain."
+y bored"Are you saying I'm making you stupider?"
+t "More like emotional and irrational."
+"I contemplate for a second."
+"I do understand his point, this is obviously none of my business in the end."
+"He probably doesn't want me to convince him whether or not the story is real, or judge him in any way."
+"All I can do is show my support to this part of his life without intervening."
+y sadsmile"Alright, if that's what you want."
+t "Thank-"
+hide cat20sadsmile
+show cat20simple at left
+y determined"BUT!"
+y "If your conclusion is a positive one in the end, then I'm going to want ALL the details."
+y "And I won't let you get away with your usual 'everyone has their secrets' bs."
+"He looks a bit surprised, like I made a very bold move, but ultimately, he chuckles."
+hide cat20simple
+show cat20ec at left
+t "Of course!"
+t "Why would I hide a happy story from you?"
+hide cat20ec
+show cat20smile at left
+t "I'm going to brag about this for years if it's the case."
+"I extend my arm for a fist bump, which he immediately returns."
+hide cat20smug
+show cat20smug at left
+t "See ya at the celebration, fatherless leopard."
+y smug"I'll save you a spot, twice adopted cat."
+show chief
+c "Wonderful, in that case, we'll have a one on one meeting."
+c "Ragnar?"
+show ragnar simple at right
+ra "Huh? You want me to leave?"
+ra "I was kind of curious to hear everything as well."
+ra "I only know vague bits and pieces."
+c "You're not going to push our guest out into unfamiliar territory alone, are you?"
+show ragnar sadsmile at right
+ra "Ah, you're right I forgot to introduce him to Eureka or Ruth."
+ra "No matter, we'll have our own fun and write our own story."
+show ragnar at right
+ra "Come on, Cody."
+ra "Time to satisfy that thirst for knowledge of yours."
+stop music fadeout 3.0
+hide ragnar with moveoutright
+y ec"Right behind you."
+scene camp2 with llongdissolve
+PM "celtic1" volume 0.5
+"I follow my guide outside, forgetting how bright the sun can be when not obscured by walls and blinds."
+"Ragnar slides his hand in mine as we step away from the Chief's hut, nonchalantly, so naturally that I can't find reasons or time to complain."
+"He takes me by the pond, towards a narrow path that goes to another part of the camp."
+scene flowers2 with longdissolve
+"This area is deeper into the woods, the shadows enveloping most of the festive decorations already places all around."
+"Flowers, totems, wooden statues and more, the main attraction being a huge round table set around a pillar identical to the one the wyvern sits under."
+"Sweet and savory aromas hit my nose as we approach, smoke rising from inside a couple of open tents, as well as from campfires that slowly roast meat and cook stews, or soups, or whatever you cook in a big pot."
+"All this curiosity made me forget to even ask where he's taking me, but that question is answered once he lets go of my hand, and an intriguing figure makes its way out of one of the huts."
+"A tall and lithe Nightfallen emerges, locks eyes with us and hurries our way."
+"Ragnar's eyes sparkle with happiness, and perhaps other personal emotions as well."
+show ragnar ec at right2 with moveinright
+ra "Eureka!"
+show eureka at left2 with moveinleft
+"Ah, so that's her."
+"Now that she's closer, I can offer exposition about her appearance to myself, for no reason in particular, like I always do."
+"She seems to be a feline, a lynx, to be more precise, although I'm not sure how related to animal species Nightfallen can be."
+"Large, piercing eyes and garments that, for once, are covering more than ten percent of her body."
+show eureka bored at left2
+eu "Look who remembered to visit me."
+eu "Finally done with your self assigned missions?"
+show ragnar sadsmile at right2
+ra "I'm sorry, Ki'vaathi's situation took me away for a while, you know? The same reason you've been stuck in camp cooking, decorating and your...medicine stuff."
+show eureka sadsmile at left2
+eu "As long as you remember our deal, you can forget about me as much as you want."
+show ragnar smug at right2
+ra "How can I forget, the more time I spend away from you, the wilder our reunion nights are."
+show ragnar smug at left4 with ease
+"He embraces her playfully, trying to kiss her neck while she holds back laughter."
+eu "S-stop it."
+eu "Those are the conditions YOU made up."
+eu "I'm just thankful that the better you do your job, the more safe Ki'vaathi will be."
+eu "Speaking of..."
+show ragnar at right2 with ease
+show eureka bow at left2 with dissolve
+"She pushes past Ragnar and stops before me, bowing deeply."
+eu "The white leopard."
+eu "You must be Cody."
+y ec"I am, it's nice to meet you."
+show eureka at left2 with dissolve
+eu "I heard so much about you, through third party mouths, since Ragnar simply doesn't have time for me."
+show ragnar sadsmile at right2
+show ragnar sadsmile at left3 with ease
+"He hugs her again, apologetically."
+show ragnar sadsmile at right2 with ease
+y blush"I take it you're the mate he's been talking about."
+show eureka bored at left2
+eu "You're doing that again?"
+eu "I told you we can't be mates."
+eu "It simply makes no sense."
+ra "I know, I just like the idea."
+show eureka at left2
+eu "So no, to answer your question, we're not."
+eu "Being 'mates' is just a title for male and female couples."
+eu "We are simply partners."
+show eureka simple at left2
+show ragnar simple at right2
+"I give myself a nice, fat facepalm after the realization hit."
+eu "Is something wrong?"
+y awkward"Sorry, I just kind of assumed you were female..."
+eu "Based on...appearance?"
+y "Y-yes?"
+show eureka ec at left2
+show ragnar ec at right2
+"He turns to Ragnar, both of them chuckling."
+eu "Do I present myself as female?"
+ra "Well, you do have the child bearing hips, I can see how that would be misleading."
+show eureka sadsmile at left2 zorder 2
+show ragnar smug at right2
+show ragnar smug at left4 zorder 1 with ease
+"Eureka turns around and checks his behind, while Ragnar pokes it and grabs his lumps with both hands."
+ra "And the amount of seed you can hold is just so-"
+show ragnar smug at right2 with ease
+show eureka blush at left2
+eu "Ragnar!"
+eu "That's enough, not in front of our guest, you know how shy they are with these things."
+ra "I'm just being honest, don't tell me you're not trying even a little bit to be more eye catching today."
+ra "You don't usually roll up your sleeves."
+show eureka blush2 at left2
+"Eureka blushes and looks away, caught in hypocrisy."
+"Now that I think about it, his voice should've been a giveaway from the start, although soft and soothing, it still has a more masculine, deeper tone to it."
+y sadsmile"Actually, I don't mind your ways."
+y "Or how should I put it better..."
+y "It would bother me more if I knew you don't feel at home just because of my presence here."
+y s"Besides, you'd be surprised how similar the academy is to this place, when it comes to lewd stuff."
+ra "Are you saying you want to be more included?"
+show eureka at left2
+eu "He's saying he wants to FEEL more included."
+show ragnar at right2
+ra "Well that can be arranged."
+ra "I think the first step would be to get more accustomed to the camp."
+show eureka smug at left2
+eu "Yes, that's why I'll take it from here."
+show ragnar smug at right2
+ra "What? You think I don't know my own camp well enough to be a guide?"
+eu "You have to prepare the music and make sure the table is set for when we come back."
+ra "Come back?"
+ra "You're already stealing Cody away from me?"
+show eureka close at left2
+"Eureka sticks to me with both arms wrapped around one of mine, looking at Ragnar with a sly gaze."
+eu "It's my turn for a while."
+eu "Besides, I've been working my ass off the whole day, while you were playing in the trees."
+ra "That is...fair enough."
+ra "See you in a little bit."
+eu "Come, let us gather everyone from the main camp."
+stop music fadeout 3.0
+hide eureka close with moveoutleft
+scene black with llongdissolve
+"Meanwhile..." with dissolve
+PM "chief" fadein 2.0 volume 0.3
+scene chiefoffice with llongdissolve
+show cat20simple at left2
+show chief at right2
+with dissolve
+c "What do you think so far?"
+t "I had NO idea Nightfallen can cast magic."
+c "It is much, much weaker than what you and your people can do."
+c "Ragnar is more talented than me, but I know all the spells I need to know to protect my tribe."
+c "What about your backstory?"
+t "It is definitely believable, and it makes a lot of sense."
+t "Mr. Sebil said I came from the forest...never went into details."
+hide cat20simple
+show cat20sad at left2
+t "Still...why would I run away in the first place?"
+t "And why don't I remember anything? I was five!"
+t "Kids remember things since they turn three..."
+show chief simple at right2
+c "I could not tell you."
+c "Soon after, Ragnar started his journey as well...making me lose two cubs in such a short period...and a mate."
+t "So...what happened to my stepmom?"
+c "She was killed by hunters one unfortunate winter night."
+c "The prey and recources around camp were scarce, so she decided to go further, towards a city populated by your kind, despite my warnings."
+c "Only six moons after we found you."
+hide cat20sad
+show cat21sad at left2
+t "I am...sorry."
+c "It is not your fault."
+c "I always considered you part of us, so I can't hold a grudge against you."
+c "A lot more of our tribe mates suffered the same fate along the moons."
+c "That is why I want Ki'vaathi to grow strong...and make sure nothing like that ever happens again."
+t "At least it is now illegal to hunt...you."
+c "..."
+c "Yes, yes, it's good news."
+show chief at right2
+stop music fadeout 3.0
+c "Let's go back to happy memories."
+c "Now, do you want to know about the name we've chose for you back then?"
+hide cat21sad
+show cat20ec at left2
+t "Hell yeah!"
+scene black with longdissolve
+"Back to you..." with dissolve
+PM "celtic2" fadein 3.0 volume 0.5
+scene forestpath with dissolve
+"Today I've been dragged along a lot by many people, and Eureka is no exception, once again, I'm surprised by the strength he has being a Nightfallen."
+"His arms are definitely not thicker than mine...It's not fair."
+"More bushes and low tree branches hit my face as we walk back on the narrow path."
+eu "It sounds like the celebration has begun in these parts."
+scene camp5 with longdissolve
+"Indeed, the quiet, peaceful atmosphere of the main camp turned to excitement and laughter all around."
+"Nightfallen playing on improvised drums and singing in their language with high pitched voices."
+"The unnaturally tall trees surrounding the camp give enough shade that you might mistake the time of day for evening."
+"The somewhat obscure place is being illuminated more by fire than sun."
+"Fire made by torches, campfires, but also a huge pyre in the middle of the camp, where the wyvern used to reside."
+y surprised"Why is Ki'vaathi's place burning?"
+y "Is he okay?"
+show eureka sadsmile at left with moveinleft
+eu "Agh, I keep failing to provide simple information, thinking it is common knowledge."
+eu "You see, we are supposed to prepare a new place for Ki'vaathi to sleep on every day while he is in his growing stage."
+eu "After he awakes from his long, daily slumber, we burn the offerings, believing that this way, it will burn his earthly attachments, and grow faster."
+y worried"This is all so confusing."
+eu "I would be happy to answer any questions you have, just perhaps later."
+eu "For now, let me show you the rest of our camp."
+eu "I really want to meet your friend and Ki'vaathi's saviour, but I'm assuming the Chief must need him a little longer."
+scene camp4 with dissolve
+"I follow Eureka again through different parts of this so called camp."
+"Most of it is empty, since people are celebrating around the pyre already."
+"He shows me where food is stored, the bathrooms with impressive sewage systems, and the trading huts."
+show eureka at center with moveinleft
+eu "You can help yourself with any food, cloth or people you need, anyone would be happy to provide our guests with anything."
+y confused"'People'?"
+show eureka ec
+eu "Yes, if you need lust release, just enter one of those barracks and somebody will be with you shortly."
+eu "You can then turn them away if their bodies are not to your liking, or-"
+y blush2"W-wait wait, j-just like that?"
+show eureka
+eu "Why yes."
+eu "As I said, it would be an honour for anyone."
+"Looking around, the few Nightfallen still around throw glances in my direction, as if waiting for the moment I step in said barracks."
+y awkward"I-I'll pass for now."
+eu "As you wish, in that case, let's move on."
+hide eureka with moveoutleft
+"We walk past his medicine hut, of which Eureka is very proud of."
+eu "Nobody gets sick with me around."
+"After a minute or two of walking, and after a couple of history lessons about the camp's walls, I realize he reminds me a lot of a certain cat I know..."
+"A little surprise encounter makes him get quiet and stop in place."
+show eureka simple at left2 with moveinleft
+show lizard at right2 with moveinright
+"The lizard from earlier is done with his task given by the bear."
+"He looks at me with an intense gaze, before shaking his head and turning to eureka."
+"He seems to be looking for his next order."
+show eureka simple at left with ease
+eu "Uhm, Kuli stu'h guru?"
+"Eureka looks uncomfortable with him around."
+show lizard at right with ease
+"He dips his head and walks away slowly, turning his head towards me one last time."
+hide lizard with moveoutright
+eu "Sorry about that."
+eu "We should go back, we don't want to miss your friend's arrival."
+stop music fadeout 2.0
+"I'm keeping my mouth shut about the lizard for now, since nobody is in a hurry to explain his presence to me."
+PM "celtic3" fadein 3.0 volume 0.5
+scene camp5 with longdissolve
+show eureka ec at left
+eu "*gasp*"
+eu "Look, it's your partner, the other savior of Ki'vaathi."
+show eureka sadsmile at left
+eu "I want to make a good first impression so badly, what is his name?"
+eu "Do you mind introducing me?"
+y ec"Course not, come on, I bet he'll like you, he likes cheerful and happy people."
+hide eureka sadsmile with moveoutleft
+show wilddance zorder 2 with moveinright
+"It's proving a little hard to get to him, a group of Wild Furs dancing around the fire, blocking our way with unpredictable movements."
+"We get to see the wyvern, safe and sound, following a large bear around, who's name I believe was Ruth."
+show ruthtate zorder 1 with moveinleft
+"My cat friend atop his shoulders, any kind of worry, doubt or anger completely gone from his face, replaced by the cheerfulness he was originally named after: Tate..."
+"I miss him."
+"The wyvern is desperately trying to fly its way in his arms, like a puppy begging for attention, but his pitiful wings are not developed enough."
+"Yells of encouragement are still being thrown at him from Nightfallen all around."
+y "His meeting with the Chief must've been a success then."
+eu "Should we perhaps not bother them?"
+"At that moment, the cat's eyes target us like arrows as we stand at the edge of the crowd that is just getting bigger and bigger."
+t "Ruth! Taki'ki!"
+hide ruthtate with moveoutleft
+"He points towards us, and the bear with the cat on his shoulders, who towers over everyone else, steps through towards us."
+"Obviously, being the life of the gathering here, and the ones Ki'vaathi follows, most Nightfallen follow them, bringing the deafening voices along."
+show ruthtate zorder 3 with moveinleft
+y ec"Hey!"
+y "Look who is feeling much better."
+y "You even learned some of their language already?"
+t "Yep!"
+t "The Chief told me so many things in surprising detail, it's hard not to believe him."
+t "Get this, apparently, my real name, or at least the name he gave me when they found me, is Ku'sani, which means something like 'The one that does it'."
+t "Not sure what that really means, but it sounds like I actually have a purpose now."
+y s"That's great, is that the name you'll use from now on?"
+t "Yeah, do you like it?"
+y smug"It's interesting, much better than Tartarus in any case."
+t "Don't even remind me."
+ku "From now on, refer to me by Ku'sani please."
+y s"If that's what you wish."
+"At least now I have a name to adress him by."
+ku "And this is Ruth! You saw him before."
+y ec "Sure did, can't forget that towering body."
+"He grunts satisfied in response."
+ku "He was apparently my caretaker, and the Chief's left hand! Ragnar's the right, of course."
+show eureka sadsmile at left5 zorder 3 with moveinleft
+eu "*cough cough*"
+y "Oh, Ku'sani, this is Eureka, Ragnar's partner and my guide for today."
+show eureka at left5
+show eureka at left with ease
+ku "I heard your name before, Ruth here can't stop talking about you."
+ru "Eureka pretty."
+y smug"Aww he has a crush."
+show ruthtate smug
+ku "Actually, he has a crush on you Cody."
+y blush2"Me?"
+show ruthtate smugblush
+ku "He just loooooves you~"
+"Hearing the word 'love', Ruth gets flustered, panicked even, immediately getting red beneath the mask."
+ru "K-ku'sani, n-no, not true."
+ku "Yeaaah, he does, he's been eyeing you as soon as we stepped through the gate."
+ru "I-I danger! I look for danger then."
+ku "Yeah, because these five feet tall kitties are suuuch a danger to you, big boy."
+ru "Ruth... like little Cody, only little...little love."
+"Don't judge a book by its cover, because apparently this huge, intimidating Nightfallen is actually just a big teddy bear, letting a cat five times smaller in mass play with his ears, accessories and even squeeze his muscles jokingly."
+"I might need some help in this foreign social interaction."
+"I squat down and turn around, signaling to Eureka to do the same."
+show eureka close2 at left with dissolve
+y pf"psst, Eureka, how do you respond to confessions around here?"
+eu "Usually you go to the breeding hut and see how you both like it."
+eu "If you're both satisfied in the end, you move on to be partners, if not, you can try again later or go see other furs."
+y "Is there something closer to the way my culture does it?"
+eu "You... can claim you're sick, but I doubt it would work."
+y bored"Very helpful."
+eu "I'm sorry!"
+eu "It's quite unheard of to refuse a public invitation like that."
+eu "Look, I'll tell him you're just not interested and you go sit down somewhere and-"
+y "It's ok, I'll think of something myself."
+show eureka at left with dissolve
+show ruthtate simple
+ku "What are you two whispering there about?"
+ku "You're making Ruth feel anxious."
+"The crowd around us are now making less noise as they are caught up to the situation."
+show ruthtate smug
+"Ku'sani has a stupid grin on his face, obviously enjoying watching introverts suffer."
+y awkward"Ermm, Ruth."
+y pf"Me..uh, you?"
+y "You big, strong."
+y "Grrrr."
+"I flex my arms, and I believe Ruth takes these words as compliments."
+y simple"Me?"
+y worried"Me weaaak, me little."
+ru "Yes, little partner, big partner, like Eureka Ragnar."
+show eureka sadsmile at left
+y awkward"No no no, Eureka strong."
+y "Very very strong."

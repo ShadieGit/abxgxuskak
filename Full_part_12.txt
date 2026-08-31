@@ -1,0 +1,2000 @@
+"Exclaims the fennec excitedly."
+ap "Apollo...hi."
+"Za goat tells us."
+cal "Uhmm, Cal...I-I'm Cal."
+"The feline spoke."
+go "I'm Godwin the Third."
+"The rabbit says with a slight sickly rasp in his voice and sniffling his nose."
+hide cat21bored
+show cat21simple at right
+t "Cool name, do you not shorten it to anything?"
+go "No."
+t "Awesome."
+t "Who named you?"
+go "It's like, an homage to my great-grandfather that died in the war, or something."
+go "I don't know, I never really cared for family drama."
+t "Sick...I should take notes..."
+t "You're all already friends on the first day?"
+ap "We're High School friends."
+ap "We all wanted to and managed to get into the academy, thankfully."
+cal "Well...not Zibby."
+ben "Yeah...RIP Zibby..."
+t "I'm sorry for your loss."
+ben "Oh no, he's not dead, he's just not into the whole sex concept of the job."
+go "He wants to be a heart surgeon."
+t "Ah, that type of guy."
+go "His parents are kind of disappointed in him too."
+goo "We've created a secret society among ourselves."
+goo "We mostly just hang out and play games."
+ben "We call ourselves the E.F.D."
+t "E. F. D?"
+ben "Ears For Days!"
+"They all do a synchronized head shake to show off their big, floppy ears."
+t "That's actually kinda cute."
+goo "Thank you!"
+t "So... you're a bunch of weird nerds playing horny games?"
+ap "Uhm, we prefer the word geeks."
+un squint"Not the loser pronouns..."
+go "We're looking for more members at the moment."
+ben "Care to join?"
+t "I always wanted to try N&N ever since I found out about it two minutes ago, but I don't have any nerd friends, so I don't know..."
+goo "We have snacks."
+hide cat21simple
+show cat21smile at right
+y tired"*huff huff*"
+t "Well why didn't you say so? What kind?"
+cal "Fips."
+hide cat21smile
+show cat21simple at right
+t "What the hell are those?"
+t "Let me try."
+ap "Fish flavored Chips."
+hide cat21simple
+show cat20angry at right
+t "Ew, what the fuck?"
+t "Who... what...why... that's atrocious!"
+goo "I like them..."
+hide cat20angry
+show cat21bored at right
+t "Whatever, tasteless nerds or not, you are first years, so I highly suggest you stop messing around and go explore the campus a little."
+t "You can play games later."
+hide dog zorder 2
+show dogsur zorder 2
+hide bun at left4 zorder 1
+show bun at left4 zorder 1
+hide fenec at left2
+show fenecsur at left2
+hide goat at left
+show goatsur at left
+hide car at left5
+show carsur at left5
+un"This cat being the voice of reason?"
+un"Incredible."
+cal "B-but we can't leave now!"
+go "Lord Bergamuhz just got resurrected!"
+ap "If we don't stop him now, he will destroy the world!"
+ben "If we don't defeat him I can't have a dragon husband!"
+hide cat21bored
+show cat21simple at right
+t "That does sound pretty serious..."
+t "Well, we don't want to stand between you and the end of the world..."
+t "Or laying with a dragon."
+y tired"W-wait..."
+y "*huff*, sign... sign."
+t "What?"
+t "Sign?"
+y "L-list, give them the list."
+t "What li-"
+t "Ooooh, strudels, I already forgot!"
+stop music
+hide cat21simple with moveoutright
+"Damn you and your high energy body."
+PM "funk" fadein 2.0 volume 0.4
+show cat20glasses at right with moveinright
+"The cat puts on a pair of sunglasses found on the strangers' table and all of a sudden, the whole atmosphere changes."
+t "Aghem."
+t "Listen here nerds!"
+ap "Geeks."
+t "We'll get to 'losers' if you say that again!"
+t "First off."
+t "I'd say it's nice to meet you all, but I don't want to get attached, since you're not going to last long this way."
+"They seem concerned, I mean, he did just tell them they'll die soon, so..."
+t "I'll have to be honest."
+t "I've been sent by the higher ups to deliver you the bad news."
+ap "The higher ups?"
+go "The seniors?"
+t "Sure, them."
+cal "Well what is it?!"
+goo "Do you think it's Monty?"
+ben "I already gave him my lunch money."
+cal "Me too..."
+go "I think I forgot..."
+ap "Damn it dude, we're gonna get water ballooned for this..."
+goo "Sorry."
+t "Shut up and listen up!"
+t "Here's the thing."
+t "You all look scrawny, pathetic and overall beaten up by life itself."
+goo "Hey!"
+ben "No no, he's right."
+goo "oh..."
+hide dogsur zorder 2
+show dogsad zorder 2
+hide bun at left4 zorder 1
+show bunsad at left4 zorder 1
+hide fenecsur at left2
+show fenecsad at left2
+hide goatsur at left
+show goatsad at left
+hide carsur at left5
+show carsad at left5
+t "You have no fashion sense, consume the worst snack brands and you STINK of masturbation lotion!"
+t "And not the good kind..."
+t "On top of that, you are wasting a perfectly good day, one of the most exciting day of your lives mind you!"
+T "You are all a bunch of disappointments, that are fated to die alone!"
+y simple "Where is this going?"
+stop music fadeout 2.0
+un "I think he just wants to insult them."
+"They stand in silence for a second, looking stunned at the cat and his harsh words."
+hide dogsad zorder 2
+show dogcry zorder 2
+hide bunsad at left4 zorder 1
+show buncry at left4 zorder 1
+hide fenecsad at left2
+show feneccry at left2
+hide goatsad at left
+show goatcry at left
+hide carsad at left5
+show carcry at left5
+"But instead of cries of protests, the guys in front of us shed actual tears."
+"I'm more surprised by their coordinated emotions than the actual outburst."
+"Not to mention thankful that the funky rock was cut by the sudden silence."
+PL "wack2"
+cal "HOW DOES HE KNOW?!" with hpunch
+PL "wack2"
+goo "THAT SUMS UP MY WHOLE LIFE!"
+PL "wack2"
+go "I JUST WANT A GIRLFRIEND!"
+PL "wack2"
+cal "DAMN YOU MONTY AND YOUR PERFECT SEX LIFE!"
+PL "wack2"
+ben "WHAT CAN WE DO, MISTER PURPLE CAT?!"
+PL "wack2"
+goo "I DON'T WANNA DIE ALONE!"
+t "Do not fret, I was once just like you!"
+hide dogcry zorder 2
+show dogsad zorder 2
+hide buncry at left4 zorder 1
+show bunsad at left4 zorder 1
+hide feneccry at left2
+show fenecsad at left2
+hide goatcry at left
+show goatsad at left
+hide carcry at left5
+show carsad at left5
+go "Really?!"
+goo "But you look so cool!"
+goo "With those extravagant clothes and sunglasses."
+hide cat20glasses
+show cat20glassesmad at right
+PM "bread" fadein 3.0
+t "HEY!" with hpunch
+t "Do I look like a liar to you?!"
+hide dogsad zorder 2
+show dogside zorder 2
+hide bunsad at left4 zorder 1
+show bunside at left4 zorder 1
+hide fenecsad at left2
+show fenecside at left2
+hide goatsad at left
+show goatside at left
+hide carsad at left5
+show carside at left5
+"They exchange unsure glances through their previous tears of realization."
+cal "no...?"
+hide cat20glassesmad
+show cat20glasses at right
+t "Exactly, so listen close."
+hide dogside zorder 2
+show dog zorder 2
+hide bunside at left4 zorder 1
+show bun at left4 zorder 1
+hide fenecside at left2
+show fenec at left2
+hide goatside at left
+show goat at left
+hide carside at left5
+show car at left5
+"The five guys lean in and listen carefully to the cat, who's spouting empty but attention catching words from start to finish...."
+t "Everything can change!"
+t "And I'm here to do just that."
+t "Now tell me, how many of you are first years, precisely?"
+hide dog zorder 2
+show doghand zorder 2
+hide bun at left4 zorder 1
+show bunhand at left4 zorder 1
+hide fenec at left2
+show fenechand at left2
+hide goat at left
+show goathand at left
+hide car at left5
+show carhand at left5
+"All of them, except the caracal, raise their hands."
+"He looks around like he had committed a crime as he notices the other's raised hands."
+hide cat20glasses
+show cat20bored at right
+t "The boss lowers his sunglasses."
+y bored"Are you talking to yourself now?"
+hide doghand zorder 2
+show dogsur zorder 2
+hide bunhand at left4 zorder 1
+show bun at left4 zorder 1
+hide fenechand at left2
+show fenecsur at left2
+hide goathand at left
+show goatsur at left
+t "He approaches the unsuspecting feline."
+show dogsur at left2 zorder 2 with move
+show bun at left2 zorder 1 with move
+show fenecsur at left5 with move
+show goatsur at left5 with move
+show cat20bored at center zorder 1 with ease
+show carhand at left4 zorder 2 with move
+"The others take a couple of steps back, leaving the poor caracal just inches away from the crazy cat."
+t "With his... knitted sweater and nervous pose."
+t "He still sees himself as a mighty predator, doesn't he?"
+cal "N-no s-sir."
+t "Then tell me, what year are you supposed to be in?"
+show carblush1 at left4 zorder 2
+cal "I-I... uhm, second year?"
+cal "And part of the Defender's Shard..."
+hide carblush1 zorder 2
+t "HA!"
+t "I see..."
+"Tate holds the poor boy's chin and inspects his head on all sides, letting go a second after, unimpressed."
+show cat20bored at right zorder 1 with ease
+t "I'll come back to you..."
+show carhand at left5 zorder 2 with move
+t "Now, how many of you possess magical abilities?"
+show dogsur at center zorder 2 with move
+show bun at left4 zorder 1 with move
+show fenecsur at left2 with move
+show goatsur at left with move
+hide dogsur zorder 2
+show doghand zorder 2
+hide bun at left4 zorder 1
+show bunhand at left4 zorder 1
+hide fenecsur at left2
+show fenechand at left2
+hide goatsur at left
+show goathand at left
+hide carsur at left5
+hide carhand
+show carhand2 at left5
+"All of them raise their hands, and the caracal relaxes for the moment."
+t "Good."
+t "And how many of you are members of the Sorcery Shard as of today?"
+hide doghand zorder 2
+show dogsad zorder 2
+hide bunhand at left4 zorder 1
+show bunsad at left4 zorder 1
+hide fenechand at left2
+show fenecsad at left2
+hide goathand at left
+show goatsad at left
+hide carhand2
+show carsad at left5
+"Nobody raises anything."
+hide dogsad zorder 2
+show dogsur zorder 2
+hide bunsad at left4 zorder 1
+show bun at left4 zorder 1
+hide fenecsad at left2
+show fenecsur at left2
+hide goatsad at left
+show goatsur at left
+hide carsad at left5
+show carsur at left5
+hide cat20bored
+show cat20glassesmad at right with hpunch
+"Tate slams the table with his hands, leaning in and scaring everyone again."
+t "HERE IS YOUR FIRST MISTAKE!"
+t "You're all wasting their efforts and abilities."
+hide dogsur zorder 2
+show dogsad zorder 2
+hide bun at left4 zorder 1
+show bunsad at left4 zorder 1
+hide fenecsur at left2
+show fenecsad at left2
+hide goatsur at left
+show goatsad at left
+hide carsur at left5
+show carsad at left5
+ap "T-their?"
+t "YOUR PARENTS'!"
+t "SOCIETY'S!"
+t "MONTY'S!"
+goo "NOT MONTY!"
+hide cat20glasses
+show cat20glassesmad at right
+t "How can you ever look any of them in the eyes while defaming their legacy?"
+t "You're playing a fantasy game, about being superhero adventurers, but you do not realize..."
+t "YOU CAN BE THAT IN REAL LIFE!"
+t "Don't you want to achieve that goal?"
+t "Don't you wanna fuck a dragon in real life?"
+ben "HELL YEAH!"
+t "And possibly get normal partners along the way as well?"
+"They slowly nod."
+t "And how are you going to stop being losers if you don't learn to touch grass and use your best weapons against Nightfallen?"
+t "Magic!"
+hide dogsur zorder 2
+show dogcry zorder 2
+hide bun at left4 zorder 1
+show buncry at left4 zorder 1
+hide fenecsur at left2
+show feneccry at left2
+hide goatsur at left
+show goatcry at left
+hide carsur at left5
+show carcry at left5
+"So far, he managed to make three of them cry twice and one of them vibrate with the prospect of courting a dragon."
+un "I thought these were considered 'adults' in your kind."
+"They... are."
+un "Fascinating."
+goo "*sob* I want-*sob* I want to join the Sorcery Shard..."
+t "You... you want to join?"
+"Most of them nod vigorously."
+hide cat20glasses
+show cat20glassesmad at right
+t "There we go, CHANGING OUR MINDS, HUH?!"
+t "A LITTLE LATE FOR THAT!"
+"What is he doing?"
+ben "L-late?"
+hide cat20glassesmad
+show cat20glasses at right
+t "I don't even know what to say, the demand is pretty high, you have to be really lucky to get in at this point..."
+cal "But... it's only been a day and-"
+t "THAT'S TOO LATE!"
+t "People got in line months ago!"
+ben "Please mister cat! I need to get in!"
+go "I can't afford to bring shame on my family's name!"
+goo "I want to have super cool magical adventures in real life!"
+ap "I want to impress cute girls with my magic!"
+ben "I want to impress cute guys with my magic!"
+hide dogcry zorder 2
+show dogsad zorder 2
+hide buncry at left4 zorder 1
+show bunsad at left4 zorder 1
+hide feneccry at left2
+show fenecsad at left2
+hide goatcry at left
+show goatsad at left
+hide carcry at left5
+show carsad at left5
+hide cat20glasses
+show cat21bored at right
+t "*sigh*, fine, I'll see what I can do."
+t "Here, sign your name on this list and I might be able to convince the leader of the Sorcery Shard to let you in."
+t "Although it's not a promise."
+t "And you'll owe me after this."
+hide dogsad zorder 2
+show dogsmile zorder 2
+hide bunsad at left4 zorder 1
+show bunsmile at left4 zorder 1
+hide fenecsad at left2
+show fenecsmile at left2
+hide goatsad at left
+show goatsmile at left
+hide carsad at left5
+show carhand at left5
+goo "THANK YOU!"
+show fenecsmile at right2 with move
+ap "WE ARE SO GRATEFUL!"
+show fenecsmile at left2 with move
+show goatsmile at right2 with move
+ben "WE'RE IN YOUR DEBT!"
+show goatsmile at left with move
+show dogsmile at right2 with move
+go "LONG LIVE OUR PURPLE KING!"
+show dogsmile at center with move
+show bunsmile at right2 with move
+"The four first years sign our list."
+show bunsmile at left4 with move
+"I'm just standing there, flabbergasted..."
+un "I'm surprised as well."
+un "He's REALLY good at manipulating, which I thought was MY area of expertise."
+un "Even if those five seem dumber than freshly birthed cubs."
+un "Aren't 'nerds' supposed to be highly intelligent?"
+"Smart, not wise."
+un bored"Ah, that explains the whole 'you' situation..."
+"What's that supposed to mean?"
+un "You know."
+"..."
+un "Maybe hanging around this cat won't be as bad as I thought."
+hide cat21bored
+show cat21mad2 at right
+y awkward"W-well, glad we got all of that sorted out, I guess we'll see you all at the auditions."
+y "Come on, Tate, let's go and-"
+t "Hold on."
+hide dogsmile zorder 2
+show dogsur zorder 2
+hide bunsmile at left4 zorder 1
+show bun at left4 zorder 1
+hide fenecsmile at left2
+show fenecsur at left2
+hide goatsmile at left
+show goatsur at left
+"Tate stares at the caracal with squinted eyes."
+"At least I'm assuming that's what they'd look under the glasses."
+hide dogsur with moveoutleft
+hide bun with moveoutleft
+hide fenecsur with moveoutleft
+hide goatsur with moveoutleft
+t "You."
+show cat21mad2 at center with move
+"The others, once again leave space for the two of them."
+cal "M-me?"
+t "Why aren't you signing?"
+cal "I-I'm in my second year."
+hide cat21mad2
+show cat21simple
+t "Did I stutter?"
+t "Did... did anyone hear me stuttering?"
+t "Do I have a stuttering problem, by any chance?"
+t "A-a-are m-my wo-words get-getting t-tangled b-be-before they c-come out?"
+hide cat21simple
+show cat21mad2
+"The other four shake their heads frantically."
+t "Come closer."
+show carhand at left with move
+cal "..."
+t "Closer."
+show carhand at left2 with move
+t "When was the last time you had sex, son?"
+"Son...?"
+cal "I..."
+show cat21mad2 at right2 with ease
+t "When was the last time you grabbed a piece of ass and really just buried your face in that thing and went-"
+hide cat21mad2
+show cat21brr at right2
+t"BRRRRRRR!"
+cal "Uhmmm..."
+hide cat21brr
+show cat21bored at right2
+hide carhand
+show carblush1 at left2
+cal "I-I'm kind of a vn...."
+t "What was that?"
+cal "I'm sorta of a vgin...."
+hide cat21bored
+show cat21mad2 at right2
+t "I CAN'T HEAR YOU!"
+hide carblush1
+show carblush2 at left2
+cal "I'M A VIRGIN!"
+t "..."
+t "I see."
+hide carblush2
+show carblush3 at left2
+t "Come here."
+show cat21mad2 at right with move
+show carblush3 at center with move
+"He guides the guy with a hand on his back, the difference in height is hilarious compared to the power dynamic."
+"Tate brings him two feet in front of me."
+t "Look at this guy, do you think he's hot?"
+y "Huh?"
+cal "Y-yeah?"
+t "Would you fuck him?"
+y blush2"What the hell?"
+cal "Yes."
+un bored"Wow, no hesitation."
+un "Good for you I guess."
+t "Give him a kiss then, right here, right now."
+hide carblush3
+show carblush2
+"The caracal looks back at his fellow ner-"
+"I mean geeks, that are all giving him the thumbs up."
+"Is nobody gonna ask my opinion???"
+"He takes a deep breath, then-"
+hide carblush2 with dissolve
+show carkiss with dissolve
+"Leans forward with his eyes closed and lips at the ready."
+un scared"Dodge!"
+show carsur
+hide carkiss with hpunch
+PL "falling"
+"I practically jump backwards, hitting the floor."
+hide carkiss
+show carsur with hpunch
+y blushmad"What the ACTUAL fuck?!"
+"I thought they were joking!"
+t "YOU SEE THAT?!"
+t "See how disgusting you are?"
+t "He would've accepted the kiss, and maybe even gone on a date with you after, IF you had accomplishments inside the Sorcery Shard!"
+t "Instead of wasting your time in whatever other, inferior Shard you chose."
+hide carsur
+show carblush3
+cal "I-is that true?"
+"He stares at me with wide eyes."
+menu:
+"Uhmmmm...."
+"Yes.":
+jump yeskiss
+"Nope.":
+jump nokiss
+"I would date you anywhere, anytime, hot stuff~":
+jump hotkiss
+label yeskiss:
+y simple"Ermm, yes?"
+scene classroom2
+show cat21bored at right
+show carsmile
+cal "Hell yeah..."
+jump afternerdkiss
+label nokiss:
+y bored"No way..."
+scene classroom2
+show cat21bored at right
+show carsad
+"He seems disappointed."
+t "Of course he says that now!"
+t "You are so pathetic that he doesn't believe in your abilities at all!"
+t "You gotta show him you can do it!"
+hide carsad
+show carsmile
+cal "Y-yeah, yeah, you're right!"
+cal "I'll impress him!"
+cal "I'll impress everyone!"
+cal "I'll get all the ass!"
+"Tate gives me a side eye for almost ruining his manipulation attempt."
+jump afternerdkiss
+label hotkiss:
+scene classroom2
+show cat21bored at right
+show carblush3
+y smug"Hell yeah, hot stuff~"
+y "I only jumped out of surprise."
+y "In fact, how about we get out of here right now and make out somewhere private."
+y "And maybe I can even give you a taste of something else as well."
+"The feline blushes heavily before Tate intervenes."
+hide cat21bored
+show cat21mad2 at right
+t "Hahaha."
+hide cat21mad2
+show cat21mad at right
+t "HA!"
+t "See how he's mocking you?"
+t "He's making fun of you!"
+hide carblush3
+show carsad
+cal "Oh...of course."
+hide cat21mad
+show cat21smug at right
+t "But you can show him you're good enough to be made out with."
+t "And maybe more."
+t "You just have to sign."
+hide carsad
+show carsmile
+"The cat's words are making these guy's ears work like a roller-coaster the whole time, going up, down, making loops of excitement."
+"At his final statement, they remain raised high, twitching lightly."
+jump afternerdkiss
+label afternerdkiss:
+scene classroom2
+show cat21smug at right
+show carsmile
+show carsmile at right2 with move
+"He walks towards Tate, holding the list and signs."
+show carsmile at center with move
+cal "I'm going to quit the Defender's Shard right now!"
+t "Yeah, that's the spirit!"
+"The other nerds cheer as well."
+t "Good job!"
+t "Don't forget to come back for this beast when you've defeated a thousand Nightfallen with your magic!"
+show cat21smug at right with hpunch
+"He slaps my back a few times."
+y simple"ow."
+"Tate collects the list with five more signatures now on it."
+show cat21fire at right with dissolve
+hide cat21smug
+t "Pleasure doing business with you boys, and don't forget, the secret to having bitches is cool magic."
+"He shoots out some mini fireworks from his fingertips, at which they applaud."
+show dogsur at left with moveinleft
+ben "Wait!"
+ben "You never told us your name!"
+t "My name...?"
+t "Heh."
+hide cat21fire with moveoutright
+stop music fadeout 2.0
+t "Just call me Master."
+scene hallway20 with longdissolve
+show cat20ec with moveinleft
+PM "happy2"
+"Finally, we get to leave the room, with half the list filled and five nerds left in awe."
+show list2 with dissolve
+y simple"Wow."
+t "I know, I'm awesome, aren't I?"
+hide list2 with dissolve
+y bored "I can't believe you whored me out like that."
+hide cat20ec
+show cat20smug
+t "Ah, that...well, you can't bake a cake without breaking a few eggs, or something like that."
+t "But come on, you were impressed, admit it."
+y pf"Ok, ok, it was pretty cool seeing you manipulate the insecurities of a group of young adults, I admit."
+y simple"Now I'm surprised you didn't finish that list sooner."
+t "We can call this teamwork, after all, I wouldn't have known there are people just chilling in a random classroom if it weren't for you."
+hide cat20smug
+show cat20simple
+t "Seriously, on the first day?"
+t "I'll never understand nerds."
+y "Me neither."
+un "Aren't you a nerd too?"
+un "I can see some memories of you being preeeetty excited about a poetry grade."
+un simple"Oh, and here is you crying over a 97 percent on an Algebra test just two years ago!"
+"Stop going through my brain..."
+"I was... a cool nerd?"
+un bored"Yeah, sure."
+t "How'd you do it?"
+y "Hm?"
+t "Knowing where they were, how'd you know?"
+y "I have good hearing."
+y "Or instincts?"
+t "Hmmm... Alright, I'll buy that excuse for now."
+t "Even if it's total bs."
+t "But I'll require a more detailed explanation in the future."
+hide cat20simple
+show cat20smile
+t "Do you have any more ultra instincts up your sleeve to find people?"
+"I look around, just as a somewhat familiar black panther comes around the corner."
+y s"I don't think we'll need any."
+hide cat20smile
+show cat20smileright
+y "Look."
+y "It doesn't seem like he spotted us yet."
+t "Isn't that one of the recommended students, what's his face?"
+t "I think it was Kale?"
+y confused"What? No."
+y "That was so wrong it's not even funny."
+y "It's Coal."
+t "Ooooh, I really really want to get him!"
+t "Merina would be so happy!"
+y simple"Then let's make a plan before we approach him."
+t "He looks a little lost..."
+hide cat20smileright
+show cat20smug
+"Tate grins widely."
+t "Do we dare?"
+y "Dare what?"
+t "Scam him."
+y worried"No! Tate, no!"
+t "Why nooot?"
+t "He for SURE has a ton of magic, and he looks nice enough to be an easy target, kind of like you, AND if we get him, Merina would be super impressed with me."
+menu:
+"Should we scam him for an easy signature or risk losing him?"
+"No way...":
+jump noscam
+"Fine...":
+jump scam
+label scam:
+PM "catjazz" fadein 4.0
+y bored"Fine, let's not risk it, we do need that signature."
+t "Yeah!"
+hide cat20smug with moveoutright
+t "And if anything goes south, we can play it off as a joke."
+scene hallway20 with dissolve
+"We walk towards the lost panther wearing a worried face."
+show coalnoworry at left2 with moveinleft
+y "Hi there."
+show cat20smile at right2 with moveinright
+t "Hey!"
+co "Oh, hello."
+show coalnosimple at left2
+hide coalnoworry
+y "Do you need any help? You seem lost."
+co "No thank you, I'm fine, I was just waiting for someone, but they're a little late."
+t "Are you perhaps a first year?"
+hide coalnosimple
+show coalno at left2
+co "I am, how'd you know?"
+co "Am I that obvious?"
+t "I don't see a badge on you and first years are usually the ones that look the most confused."
+co "Makes sense."
+t "Have you joined the Shard yet?"
+hide coalno
+show coalnosimple at left2
+co "'The' Shard?"
+co "Don't you mean 'a' Shard?"
+y "No, you see, as a first year, you HAVE to join the Sorcery Shard."
+hide cat20smile
+show cat20smug at right2
+t "Yep, it's a rule."
+y "You can switch out later."
+co "I didn't know that."
+t "Don't worry, this guy is a recommended student and even he didn't know."
+hide coalnosimple
+show coalno at left2
+co "Hey, I'm a recommended student as well!"
+y smug"You don't say!"
+un "Abort, abort!"
+"What's wrong?"
+un "This guy has no magic, I sense NOTHING coming from him."
+"Shit..."
+"I should bring this up then."
+y s"There is just one little thing we need to know before you can join."
+y "Do you perhaps have any cool magic to show us?"
+co "Unfortunately, I have no magic."
+hide cat20smug
+show cat21bored at right2
+t "Rats..."
+t "Waste of time."
+un "Hold up, I sense a strong aura, but it's coming from behind him."
+un "Perhaps he's hiding a very small magical person in his back pocket."
+"I start circling him slowly, and sure enough, behind him, perhaps not a person, but against the wall sits a prism shaped device."
+un "That's it! That thing looks powerful."
+un "I bet it's super magical."
+"Yet another conversation topic."
+y "Hey what's that?"
+hide cat21bored
+show cat20simple at right2
+show coal at left2 with dissolve
+hide coalno
+y "It looks pretty magical to me."
+co "Oh, that? It's my-"
+hide cat20simple
+show cat20 at right2
+t "Ooh, let me see!"
+show cat20 at left4 with move
+hide coal
+show coalnoworry at left2
+show cat20 at right2 with move
+"The cat takes it out of Coal's hands with great force, which scares him a lot, for good reason."
+co "B-be careful with it, please."
+co "In fact, why don't you just give it back to-"
+hide cat20
+show cat20simple at right2
+show coalnoworry at center with ease
+t "Oops..."
+"Autodestruction sequence initialized...2... minutes remaining."
+un "Oh, you little fool."
+hide coalnoworry
+show coalnosimple at center
+show coalnosimple at right2 with move
+hide coalnosimple
+show coalsimple at right2
+show coalsimple at left2 with move
+"Coal snatches it out of his hands and starts to disassemble it on the ground."
+hide cat20simple
+show cat21scared at right2
+show cat21scared at right with ease
+t "I think I'll telepo-"
+"I grasp his shoulder and hold him in place."
+y pf"Don't even think about it, we're seeing the end of it."
+"We watch Coal with held breaths as he unscrews some bolts and presses some buttons."
+"Thankfully, he manages to shut his device off after a few agonizing moments."
+"Reset initialized."
+"Time remaining, 28 hours, 21 minutes."
+co "Great..."
+hide cat21scared
+show cat21simple at right2
+y worried"I am SO sorry, Coal!"
+y "We shouldn't have touched your thing."
+show coalsadsmile at left2
+hide coalsimple
+y simple"That sounded wrong."
+y worried"We didn't know it was so sensitive!"
+y pf"No, still wrong..."
+y sad"We're very sorry!"
+"I'm shaking right now, who knows how much that thing costs."
+y "L-let me pay yo-"
+"I open my wallet to find a lone credit card and some change, at the sight of which I panic."
+y scared4"Ah!"
+hide cat21simple
+show cat20simple at right2
+y scared3"Tate, money, NOW!"
+"The cat struggles to reach some inner pockets on his attire hastily as well."
+t "I-I have, uhm."
+t "Do you take graham crackers for repairs?"
+co "Guys, chill out."
+co "It's not a big deal, you didn't break anything."
+co "But if you were to damage it, there is no price for repairs, because there's only one of these babies in the world."
+y s"Phew."
+y "Another day, another priceless artifact spared."
+"I hit Tate with my elbow as I notice his apathetic expression."
+hide cat20simple
+show cat20confused at right2
+t "Ouch."
+t "Yeah, I'm sorry, although I'm still interested in whatever that was."
+t "Is it a bomb?"
+y surprised"*Gasp*!"
+y "Is it?"
+co "*sigh*"
+co "No, it's not."
+co "It's... a thing."
+"Very descriptive."
+co "And it's fine, it's my fault anyway."
+y confused"How is it ever your fault in this situation?"
+hide cat20confused
+show cat21bored at right2
+t "Shhh, he said it's his fault."
+hide cat21bored
+show cat21simple at right2
+hide coalsadsmile
+show coal at left2
+co "I was warned about an 'eccentric purple cat' and his shenanigans."
+co "More so I was told to run the opposite direction if I ever spot him."
+t "You heard about me?"
+hide coal
+show coalsadsmile at left2
+co "Honestly, I thought he'd be some kind of sex predator, not a tech menace."
+co "And I made the mistake of standing my ground."
+hide cat21simple
+show cat21spark at right2
+t "Cody, he heard about me."
+y "Not in a good way..."
+y "Sooo, your device is going to be alright?"
+co "Yeah, I just need to wait for it to reset."
+co "Kind of sucks that I won't be able to use magic for a while."
+hide cat21spark
+show cat20ec at right2
+t "So it IS a magic device!"
+hide coalsadsmile
+show coal at left2
+co "Yes, in fact, it's one of the main reasons I got into the academy."
+co "I told you before that I don't have magic of my own, but with this little guy, I can cast a large variety of spells."
+y "That's so cool!"
+y "What Shard were you thinking of joining?"
+hide coal
+show coalec at left2
+"He looks at our wide eyed faces and chuckles."
+hide cat20ec
+show cat20surprised at right2
+co "Heh, give me that list."
+t "Seriously?!"
+hide cat20surprised
+show cat20ec at right2
+t "Appreciate it, you're saving my skin."
+show list3 with dissolve
+t "Awesome!"
+y ec"Thank you so much!"
+hide list3 with dissolve
+hide coalec
+show coalsmug at left2
+co "Why are you thanking me?"
+co "Isn't this 'mandatory'."
+hide cat20ec
+show cat21mad2 at right2
+y pf"Errm, yes, yes it is."
+"Tate hits me lightly with his elbow back."
+hide coalsmug
+show coalec at left2
+co "Heh, it's ok, I know you were trying to 'scam' me, I was warned about this too."
+co "But I wanted to sign up for the Sorcery Shard anyway, so it's your lucky day."
+hide cat21mad2
+show cat21blush at right2
+"Both me and Tate are blushing from embarrassment, while Coal laughs."
+co "Don't feel bad, if you want, you can make it up to me later, I'll find you whenever the time comes."
+t "Welp, I'm never scamming anyone again."
+co "Glad to hear it, good luck on your search, I'll go search for my friend elsewhere."
+t "Before you go, what name did the person use when he warned you about me?"
+hide coalec
+show coalsimple at left2
+co "Uhmm, I think it was... Tate?"
+hide cat21blush
+show cat21bored at right2
+t "Damn it..."
+co "Is that not your name?"
+t "It is... kinda."
+co "Kinda?"
+t "It's a whole thing."
+hide cat21bored
+show cat20ec at right2
+t "Cya later."
+hide coalsimple
+show coal at left2
+y ec"Bye, hope you find your friend, and sorry again!"
+co "Good luck to you as well, in whatever trouble you decide to get in next."
+hide coal with moveoutleft
+scene hallway20
+show cat20simple at right2
+show cat20simple at center with ease
+t "Told you it was a bad idea to try to scam him..."
+y pf"You-"
+y bored"*sigh*, never mind."
+$ scam+=1
+jump aftercoal
+label noscam:
+PM "catjazz" fadein 4.0
+hide cat20smug
+show cat20bored
+y simple"No."
+y "We really shouldn't."
+y s"Plus, he might just agree to join without having to scam him."
+t "Ughh, fine, but if he refuses, it's your fault."
+hide cat20bored with moveoutright
+y "Fair enough."
+scene hallway20 with dissolve
+show coalnoworry at left2 with moveinleft
+"We walk towards the lost panther wearing a worried face."
+y "Hi there."
+show cat20smile at right2 with moveinright
+t "Hey!"
+co "Oh, hello."
+y ec"Do you need any help? You seem lost."
+co "No, no thank you, I'm fine, I was just waiting for someone, although they're sure taking their time to show up..."
+t "Are you perhaps a first year?"
+hide coalnoworry
+show coalno at left2
+co "I am, how'd you know?"
+co "Am I that obvious?"
+t "I don't see a badge, and first years are usually the ones that look the most confused."
+co "Read like a book."
+co "Erm, I'm Coal, by the way."
+y "Right, where are our manners, I am-"
+co "Cody."
+co "Yeah, I heard about you, at today's announcements."
+y "I'm flattered you remembered."
+co "And you are... Tate, right?"
+hide cat20smile
+show cat21bored at right2
+show coalnosimple at left2
+hide coalno
+t "Damn it, why do my other names not stick to people?"
+co "Is that... not your name?"
+t "It is, but it's like, a whole thing, you wouldn't understand."
+co "Oh."
+t "At least you've heard of me, that's a big win."
+co "Honestly, I was told about an eccentric purple cat in a crop top, and was warned to run away in the opposite direction as soon as I saw them."
+hide cat21bored
+show cat21spark at right2
+t "He heard about me."
+hide coalnosimple
+show coalno at left2
+co "At first I thought you'd be some kind of sex predator, haha."
+t "He really heard..."
+y pf"Bad things about you..."
+hide cat21spark
+show cat21smile at right2
+t "All publicity is good publicity, my dear Cody."
+y bored"Factually untrue."
+y "Anyway."
+y "I'll get straight to the point."
+y s"Have you joined a Shard yet?"
+co "Not yet, but I've made a decision already, just need to go to the leader to sign."
+hide cat21smile
+show cat20vibrate at right2
+t "May I ask what Shard that is?"
+"Tate is visibly nervous and shaking."
+co "Why, the best one there is, obviously."
+t "And that iiis...?"
+hide cat20vibrate
+show cat21simple at right2
+co "The Defender's Shard."
+"The cat's tail drops and mine comes lower as well."
+y simple"I see..."
+hide cat21simple
+show cat21smile at right2
+t "Well, no time to linger and sulk, let's go find more people!"
+"His mood got better in an instant, although I could still feel sadness behind his words."
+hide coalno
+show coalnosimple at left2
+y awkward"A-alright, sorry Coal, we're on a strict schedule and we have to go, but it was nice meeting you."
+co "Hold on, that's it?"
+hide cat21smile
+show cat21simple at right2
+t "What do you mean?"
+co "I thought the infamous 'Purple Demon', as an anonymous encounter mentioned, would at least TRY to scam me into signing into the Sorcery Shard."
+hide cat21simple
+show cat21spark at right2
+t "Wow, that's a cool name, maybe I should adopt it."
+t "And hey, you heard about my list too?"
+t "Just what DON'T you know?"
+hide coalnosimple
+show coalno at left2
+co "Sorry, I was just curious if you'd do it, but I guess a certain someone had a positive impact on you already."
+"He looks at me with a smug expression."
+y simple"Are you saying you lied about-"
+co "Joining the defenders?"
+co "Yep, I actually wanted to join the sorcerers from the start."
+hide cat21spark
+show cat20ec at right2
+"Tate's mood improves again, but this time it feels genuine."
+y simple"Hold on, do... do you have any magic, we forgot to ask."
+co "Nope, none whatsoever."
+hide cat20ec
+show cat21simple at right2
+"Another tail drop from the cat follows suit."
+hide coalno with moveoutleft
+co "I do however, have this."
+show coal at left2 with moveinleft
+"He gestures to the device resting by the wall, which he picks up and places at his side."
+co "It can create magic with the use of energy."
+hide cat21simple
+show cat20surprised at right2
+t "Cool!"
+y surprised"Any kind of magic?"
+co "Mostly offensive, but it can do some situational things too."
+co "So yes, I will be able to pass the assessment if that's what you were worried about."
+y awkward"No offense."
+hide cat20surprised
+show cat20ec at right2
+t "None taken, now sign PLEASE!"
+"He basically shoves the clipboard in Coal's face."
+"He signs, unbothered by Tate's enthusiasm."
+co "There."
+co "What about you two, what brings you in this Shard?"
+hide cat20ec
+show cat20smug at right2
+t "I can fly and teleport."
+co "Nice! Sounds handy."
+y pf"My magic is... situational."
+co "I see."
+co "Here."
+show list3 with dissolve
+t "Awesome, thanks again!"
+hide list3 with dissolve
+co "My pleasure, good luck on your search, I'll go search around for my friend."
+hide coal with moveoutleft
+y ec"Bye, hope you find your friend, and sorry again!"
+scene hallway20
+show cat20simple at right2
+show cat20simple at center with ease
+t "Can't believe not scamming him worked..."
+y "Sometimes, not being an asshole pays off."
+t "It would appear so."
+jump aftercoal
+label aftercoal:
+PM "happy2" volume 0.3
+scene hallway20
+show cat20ec
+t "With that, we have six!"
+t "If my math is right, that makes it more than half!"
+t "How much time do we have left?"
+y simple"Let's see...hmm, oh."
+hide cat20ec
+show cat21simple
+y simple"Twenty minutes."
+t "TWENTY?"
+t "What do we do?"
+y bored"We could offer up our bodies in exchange for signatures?"
+hide cat21simple
+show cat20ec
+t "Great idea!"
+y simple"W-wait, no, I was joking."
+hide cat20ec
+show cat21scared
+t "Right, so was I... definitely joking."
+un "I spotted three more people, two to your left and another one straight ahead."
+"Thanks, Scribbles, you're super helpful!"
+un eyeroll"The things I do for my subjects."
+hide cat21scared
+show cat20smile
+y s"I think we should split up."
+y "You take this left hallway and I'll go straight ahead, meet me back here in fifteen minutes."
+t "Good idea, we can cover up more ground this way."
+t "Who takes the list?"
+y "Just keep it, I'll get the names of whoever I find and I'll sign them myself."
+t "Roger that."
+hide cat20smile with moveoutright
+"I turn around, preparing to sprint, but the soft voice of the cat stops me."
+show cat21sadsmile at right with moveinright
+t "Hey, Cody..."
+t "Thanks again, for doing this..."
+t "I really need to complete this list, more than you know."
+y ec"I'm happy to help, I promise I'll get you those signatures no matter what."
+"He smiles, but behind the curved lips are a pair of eyes lost in thought."
+"More than I know?"
+"I know well enough the taste of detention, even if I've only gotten it once in my life."
+un "Maybe here they're being tortured in detention, you know, like younglings are supposed to be treated in the first place."
+stop music fadeout 2.0
+hide cat21sadsmile with moveoutright
+"After another moment of silence, we both sprint in our designated directions."
+scene hall with dissolve
+PM "jazz4" fadein 3.0 volume 0.5
+un "How come you didn't choose the path with the two people."
+y simple"I'm not confident enough in my persuasive abilities, and Tate seems to know how to get what he wants from people."
+un tease"Can he get a dick from you as well?"
+y smug"He can have my heart."
+un eyeroll"Bleh, romance, disgusting."
+un "I'm only interested in carnal pleasure."
+y s"You'll have to get used to it from now on."
+un bored"That is to say, you think you can actually get in his bed?"
+un curious"Actually, scratch that, why would you WANT to get in his bed?"
+y smug"He's hot?"
+un eyeroll"I suppose that's kind of true, for someone that thinks with their dick, at least."
+un simple"Hey, careful, here he comes."
+PL "thud"
+scene black
+"I round the corner and plant my face directly into someone's chest."
+st "ow..."
+y awkward"Sorry, sorry, I should've been more careful!"
+scene hall with dissolve
+un ang"I told you to be careful, you fucking troglodyte."
+un bored"Why do I ever bother?"
+show connor with dissolve
+st "It's no problem, it happens when you're hurrying, I suspect you're a first year as well?"
+hide connor
+show connorsur
+y scared4"YES!" with hpunch
+"That was a little loud."
+"I already managed to startle him, goodbye first impressions."
+hide connorsur
+show connor
+y awkward"Sorry, I'm just looking for first years that haven't joined a Shard yet, are you one by any chance?"
+st "I am, what's up?"
+y s"Awesome! Name's Cody, yours?"
+con "Connor."
+un bored"Douchebag."
+y "Are you perhaps interested in joining the Sorcery Shard?"
+con "Not really, I was thinking of becoming a slayer."
+y simple"Oh... do you not have any magic?"
+con "I do, but I'm just more interested in working alone in the future."
+y worried"But, but..."
+con "Would that be all?"
+con "Can I go?"
+con "Unless you want to sue for damages, you look like you hit a brick wall, not a person."
+"I stand up straighter, arrange my crooked tie, and try to keep my emotions under control."
+y "Wait, what can I do to convince you?"
+y "This is really important to my friend."
+con "I don't know your friend, so not to be rude, but I don't really care."
+show connor at right2 with ease
+con "Now if you'll excuse me-"
+y "Hold on..."
+show connor at center with ease
+"Damn it, I don't know how to convince him, what would Tate do?"
+y "I'll..."
+y determined"I'll suck you off... right here, right now, if you join the Sorcery Shard."
+un "That's definitely not what he'd do..."
+un "Slut."
+hide connor
+show connorsur
+con "Oh shit, for reals?"
+y "Yes!"
+hide connorsur
+show connor
+con "You and every other guy in this place..."
+y pf"Say what?"
+con "In fact, I'm pretty sure a lot of guys would pay ME to let them have a go at my cock, I'm not going to make such an important decision for five minutes of heaven."
+un tease"He really slapped you with reality."
+show connor at right with ease
+con "So if you don't mind I'll just-"
+y worried"WAIT!"
+hide connor
+show connormad at right
+con "Ughh, what now?"
+y worried"Please, I'll do anything."
+show connormad at center with move
+y "A-and, you don't even have to be a member for life, you can just switch shards if you hate it so much in sorcery."
+y "Doesn't that sound like a decent deal?"
+con "You're not wrong... 'anything' you say?"
+y determined"Anything."
+hide connormad
+show connor
+con "You're... one of those special guys aren't you?"
+con "A 'recommended student', I believe you're called."
+y s"Yes, I am."
+con "..."
+con "What are your powers?"
+y "I can manipulate energy, and I have some supportive abilities on the side."
+con "Shit, that's pretty good."
+"He thinks for a second."
+con "Fine, listen up."
+y "I'm all ears."
+con "I have the power to copy other's magic, but the problem is that I need their consent, and it lasts for two weeks."
+con "If you let me copy yours, for as long as I'm in the Sorcery Shard, every two weeks, I'll sign your list."
+con "Although I doubt I'll be staying in that shard after the test."
+y simple"Is this going to affect me in any way?"
+con "Only for a minute, you'll feel a bit tired."
+"Do you think it's safe, Scribbles?"
+un bored"Sure, copying abilities usually doesn't bring harm to either parties, especially if you consent."
+un "And copied magic is usually much, much weaker than the original magic, so you're getting the high end of the deal."
+y determined"I accept."
+un squint"You're in luck, this was easier than I thought."
+con "And I'll take a blowjob too."
+y shoked2"What?"
+un bored"Aaand I spoke too soon."
+con "You offered to do it before, it shouldn't be a big deal, right?"
+y worried"But you said-"
+hide connor
+show connormad
+con "Do you see anyone around?"
+con "Nobody else to do it with."
+"The hallways are awfully empty and silent."
+hide connormad
+show connor
+con "And it just so happens I'm in the mood for one, and you're here."
+con "Also, you're not half bad looking."
+menu:
+"Do I do it?"
+"Accept.":
+$ blowjob +=1
+"Might as well, it would make for good practice."
+un "*cough* Whore."
+un "Again."
+y awkward"Alright, let's do it."
+show connor at left with ease
+stop music fadeout 2.0
+con "Cool, then get in."
+"He holds the door of an empty classroom."
+y simple"Although, can we keep it under ten minutes?"
+con "Then you better suck fast."
+scene black with longdissolve
+PM "jazz2" volume 0.4
+"Once I'm inside he blocks the door with a chair."
+con "I don't want surprise visitors."
+y "Good thinking."
+"He guides me towards the back pushing me from behind."
+"He rests his back against a wall and pushes my shoulders down, making me kneel in front of him."
+"I didn't expect to be manhandled like this today, but here we are."
+scene shepbj11 with longdissolve
+Y bored"You don't like wasting time, do you?"
+con"Not when I can have a mouth around my cock in that amount of time."
+"He unbuttons his pants and starts sliding them down, underwear and all."
+scene shepbj1 with dissolve
+scene CGcc1
+"I could notice a large bulge growing as soon as we entered the room, but I am still surprised as his hard cock springs up and hits my chin."
+"It doesn't seem like he is going to do much effort himself, his bored eyes look down at me with a hint of anticipation and annoyance."
+"I don't bother unzipping my own pants, as I'm not necessarily doing this for pleasure."
+"Although I'd be lying if I said I'm not craving having this in my mouth."
+"I start by licking his shaft from base to tip, trying to cover as much surface with my tongue as I can."
+"His cock twitches at the sensation, and a moan or sigh of relief escapes his muzzle."
+"I massage the tip with my fingertips before grabbing the base and fixing it straight towards me."
+"I take a second to get a whiff in, because that's what they sometimes do in movies, right?"
+"I've never done this before, if that wasn't obvious."
+scene shepbj2 with dissolve
+scene CGcc2
+"But that doesn't seem to be a problem for this guy, since as soon as his cock reaches the back of my throat he melts."
+con "Fuuuck... this is pretty good."
+con "Didn't think you'll take it all."
+"I look up at him with a smug glint in my eyes as I start to slowly slide it out until my lips are the only ones holding onto the top of his head, releasing it with a pop."
+"With another lick from the base up, I bring it back in and quicken my pace, making sure my snout hits his belly before moving my head back and repeating."
+con "That's it... don't stop."
+"It turns out the awkward sessions I had in my bedroom with my toys, practicing blowjobs, were not in vain, let's hope the pillow kissing will come in handy as well at some point."
+"His hips move a bit forward as his back slumps lower against the wall, a sign of relaxation and great enjoyment."
+"His teeth are clenched, same goes for his fists."
+"I would assume that means he's close, but it doesn't seem like he wants to say anything about it."
+"I spend another minute hunched over the slab of warm meat that now goes in and out like butter."
+"I've got used to the girth at this point, and the saliva lubing it became enough to drip onto the floor, like a melting popsicle on a summer day, mixed with the precum that can be differentiated by its saltiness."
+scene shepbj3 with dissolve
+scene CGcc3
+"Before I know it, the cock in my mouth starts throbbing, followed seconds later by a thick stream of hot cum, filling my mouth and spilling down both my throat and outside my mouth, gushing through the small gaps between my lips and his shaft."
+menu:
+"The little free space left in my mouth that wasn't occupied by dick is now full of seed."
+"Swallow.":
+"The warm liquid flows deeper into me, and I don't stop it."
+scene shepbj33 with dissolve
+"I slide his cock out, my mouth still tight around it, collecting the dripping cum that was left on it before swallowing everything with a quick tilt of my head, leaving my mouth empty."
+"He seems content by my action."
+con "Good job, this was better than expected."
+con "And we didn't even make a mess."
+"I lick my lips and wipe away any cum left that I can't reach, using a baby wipe from my backpack."
+"I would be lying if I said I didn't enjoy this, even if I'm technically being paid for it... wait, am I-"
+un "A whore?"
+un "Yes."
+"Fuck!"
+"Well, can't do anything about it now..."
+scene black with dissolve
+"He places his now softened member back in his pants and buttons them back up as I get up and we walk out of the room."
+jump signing
+"Spit it out.":
+scene shepbj33 with dissolve
+"Before he's even done squirting everything out I hastily pull his cock out of my mouth, coughing back as much of his seed as I can, making a small puddle on the ground."
+"A warning would've been nice!"
+con "Great..."
+"Through teary eyes I see him make a hand gesture, the next second the puddle flies out the window."
+y hurt2"*Cough* W-what was that about?"
+un "The cum bender!"
+con "I can control liquids, got the ability from another first year earlier."
+y simple"Let's hope nobody was walking by this window outside."
+scene black with dissolve
+"I get back up and we walk out of the room."
+jump signing
+"Nope nope nope nope nope.":
+scene hall
+show connor
+y awkward"No no no no no..."
+hide connor
+show connormad
+con "No?"
+y "No."
+y "That comment from earlier? Haha, I was just joking."
+hide connormad
+show connor
+con "Is that so?"
+con "Alright then."
+show connor at right with ease
+con "Bye."
+y "Wait wait wait!"
+y "Please!"
+y "Is my magic not good enough?"
+con "You teased me already, so no, I need more."
+con "If you have nothing extra to offer then I'm not interested."
+"Damn it, why does this guy have to ask for such a reasonable and fair exchange?"
+"Can't he just accept a flying kiss or something?"
+un "You're not that hot."
+y determined"How about I throw some cash instead?"
+show connor at center with move
+con "Such a big deal for ya, huh?"
+con "I'm even more intrigued about how you feel inside now."
+con "Buuut I could actually use the cash."
+con "Give me enough to buy twenty blueberry blasts from the vending machine."
+y simple"Very specific, but okay, here ya go."
+"I open my wallet, panicking at first since it's mostly empty, but then I remember my overly cautious mother, who likes to shove money into various non conventional places, so if my wallet is stolen, the thief would be TRICKED!"
+"It's just a burden to me most of the time."
+"I eventually find a small stack of money in a deep pocket in my backpack."
+con "Cool, this should do."
+jump signing
+label signing:
+PM "jazz4" fadein 3.0
+scene hall
+show connor
+con"Let's get on with it then."
+con "Give me your hand."
+y blushmad"I'm not gonna marry you as well, the fuck?"
+con "It's for the magic exchange..."
+y simple"oh."
+con "..."
+con "You're not the brightest, are you?"
+y pf"There's no need to be THIS rude."
+hide connor with dissolve
+show connorclose with dissolve
+"He rolls his eyes as he pulls my hand closer."
+un squint"Why the fuck would you think that's what he means?"
+"Give me a break, I'm full of emotions..."
+"I keep my arm extended, embarrassed as he unbuttons my cuff and rolls my sleeve up, holding it with both hands."
+con "When you feel a tingling sensation, simply don't resist it, and let some magic flow to your arm."
+"I do as I'm told, and it only takes him a couple of seconds to complete the ordeal, leaving me slightly fatigued."
+hide connorclose with dissolve
+show connor with dissolve
+con "This should be enough, might come in useful during the test."
+con "So, where do I sign?"
+y simple"My friend has the list, just write your name in my phone and I'll sign it for you."
+con "Cool."
+con"Pleasure doing business with you."
+con "Now can I go?"
+y awkward"Yes, sorry for taking your time, and thanks for the signature."
+hide connor with moveoutright
+if blowjob >=1:
+"I watch him walk away, the taste of his cum lingering in my mouth."
+y pf"This better be worth it."
+jump afterconnorsex
+else:
+"I watch him walk away, with my allowance for two months in hand."
+y pf"This better be worth it."
+jump afterconnorsex
+label afterconnorsex:
+scene hall
+"But in any case."
+"Thank goodness we managed to do it."
+un simple"YOU did it."
+un squint"I'm not even sure I want a part in this."
+"Suit yourself."
+"I'll be the hero of the day by myself."
+"All glory to me."
+"Where to now?"
+un bored"Back."
+"Back where?"
+un "Back where the cat told you to meet him."
+un "You have like seven minutes left."
+stop music fadeout 2.0
+PL "run"
+"Shit."
+scene black with dissolve
+"Let's hope he managed to convince those two to sign."
+scene hallway20 with dissolve
+show cat20 with moveinleft
+stop sound
+PM "littlehappy"
+t "Hey!"
+t "Pleaaaase tell me you had some luck on your part."
+y "I managed to get one more person to sign."
+y "Did you get those two?"
+hide cat20
+show cat21simple
+t "Two?"
+t "How'd you know there were two?"
+y awkward"Yet another convenient guess."
+hide cat21simple
+show cat20ec
+t "Suspicious, but yes!"
+t "I did!"
+t "And all I had to do is flirt with them for a minute."
+hide cat20ec
+show cat20smug
+t "Men are so stupid."
+"That guy wouldn't accept a blowjob and those two signed after some flirting...?"
+un bored"Chill out, Snow White, you're not the fairest of them all."
+un "You'll need more than looks to convince."
+hide cat20smug
+show cat20smile
+t "We have to hurry back."
+t "Take my hand, I'll teleport us back."
+y pf"Hmm."
+y "Five...one...one...two..."
+y surprised"Wait, we only have nine signatures!"
+hide cat20smile
+show cat21sadsmile
+t "It's fine, I made my peace with it already, we were close, but the Headmaster was right."
+y simple"But..."
+hide cat21sadsmile
+show cat20smile
+t "Shall we go? Hang on tight."
+scene teleport
+"He takes my hand with a last warning and we teleport away."
+stop music fadeout 2.0
+"This is the first time I experience something like this, and my landing was not very graceful, but I managed to remain on my feet."
+scene meetingroom with dissolve
+PM "hm1" fadein 2.0
+"We arrive a minute early, right as the Headmaster rounds the corner and enters the room together with a worried Merina, who quickly brightens up when she sees Tate with the list in hand."
+show cat21smile at right with moveinright
+show merina20 at left with moveinleft
+show headmaster20smile1 with moveinleft
+h "Ah, you are just in time, let's hear the news."
+h "And if that smile is genuine, then I'm bracing myself to faint already."
+"Indeed the cat had a smile on, but once again, the eyes gave him away, his pupils were shaking as a thin layer of liquid made them refract in the light."
+t "Well.. here it goes, long story short, we didn't get to-"
+y ec"Disappoint you on the first day!"
+PL "scratch." volume 0.3
+stop music
+hide cat21smile
+show cat21simple at right
+hide merina20
+show merina20simple at left
+hide headmaster20smile1
+show headmaster20surprised
+t "I'm sorry?"
+"At that moment, the decision was clear."
+"I have been lying to myself for some time that any other choice could be made at this point, so I take the paper and sign my own name on it."
+show list4 with dissolve
+PM "hm1" fadein 2.0
+"The three people are taken aback by my decision."
+"The Headmaster accepts the list hesitantly, looking at me through squinted eyes once he reads it."
+h "Name Name two...?"
+y simple"hm?"
+hide list4 with dissolve
+hide headmaster20surprised
+show headmaster20angry
+y pf"Oh, I forgot that's not how that works..."
+hide merina20simple
+show merina20sadsmile at left
+m "I'll fix it for him..."
+m "What is your last name again, Cody?"
+$ name2 = renpy.input("My last name is...", length=15)
+$ name2 = name2.strip
+$ NAME2 = name2.upper
+if name2 =="":
+$ name2="White"
+$ NAME2 ="WHITE"
+y s"White."
+m "Cody White, understood...and are you sure?"
+h "A last second decision?"
+h "It's not what I expected from you."
+y ec"It is not last second, I've been thinking about this for months."
+y s"I admit I have had my doubts for a little while now, but Tate's dedication really inspired me and solidified my decision."
+t "I did that?"
+"The Headmaster looks impressed and annoyed at the same time while holding the new list."
+"His expression turns to confusion again."
+h "There are only nine in here, counting yours."
+t "I knew I should've paid more attention in math..."
+y simple"Huh?"
+h "It would seem like even your chivalry couldn't-"
+y "Oh, wait, sorry, just a second."
+show list5 with dissolve
+"I take the list back and write the name of the guy from before, Connor Murphy."
+un curious"You really forgot to sign him?"
+"Don't blame me, I was under a lot of stress!"
+hide list5 with dissolve
+y s"Here."
+scene meetingroom
+show merina20 at left
+show cat21smile at right
+show headmaster20
+"Everyone other than the Headmaster breathe out, relieved."
+"He reads every single name on the list one by one, twice, to see if there are any mistakes, but he just can't find any."
+"I wouldn't be surprised if he memorized every name in this academy already."
+hide headmaster20
+show headmaster20amused
+h "This looks legit, for now."
+h "I do, however want to remind you-"
+y bored"The signatures won't be valid if they don't pass the auditions, got it."
+m "Speaking of, where should we hold the auditions this year?"
+m "There are a lot of empty training rooms right now."
+m "The biggest one, in the East wing could-"
+hide headmaster20amused
+show headmaster20smile1
+h "No, not a training room, we'll use the arena."
+hide merina20
+show merina20simple at left
+m "Won't the arena be busy tomorrow?"
+m "We're holding practice sessions the whole day."
+h "Yes, and I think that would be a perfect opportunity for the new students to audition, no?"
+h "Just give them a bit more of a challenge than the others."
+h "I decided to spectate the event as well."
+h "I know teachers usually don't get involved, but since it's my first year I want to see with my own eyes what everybody is capable of."
+hide cat21smile
+show cat20angry at right
+t "Hey, the practice is supposed to be our free time and...and-"
+show headmaster20side
+hide headmaster20smile1
+"A chilling stare shoots at Tate."
+hide cat20angry
+show cat21scared at right
+t "And... I think that's a great idea!"
+m "Understood, I'll make the new plans for tomorrow then."
+hide headmaster20side
+show headmaster20simple2
+h "Good."
+h "I suppose I don't have anything else to complain about."
+y bored"Aren't you forgetting something?"
+hide headmaster20simple2
+show headmaster20bored
+h "Hmm?"
+h "What would that be?"
+y "Me and Tate just did the impossible, at least what YOU thought to be so."
+y simple"Don't we get anything, at least an apology?"
+y pf"You were wrong."
+"Once again, everyone holds their breath, waiting for the lion's response."
+t "Please don't aggravate the lion dude..."
+h "IF these signatures are proven to be valid, then you have my sincerest congratulations."
+h "And perhaps a credit bonus can be discussed in the future."
+h "Are you satisfied now, mister White?"
+y ec"I'm all good now, sir."
+h "Then if nobody has any more interruptions, I'll take my leave, good day."
+hide headmaster20bored with moveoutright
+scene meetingroom
+show cat21spark at right
+show merina20sadsmile at left
+show cat21spark at right2 with move
+show merina20sadsmile at left2 with move
+stop music fadeout 3.0
+"Watching the Headmaster leave, one single worry remains on my mind, and that is Coal."
+"I hope he can pull his weight, magicless as he is."
+"He is a recommended student, but if he's anything like me..."
+PM "forgetmenot"
+"Actually, it seems like another problem arises, as a teary cat jumps in my arms."
+hide cat21spark with hpunch
+t "You did it!"
+t "You madman!"
+t "You're such a badass!"
+t "Wow, I can not believe someone that can't recognize a trap in the middle of the day would get me out of trouble."
+m "Even I fail to do that sometimes..."
+show cat21smile at right2 with moveinright
+m "I'll leave you two to it now, I need to find Ollie and discuss these audition plans."
+m "Honestly, the Headmaster needs to tone it down with the changes around here."
+t "You should propose that to your new lion friend the next time you see him, Cody."
+y pf"He's not my friend."
+hide cat21smile
+show cat20smug at right2
+t "What?"
+t "Already jumped to lovers?"
+y bored"Ugh, you're a headache."
+t "I've been told so many times."
+m "Something tells me you two will get along just fine, have fun!"
+y ec"See you later, Merina."
+hide merina20sadsmile with moveoutright
+"She leaves, swinging her tail lightly, and my eyes can't help but follow her until she's out of sight, as even my legs take a step towards the direction she disappeared to."
+show cat20smug at center with move
+t "Hey, hey, eyes here buddy."
+un "Busted."
+y surprised"Huh?"
+t "Did you get smitten or something?"
+t "What, am I not sweet enough for your eyes?"
+"He turns around and swings his tail and hips the way Merina did, but approaches me while doing it, instead of walking away."
+y awkward"N-no that's not it, you're cute, I mean, cute too."
+y "I-I mean, Merina-who??"
+t "Ah, the sweet smell of insecurity."
+t "Don't worry, you can't escape my grasp anyway."
+y "What does that mean?"
+t "Oh you know..."
+y "I... don't."
+hide cat20smug
+show cat20smugclose
+t "Then let me show you~"
+show tigerhand with moveinleft
+y confused"Huh?"
+t "Aaand it looks like we have company already."
+t "It's been nice not being tailed for two hours, at least."
+hide tigerhand zorder 2 with moveoutleft
+hide cat20smugclose with dissolve
+show cat20smile zorder 1 with dissolve
+scene meetingroom
+show cat20smile
+show wolf20 at right with moveinright
+show tiger20bored at left with moveinleft
+"A wild tiger and wolf appear just as Tate's sharp ears predicted."
+"Two for the price of one."
+"Aiden's hand stopping whatever Tate was about to do..."
+"Dallan comes in with the energy of a lost puppy reunited with its owner, his tail wagging aggressively."
+"While Aiden is as cool as ever, just a little angry at the cat's lack of personal space awareness."
+"Those two do make a nice Yin and Yang."
+d "Hey there, Cody."
+a "Still here?"
+a "Do you want another speech from mister boredom over here?"
+hide wolf20
+show wolf20sadsmile at right
+d "I wasn't that boring!"
+d "W-was I?"
+t "I don't know, I was asleep."
+hide wolf20sadsmile
+show wolf20simple at right
+d "oh."
+y "I was just helping Tate complete his list to get out of detention."
+a "Ha, good luck with that, the Headmaster likes giving impossible tasks just to see you struggle and punish you in the end."
+a "He's a prick."
+hide wolf20simple
+show wolf20angry3 at right
+d "Language!"
+a "Sorry."
+"Aiden looks me dead in the eye, shaking his head."
+y "Actually, we completed the list."
+hide wolf20angry3
+show wolf20ec at right
+hide cat20smile
+show cat20ec
+t "I'm officially a free cat!"
+d "Nice job!"
+d "I knew you could do it, even if you had some help."
+hide tiger20bored
+show tiger20iritated at left
+hide cat20ec
+show cat21bored
+a "No you didn't, you were complaining you'll have to spend time watching him in detention for the next three days."
+hide wolf20ec
+show wolf20awkward at right
+d "I was just preparing for the worst case scenario..."
+hide cat21bored
+show cat21mad2
+t "'Worst'?"
+t "Gee, thanks guys, suuuuch great friends you are."
+a "I'm not your friend."
+t "Now if you'll excuse me, I'll take my ACTUAL friend, and spend some quality time with him."
+t "The one that actually CARES about my well being."
+t "How does that make you feel, Aiden? Being left behind by your friend?"
+a "I literally prayed for your death many times in the past."
+d "He's joking."
+a "I'm not."
+d "Haha, he's such a jokester, this guy!"
+d "He's not usually like this, Cody, I promise."
+a "Instead of spending time with this leech, you can do something that is not a complete waste of time and come with me and Dallan."
+hide cat21mad2
+show cat21bored
+t "And do what? Crochet?"
+a "Get familiar with the school, something that you would technically be best at, but you're too childish to do."
+t "Sorry, can't hear you over the sound of boredom."
+a "That... doesn't even make sense."
+t "Your face doesn't make sense."
+hide tiger20iritated
+show tiger20angry2 at left
+a "Grrr..."
+a "Calm Aiden, a single punch from you would kill him."
+t "He's talking to himself now, cool."
+t "See, Cody?"
+t "Nuts."
+t "And not the good kind."
+hide tiger20angry2
+show tiger20bored at left
+hide wolf20awkward
+show wolf20 at right
+d "Aaanyway, what do you think, Cody?"
+d "We're serious about the offer."
+d "It's your time, you choose how you want to spend it."
+menu:
+"Do I want to go with Tate or stay in this room to see what other interesting things might happen?"
+"Go with the cat.":
+$ adventure +=1
+jump tateadventure
+"Stay here.":
+$ Tate_points +=-1
+$ betray +=1
+y awkward"Sorry Tate, I had some other plans in mind after helping you."
+y pf"Besides, I don't really feel like going outside of the barrier on the first day of school."
+hide cat21bored
+show cat20drama
+t "Oh no!"
+t"Another killjoy..."
+t "Betrayed by the one once considered friend!"
+"He brings the back of his hand to his forehead sighing dramatically."
+hide cat20drama
+show cat21bored
+t "But seriously, you did all that just to leave me?"
+t "Deja Vu is hitting pretty hard right now."
+y simple"How so?"
+t "Never mind, just have fun with your 'friends'."
+t"I'll go alone, since this can't wait for you to change your mind."
+t"Guys, please make sure he doesn't break a claw while I'm gone."
+hide wolf20
+show wolf20ec at right
+d "Will do!"
+a "He's being sarcastic."
+hide wolf20ec
+show wolf20simple at right
+d "ah."
+y sadsmile"Sorry, I promise to make it up to you."
+t "I guess helping me with an impossible task is as good of a redemption arc as you'll get as a friend."
+t "So you're forgiven, for now."
+t "But I treasure loyalty, remember it."
+PL "teleport"
+show cat20teleport
+hide cat21bored
+hide cat20teleport with dissolve
+"He teleports away without another word."
+un "Sheesh, he didn't take that too well."
+"What a grateful cat..."
+hide wolf20simple
+show wolf20 at right
+d "Great, I'm glad you decided to stay safe, logical thinking!"
+d "Now, why don't we start with the library?"
+hide tiger20bored
+show tiger20simpledown at left
+d "It's pretty close by and-"
+show tiger20simpledown at left2 with move
+a "Hold on, Chelsie is texting me."
+hide wolf20
+show wolf20simple at right
+a "Your members are organizing a witch hunt."
+hide wolf20simple
+show wolf20frust at right
+show wolf20frust at right2 with move
+d "Damn it, I leave them alone for ten minutes and they're already committing atrocities."
+hide wolf20frust
+show wolf20sadsmile at right2
+d "Looks like we have to ditch you too, Cody."
+y bored"Seriously?"
+y "Just like that?"
+hide tiger20simpledown
+show tiger20bored at left2
+a "Let that be a lesson, never ditch your friends."
+y angry"But you're the ones who suggested it!"
+y simple"Can't I come with, at least?"
+y worried"I love stopping people from murdering each other!"
+a "Oh no no no."
+a "This is a delicate situation."
+a "They'll eat you alive."
+d "Yes, you'd probably be safer with a hoard of Nightfallen around, most likely."
+d "We'll make it up to you, we promise."
+a "I'm sure you have other friends to spend your time with."
+hide tiger20bored with moveoutright
+hide wolf20sadsmile with moveoutright
+y angry"This is my first day!"
+"He and Dallan power walk away, starting to run as soon as they get to the hallway, passing Merina that was just entering."
+d "M'Lady~"
+m "M'Lord~"
+a "Sorry, we're busy, witch hunt."
+m "I understand, carry on."
+show merina20 with moveinright
+"My social savior is here!"
+m "Hey Cody, you're still here, I see."
+y simple"Is that a problem?"
+y bored"Everyone seems to be pointing it out."
+y "And then making sure it IS a problem..."
+m "I wouldn't say 'problem', it's just a little unusual."
+y "And why's that?"
+hide merina20
+show merina20sadside with dissolve
+"She says nothing, instead, looks around with an unsure, slightly worried expression."
+"Complete silence follows, as we are the only ones in the room."
+y pf"I get it now."
+hide merina20sadside
+show merina20simple
+m "Tate didn't ditch you, did he?"
+m "He has this toxic trait where he kind of takes advantage of people's kindness."
+m "But not in a heartless way, he's just a little selfish, but.. not in a bad way."
+m "He just doesn't understand empathy very well... but not..."
+hide merina20simple
+show merina20sadsmile
+m "I should probably stop talking about his qualities."
+y pf"You should."
+y simple"And no, he didn't ditch me, in fact, I'm the one that refused his 'adventure' invitation."
+hide merina20sadsmile
+show merina20simple
+m "Huh, that's once again, something odd."
+m "He usually spends his time in the forest alone."
+m "Will hiss at anyone that even suggests trailing him."
+m "Would even set magic traps behind to make sure he's alone."
+m "The fact that he wanted you to come with..."
+y "So... you're saying I shouldn't take his invitations for granted?"
+m "That would be preferable."
+y "I noticed you care a lot for him, going so far as to almost fight the Headmaster in his stead."
+hide merina20simple
+show merina20smug
+m "Says the guy who literally fought him verbally for Tate's sake."
+m "Was close to throwing hands too."
+y "Guess I did... didn't I?"
+hide merina20smug
+show merina20sadsmile
+m "Tate is like a little brother to me."
+m "I've known him for a long time, and helped him understand his magic better."
+m "I might not be a teleportation expert, but I know enough about magic to score a leader's position."
+m "I'm embarrassed to say, but he looks up to me as well, so I'm trying to be a role model as much as I can."
+y s"I'd say you're doing a great job so far."
+hide merina20sadsmile
+show merina20sad
+m "Am I?"
+m "Then why isn't he following my lead and keep a healthy diet, study for six hours a day, everyday, do paperwork for six more hours and practice-"
+hide merina20sad
+show merina20bored
+m "Yeah, I'm hearing myself too."
+Y simple"Yup, not even I would like that, and I loved homework in high school."
+y "Tate seems to be the kind to seek peril and excitement more than school work."
+hide merina20bored
+show merina20
+m "You'd be right, I doubt I can be of much help, as a lover of the arts."
+y smug"Arts you say?"
+m "That's a story for another time."
+y s"In that case, back to the cat in the room, or... in the forest."
+y "Are you two childhood friends?"
+m "Not really..."
+m "We only met when I first came to the academy."
+y simple"Isn't this his first year, like me?"
+y "How-"
+m "Ah, I understand the confusion, let me be more clear, Tate's been living on academy grounds for years."
+m "This is his home."
+y pf"You mean he lives in the city surrounding the academy?"
+m "Again, close, but not really."
+m "You see, Mister Sebil, our previous Headmaster, found Tate when he was a kid, at the time, and took him in."
+m "Of course, Mister Sebil and his wife had a lovely house, but considering he was the Headmaster and she was a teacher here, and they never had kids of their own, Tate didn't like being left home alone."
+y simple"He... is an orphan then?"
+hide merina20
+show merina20sadsmile
+m "Precisely, so almost his whole life's been revolving around this building, and the students in it."
+y "This does not seem the best place for a kid to run around."
+m "Agreed, he got in so much trouble for trying to sneak into the classrooms when we had Nightfallen energy extraction lessons, which is highly not safe for work."
+m "That's where I, Aiden, Dallan and Chelsie came in."
+m "We made sure those classes were 'Tate proofed'."
+m "Anti teleportation barriers, icy floors, detection devices, one-way windows and more."
+m "Ollie wanted to help, but he's a little easy to bully around, especially by Tate."
+y "Sounds like a headache."
+m "It was, but I don't regret it, it brought excitement to my school years."
+m "Excitement that wasn't revolving around sex."
+m "And God knows I needed that to get through the busy days."
+y "Mister Sebil retired, didn't he?"
+hide merina20sadsmile
+show merina20sad
+m "..."
+m "He did..."
+m "That's why we're tiptoeing around Tate a little more than usual."
+m "He didn't take his retirement lightly."
+m "Especially since he did it the year Tate was supposed to become an actual student."
+hide merina20sad
+show merina20
+m "But enough of the sad backstories."
+m "Have you seen Oliver by any chance?"
+y "Didn't he leave with you?"
+m "Yeah, but he gets distracted a lot."
+m "I'm here because I forgot my staff, we're all a little empty headed from time to time."
+un bored"Oh trust me, he knows that feeling, this place is a ghost town of thoughts."
+m "I can't really look or wait for him, he'll most likely come back here sooner or later, when he does, can you do me a favor and look after him?"
+m "Just follow him around, make sure he doesn't get into trouble."
+y bored"Sure, I have nothing else to do anyway."
+y simple"Does he get into trouble a lot?"
+m "No, Ollie is a sweetheart, but a demon could walk beside him sometimes and he wouldn't notice."
+m "And he sometimes seems to forget he is a vice leader, and some people are not nice enough to not take advantage of his nervous nature."
+y "That does sound sad."
+m "It's cute when he gets in 'the zone' as I call it, but it's bothersome when he misses meetings."
+y s"I'll watch him like a hawk then."
+y "Do you need me to pass any message to him?"
+m "No, thank you, there's nothing too urgent, just occupy his time and mind, that would be enough."
+y ec"Will do!"
+m "I appreciate it."
+m "I need to go now, leave it for the Headmaster to change plans around for no reason..."
+m "I'll see you later."
+y "It's my pleasure, and thank you for letting me know... everything about Tate."
+"She gives a slow nod."
+show merina20 at right with ease
+m "Ah, another matter, keep in mind, Ollie is not much of a talker, especially around strangers or people he doesn't like, but you seem smart, you probably got that already from meeting him earlier."
+hide merina20 with moveoutright
+"She dips her head again and gives a polite smile before walking out the door."
+jump ollietime
+label tateadventure:
+scene meetingroom
+show cat20ec
+show wolf20simple at right
+show tiger20bored at left
+y ec"Another adventure already?"
+y "Sign me in!"
+t "Woohoo!"
+d "Are you sure, Cody?"
+d "That seems a little dangerous for a first year, after all you'll be leaving the barrier, if Tate's previous adventures are any indication."
+a "Yes, I think it's best that we come with."
+hide cat20ec
+show cat20angry
+hide tiger20bored
+show tiger20surprised at left
+hide wolf20simple
+show wolf20surprised at right
+"Tate lets out a warning hiss, that is actually pretty scary."
+"You're only ever afraid of a cat when the serious claws come out, and this is that kind of moment."
+"Both guys are taken aback, even more than I am."
+t "I think you forget I'm no longer a little baby you have to follow around everywhere."
+t "Me and Cody can handle ourselves."
+y smug"How dangerous can it be?"
+hide tiger20surprised
+show tiger20bored at left
+hide wolf20surprised
+show wolf20simple at right
+d "Well..."
+d "If we take out the few 'existence erasing' Nightfallen that were still roaming the forest..."
+y simple"The existence- what now?"
+PL "buzz"
+"*Bzzz*" with hpunch
+a "Hold on..."
+hide tiger20bored
+show tiger20surprised at left
+hide wolf20simple
+show wolf20surprised at right
+a "Shit, Dallan, Chelsie texted, we got a code W."
+hide cat20angry
+show cat20simple
+d "*gasp* A witch hunt? Already?"
+hide wolf20surprised
+hide tiger20surprised
+show tiger20iritated at left
+show wolf20angry3 at right
+a "Those damn defenders..."
+d "I leave them alone for ten minutes and they commit atrocities..."
+a "Alright, you two do whatever you want, but don't come back crying when you get caught by a pack of Nightfallen."
+d "And be back before dinner time."
+hide cat20simple
+show cat21bored
+t "Thanks for the warnings, dads..."
+y simple"Wait, what was that about the exist-"
+t "Let's go before they take out the ruler to make sure we're appropriately far away from each other."
+hide wolf20angry3
+show wolf20ec at right
+d "Can't wait to hang out later!"
+scene black with dissolve
+stop music fadeout 3.0
+"Not wanting any more distractions to stop the curious me from following him, the cat pushes me towards the door while covering my eyes."
+"This way, I can't see any new people to intoduce myself to."
+"Thankfully, this is the first floor, so no stairs to be wary of."
+"We walk outside of the building, now standing on the main street, stretching all the way to the main gate."
+"My questions from before remain unanswered."
+"Existence- what...?"
+scene outside2 with dissolve
+PM "happy3"
+y s"So, where are we going?"
+"I turn around to face the cat that now is trailing behind, even if he was the one most excited for this 'adventure'-"
+"But he's gone."
+y confused"What the-"
+un tease"Ha ha, he ditched you already."
+un "Probably looked at your fat ass for too long and changed his mind."
+un "There are limits to how submissive and breedable someone can look before it's just too much."
+"I'm not sure if I should be offended or not..."
+PL "teleport"
+show cat20teleport
+show cat21smile1 with dissolve
+hide cat20teleport with dissolve
+"He reappeared!"
+t "Sorry, I needed to check on something."
+t "Shall we?"
+y pf"That's ok, my heart totally didn't almost die from disappointment."
+y s"As I was saying before you teleported away, where are we going?"
+t "There's this abandoned place in the forest I like to hang out around, let's go there."
+y "Sounds interesting."
+un bored"More like creepy."
+un "I'd ask for more information about this 'abandoned place', but what do I know?"
+un "I'm just an ancient, wise demon."
+hide cat21smile1
+show cat20smug
+t "I see you're looking towards the main gate, and no."
+y simple"No?"
+t "No, I haven't used the main gate in years, so you won't either, why waste time walking when you can fly?"
+hide cat20smug with dissolve
+show catfly with dissolve
+"He hops on his broom again, and signals to me to get on as well."
+"I do as he wants, although very nervously."
+scene black with longdissolve
+stop music fadeout 3.0
+"Very...very nervously, in fact, I might say this is a bit terrifying."
+y worried"Oh God..."
+scene chibitate2 with longdissolve
+scene CGch8
+PM "wisp" fadein 3.0
+t "What's the matter?"
+t "We already flew together earlier."
+y worried"Y-yeah, but like, four feet off the ground... not all the way over the academy's walls."
+t "You'll be alright, even if you do fall, which won't happen, I can teleport AND make you float."
+t "So there is almost zero percent chance for you to get injured."
+y "That's reasonable."
+t "And, you can hold onto me for extra security."
+"I do exactly that, both for my safety and for a chance to touch his body."
+"It was a little weirder than I thought, I already forgot his belly is completely exposed, so the heat and softness of his fur were a bit of a surprise."
+"I instinctively stab my claws in his skin as we get off the ground, he winces but doesn't complain."
+"He probably realizes I'm scared, even if, as he said, I basically can't hit the ground, ever, even if I fall"

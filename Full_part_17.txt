@@ -1,0 +1,2000 @@
+al "Cody?"
+y simple"Y-yeah, I mean, give me a sec."
+al "What are you looking for exactly?"
+al "Should I prepare a summon to protect us perhaps?"
+y "We’re not in any danger, I just kind of forgot-"
+stop music
+show alvy sur
+show alvy sur at right with move
+PL "heart"
+xx "It’s nice to finally meet you, young prodigies."
+"A shiver runs down my spine as I hear a low, soft voice behind us, almost like a whisper cutting through the air."
+show cloak with movee
+"Slowly, we both turn around, and there they are- tall, cloaked in shadows. The hollow, dark eyes of the mask seem to gaze right through m- no, not me, Alvy... unreadable and haunting."
+"The long, dark cloak drapes over their form, making them seem more shadow than person, as if woven from the darkness itself."
+PM "triste"
+"They stand silently, observing, or perhaps waiting for something, and in that quiet moment, it feels as though the whole world stands still. Every instinct in me says to run, yet something in their presence holds me in place, compelling me to stay."
+show alvy sad at right
+show alvy sad at right2 with ease
+al "It’s… it’s you."
+xx "Long time to see, Alphonse."
+y worried"You know this thing?"
+al "This is the dem-"
+show alvy sad2 at right2
+show alvy sad2 at right with move
+al "The person that helped me get to where I am today."
+al "Also the one that used to appear in my dreams… not anymore though."
+xx "Aww, I’m sorry darling, did you miss me?"
+xx "I am a bit busy with a world ending threat kinda, sorta."
+xx "Not to mention the new people that changed all of our plans."
+y worried"W-why are you looking at me?"
+al "That’s alright, I knew you wouldn’t be there forever."
+"So Alvy actually liked the alleged demon inside his dreams… just like me."
+"Should I have been more truthful with him?"
+"Sure wish I had a second opinion inside my head right about now."
+xx "And Cody White, we finally meet."
+xx "I can’t wait to know more about you."
+xx "But there’s more than enough time in another cfguration."
+xx "Such an entertaining character you are."
+y simple"Thanks?"
+xx "I can’t believe the other two wanted to dispose of you."
+y pf"Say what?"
+xx "I believe you were looking for this."
+y "I’m gonna take your word for it because I’m not even sure."
+"A cold, furless hand drops the short chain of the medallion into my palm."
+xx "I know, he’s shy around me, don’t worry too much."
+y surprised"You-"
+xx "Shhh, no need for drama."
+xx "And Alphonse, good job, you avoided them nicely, just like I instructed."
+al "Does she know anything?"
+xx "Not as far as I can tell."
+xx "Just don’t wander off too far."
+al "I know."
+show alvy sad at right
+al "Will I ever see you again?"
+xx "Hah, you can’t get rid of me that easily, I might not be whispering in your ear anymore, but I’ll always be around, trust me."
+xx "You, young man, are getting so close to the truth, and maybe something greater, please, continue to dig further. THEY are very pleased."
+y simple"That’s what Therium said earlier…"
+xx "Good luck getting through tomorrow, I have a feeling it will be a busy day."
+y "We’re not going to fight, uhmm, if that’s what you’re referring to."
+xx "Oh, I know."
+"I swear I felt a wink behind the mask."
+xx "I think I’ve said more than enough, it’s time I go…"
+stop music
+xx "…"
+xx "WHAT’S THAT BEHIND YOU?!" with hpunch
+PL "scratch2"
+scene black
+y scream"WHAT?!" with hpunch
+scene theriumkiss0
+show alvy simple at right
+y bored"Damn it…"
+al "How did you fall for that?"
+y "If it were a clown saying that, I would’ve laughed, when it’s a strange demon like creature in the middle of the night, I take it seriously."
+al "That’s reasonable."
+scene black with llongdissolve
+PM "nightsounds"
+scene alvysleep with dissolve
+y simple"I didn’t know you were on good terms with it."
+al "Yeah… that’s why I wanted some advice from professionals."
+al "I love Nightfallen, and don’t really have limits in that regard."
+al "I was wondering if it was foolish to trust someone like that."
+y sadsmile"Honestly? I can’t be the one to judge."
+y "I’m battling my own mental demons."
+y "Your aunt leaves you a house as heritage, a strange demon helps you escape your crazy parents and trains you to use your summoning abilities."
+y smug"I’d say all the stars aligned for you to be here."
+al "I’m just lucky like that."
+al "Especially the part where I found you."
+y sadsmile"I haven’t done much to help."
+al "You gave me the confidence I need to succeed, among other, more personal things."
+y smug"What other personal things?"
+al "Don’t make me say it, I’m sleep deprived and easy to manipulate."
+y "I’m sleep deprived and forgetful, we’re on even terms."
+y sleepy"In fact, you have like… ten seconds before my brain shuts down… I’m exhausted."
+al "I guess…"
+al "You just made me realize what real ---- feels like…"
+stop music fadeout 2.0
+y asleep"That’s awesome Saylor Twift, can I have an autograph pease...*snoooore*"
+scene black with longdissolve
+al "Heh, I should follow you into the void as well, sleep well."
+"In the dream world:" with longdissolve
+PL "blizzard"
+"Scribbles was nowhere to be seen on the walk home either."
+"Whatever he’s up to, I’m not going to find out now either, since it seems this dream is already morphing just like last night."
+label alvydream3:
+$ persistent.unlocked_alvydream3 = True
+PM "goodbye" fadein 2.0
+scene alvydream3 at Zoom((1920, 1080), (0, 0, 3940, 2160), (2020, 540, 1920, 1080),0.0) with extralongdissolve
+"..."
+aal "Prodigy?... PRODIGY?"
+aal"I don’t care how ‘talented’ you think he is, or how much money this career makes, he’s going to stay far away from these obsessed, perverted savages."
+aun "Please listen to me. You can’t keep him caged like this forever."
+aun "He has so much potential, far greater than even mine."
+aal "Well that’s not something to boast about."
+aal "And it’s not forever, only until he’s old enough to marry, Richard will be a worthy husband for him."
+aun "More like a worthy investment…"
+aal "ENOUGH!"
+aal "One more word out of you and you can say goodbye to these, ‘special commissions’."
+aal "I’m doing you a favor even allowing you to get close to him."
+aal "Any hunter could do the same thing and keep their mouths shut for a little extra pay."
+aun "If you would let me stay longer I could even find the reason why they’re attacking so much."
+aal "Don’t try to manipulate me you witch."
+aal "Have you taken care of the rodent yet?"
+aun "The Cryptid Nightfallen? Yes, and it’s a harmless and rare one, if only you could-"
+aal "Synthia, I don’t care, how many times do I have to tell you?"
+aal "You’re here to clean the trash, no more, no less, don’t tell me about what you find in the bags."
+aun "Of course…"
+aal "Now GO!"
+teacher "Is she always this loud?" with longdissolve
+scene alvydream3 at Zoom((1920, 1080), (2020, 540, 1920, 1080), (0, 0, 3940, 2160), 22.0) with ease
+teacher "I can barely hear your notes."
+teacher "C-sharp, by the way, not D."
+al "Only when my aunt is here…"
+al "I think she’s doing it right outside my room on purpose."
+teacher "That’s just rubbish, want me to give her an earful?"
+al "NO! No… she’s just going to fire you."
+teacher "And you don’t want that?"
+al "Of course not, you’re- my only friend."
+teacher "What about the gem I gave you?"
+al "I’m still trying to get used to their presence."
+al "I’m not sure I’ll be ‘friends’ with one anytime soon."
+teacher "Is that where you keep them? Under the floorboard?"
+al "Is it such an obvious place?"
+teacher "No, nobody would find them, especially your mother, I can simply sense them."
+al "I wish you were my magic teacher instead."
+teacher "You can’t let her treat you like that, you know?"
+al "She… she’s my mom."
+al "What am I supposed to do?"
+teacher "You’re a smart boy, already an adult too. There are many things you can do."
+teacher "My plans are still on the table too."
+teacher "I’m guessing your backpack is ready at any point."
+al "I’m… keeping those options as a last resort."
+teacher "If you say so."
+teacher "I just hope you don’t live to regret that."
+teacher "Emergency."
+al "What?"
+stop music
+teacher "EMERGENCY!"
+if from_gallery:
+
+$ from_gallery = False
+jump return_to_gallery
+else:
+pass
+scene black
+PM "phone"
+"Emergency Call! Emergency Call! Emergency Call!"
+y sleepy"What the-"
+scene alvysleep with dissolve
+y sleepy"In the middle of the night?"
+y "Someone better be dying."
+stop music
+PL "button3"
+"*Click*"
+y "Hello?"
+PL "wack2"
+d "Cody, I’M DYING!" with hpunch
+PM "steadybeat2"
+y worried"D-DALLAN, IS THAT YOU?!"
+al "What’s happening…?"
+d "Hey Cody, sorry for the sudden jumpscare, the stress is slowly killing me but not just yet, I just needed to be sure you’re there and awake."
+y bored"Mission accomplished I guess, thanks a lot."
+d "Sorry, yes, it’s me, Dallan. I got your number from Therium, I am SO sorry for intruding on your free time."
+Y pf"It’s 4 AM…"
+d "Yes! You are very aware of your surroundings! That is very good for your task!"
+y simple"What task?"
+d "You’re with Alvy Arufar right now, correct?"
+y angry"How?! How?! How does everyone know that???"
+d "Great!"
+d "You see, I have run into a bit of mess. Well, alright, not me per se, but I have to help my friends with some issues."
+d "It’s a bit of a secret, multiple secrets really, so I know this is a big favor and burden on you, as first years, but there’s really nobody better for the job."
+y bored"I love you Dallan, but can you please get to the point?"
+d "Of course! So, uhmm-"
+stop music
+PL "button2"
+d "Would you two be willing to present the battles tomorrow in my stead?"
+PL "button2"
+yal wtf"Eh...?"
+scene black with longdissolve
+$ persistent.alvy = True
+jump alvyday3
+File: alvyday3
+ alvyday3
+﻿label alvyday3:
+stop music fadeout 1.0
+scene black with longdissolve
+"That night, sleep was hard to find again."
+"Not only are we both plagued by weird dreams and nightmares, the waking world decides to throw sidequests like these at us as well..."
+scene alvyhouse with longdissolve
+PM "ohno" fadein 3.0
+y worried"We have to, I already promised!"
+show alvy ang with moveinleft
+al "No you didn’t! He didn’t wait for you to say the most important part before accepting!"
+al "'I’m sorry, Dallan, but Alvy won’t be able to do it, I’ll do it alone.'"
+y "Wa- I can’t possibly do it alone!"
+al "Then just say no!"
+y "You know as well as I do that there is no way of refusing this."
+y "People don’t typically call you at 5 AM to replace them in a job you have zero experience in if it’s not a big emergency."
+show alvy sigh
+al "Ok, I understand the slayers have to deal with a ton of new recruits, Therium isn’t very good with crowdwork, or something vague along those lines, and the others are dealing with some mysterious problems but…"
+show alvy sad
+al "Why me of all people?"
+al "I don’t know them at all!"
+al "I don’t think Dallan ever even saw my face before!"
+al "How am I supposed to ‘present the battles’?!"
+y bored"Since you’re arguing so much with me, you should have no problem screaming like that into a microphone."
+show alvy ang
+al "I shout because I like you, and we’re friends, and I don’t fear that... you’ll leave me if I shout…"
+show alvy simple
+al "That sounds pretty messed up."
+y simple"Yeah…"
+y "In any case-"
+y sadsmile"I’ll be there too, we’ll do it together!"
+show alvy bored
+al "Do YOU know how to do it?"
+y ec"We read a bunch of names and shout out the victors, how hard can it be?"
+al "What about commentary? Do we provide that as well?"
+y pf"Uhmm, yyyee- oo? No? Yes… maybe."
+show alvy ang
+al "See?!"
+y sadsmile"Dallan said someone will be there to explain stuff to us, so we shouldn’t panic nor prepare in any major way."
+show alvy simple
+y "I trust him, and you trust me, right?"
+show alvy sigh
+al "sigh..."
+al "I guess so."
+show alvy sad
+al "But I’m still not good at public speaking…"
+y ec"Neither am I."
+y "But it will surely be fun!"
+show alvy bored
+al "Fun is relative."
+y "We’re gonna be like fireworks. Everyone has fun when there are fireworks above their heads."
+al "Fireworks are loud and unpredictable."
+y "And that’s what we’ll be! We’ll be loud, unpredictable, fun and… dare I say… dangerous?"
+show alvy pf
+al "What are you planning on doing there, exactly?"
+y "No idea…"
+stop music fadeout 2.0
+scene black with llongdissolve
+"Earlier that night…" with llongdissolve
+PM "onenine" fadein 3.0
+scene alvysleep with dissolve
+show dallanphone with llongdissolve
+d "I’m really sorry to have to call you, I know we only met two days ago but people love you! You seem to integrate very well, so it shouldn’t be a problem, right? Please, please, please say yes!"
+y2 "What? Present the battles?"
+y2 "Is nobody else available?"
+d "Chelsie and Merina will be away for a while as well."
+al "Therium?"
+d "He… isn’t the best choice for that. Trust me, we’ve tried in the past."
+d "And don’t even try to suggest Haima and Oliver."
+y2 "Yeah, Haima’s surprisingly shy."
+d "Uhm, no, they actually get way, way too into it."
+y2 "oh."
+al "Anyone else…?"
+d "Well there’s usually Monty… but he’s in the hospital."
+d "But fret not! Merina will be back ASAP to help you when she’s done!"
+d "You’ll only start the battles, make sure the Headmaster is comfortable and the first years have a great first impression."
+y2 "Can’t you at least tell us what you’re doing that you can’t come?"
+d "It’s a secret… honestly I’m still in the dark on a lot of things as well."
+d "Someone will meet you before the battles start to guide you some more."
+al "Wait, did you say the Headmaster will be there too?"
+d "Most likely-"
+d "Oh, sorry, I have another call on the line. But that should be all. Thank you so much for doing this Cody and Alvy! It means the world to me!"
+al "WAIT I-"
+stop music
+scene black
+PL "phone"
+pause 3.0
+stop sound
+scene dallanofficenight with dissolve
+show dallanphone2 with dissolve
+PM "nightsounds" fadein 2.0
+d "Hey, what’s up? You’re not sleeping? Tate didn’t try to go alone, did he?"
+a "You’re not the only one to work at night, you know? And no, he’s here."
+d "Here?"
+a "I’m… staying with him for a while."
+d "Awww."
+a "Shut the fuck up."
+d "No, no! I’m honestly so glad. At least there’s someone to keep him from going solo."
+A "Yeah, and because of this I can’t really separate for the night, you know?"
+a "Thus I’m calling to ask which one you want for tomorrow."
+d "Can’t both of you come?"
+a "No. I’ll have to split in the morning. Plus, I have some problems of my own to solve. You’ll have to choose whichever one would be the least destructive."
+d "We’re going to meet Nightfallen so… I think I’d rather have someone with a short temper than someone who can’t hold it in their pants, no offense."
+a "That’s not- *sigh* I’ve gotta give you more details of how this works… but fine by me."
+d "Oh, by the way, they actually agreed!"
+A "Did they agree or did you not give them a chance to back out?"
+d "I… I’m not sure, couldn’t see their faces, but they didn’t say no, so that’s something!"
+d "Should I maybe call them back and confirm ooor-"
+A "No, they’ll figure it out, this is more important than some battle announcements."
+A "I really don’t care about impressing the Headmaster."
+d "You’re right, on the first part, at least. Well, good night then, for what remains of it anyway."
+A "Take care."
+stop music fadeout 2.0
+scene black with dissolve
+"Back to you…" with dissolve
+scene alvyhouse with longdissolve
+show alvy worried with dissolve
+PM "kevinmorning" fadein 2.0 volume 0.4
+y pf"Alright, think..."
+y "Hmmm… how do we become better at public speaking in just a couple hours?"
+q"You watch the dog pacing nervously through the room, biting his claws."
+q"You share so many things in common: body type, both nerdy scrawny boys, anxious and timid, but why is this feeling so much stronger in him?"
+al "You should know. You’re the social butterfly that all the leaders like."
+y simple"I just happened to accidentally network my way into their little friend group cracks."
+y "You should try it. All it takes is saying ‘Hi’ every once in a while instead of disappearing with dimensional Nightfallen magic."
+show alvy sad
+al "It also helps when you’re extremely good looking…"
+y shoked"I- huh? You-"
+y "You don’t think you’re not good looking, do you?"
+show alvy sigh
+al "I don’t… know, I- *sigh*"
+al "I’m going to take a cold bath."
+hide alvy sigh with moveoutleft
+al "A-alone this time."
+y happy1"BECAUSE YOU ARE!"
+y s"…"
+y "Have fun…"
+y pf"Scribbles, what would you rate Alvy on a scale from 1 to 10?"
+un "I’m not participating in your rating kink."
+y bored"THAT’S NOT- *sigh*."
+y simple"I think he’s very handsome, in any case, and cute."
+un sidee"I could agree, but you’re more exotic."
+y "It’s not really a competition I was starting here."
+y "But thanks?"
+y "I was just like that not long ago; very scared of any kind of social interactions."
+y "If Dallan told me to be the spokesperson of the Academy last week, I would’ve left the country."
+y sadsmile"Now… I’m excited for it."
+un bored"Misery loves company."
+y simple"What do you mean?"
+un "You finally met someone that’s even worse than you at socializing, as a result you forced yourself to be the talkative one of the duo."
+un "Perceived responsibility."
+un "In a group, the strongest will protect the weak against a formidable foe even if they know there is no choice."
+y worried"But how do I get Alvy to follow my lead?"
+y simple"I could bribe him with something he likes…"
+y "hmmm."
+y smug"Scribbles, I might need your new out of body power to scout for something..."
+un eyeroll"Here we go again…"
+y sadsmile"I just need to know something, to know if I should ask him-"
+stop music fadeout 2.0
+scene black with llongdissolve
+"Meanwhile…" with dissolve
+scene alvybath with dissolve
+al "Aghhh."
+show alvy ang2
+PM "kevinmorning" fadein 2.0 volume 0.2
+al "Why am I letting him do whatever he wants with me?"
+al "Why can’t I put my foot down?"
+ring "… … …?"
+show alvy blush
+al "I- maybe? Maybe I do like doing these new and exciting things, deep down."
+al "I mean, the fishing was nice."
+al "I even sat mostly naked in a stranger’s house and had lunch with them."
+al "That sounds so much scarier than it actually was."
+show alvy sadsmile
+al "Maybe this won’t be… so bad?"
+al "It’s probably for the best that I don’t get much of a choice in the matter, as annoying as this can get."
+ring "… …. ….."
+show alvy ang
+al"Obviously I’m not leaving him."
+show alvy bored
+al "And you don’t want that either."
+al "Otherwise, you would’ve listened to me the day we met and transported me away from him when I told you."
+al "I’m with him because of circumstance and because I got attached a lot and very fast."
+al "I still have no idea why you want to be around him so bad."
+show alvy sad
+al "Maybe I should just give you to him…"
+ring "… …!!!"
+show alvy smug
+al "Heh, sorry! It was a joke, I wouldn’t give you up like that."
+show alvy sad
+al "But seriously, he’s the best thing that’s ever happened to me."
+al "I... I really *really* like him."
+al "How do I show him that?"
+show alvy blush
+ring "..."
+al "Without touching… that is."
+ring "… ….?"
+show alvy shy
+al "Well duh. Presenting the battles with him is basically mandatory at this point."
+al "But I did make a bit of a scene of not wanting to do it… didn’t I?"
+show alvy sad
+al "I wonder if he even believes I can do it. If he truly believes it or he’s just encouraging me."
+ring "… …"
+show alvy bored
+al "…"
+al "I hate that you have a point with that."
+show alvy sadsmile
+al "I have to man up for him, at least this once."
+al "I swore before that I was not going to put myself in the spotlight any time soon, but what’s the worst that can happen?"
+show alvy worried
+al "I mean… they could find me."
+al "Wouldn’t want that, that’s for sure."
+al "Sooner or later, I’ll be exposed anyway, so that fear can be ignored at this point."
+show alvy sadsmile
+
+al "There is this interesting calmness that appears when you let your problems be, and accept the consequences they bring."
+al "A clear mind under water really does solve overthinking."
+show alvy shy
+al "Oh, wait... I didn't even undress yet."
+hide alvy shy with moveoutleft
+al "I just need to prove to him I’m not that plagued by anxiety as much as I made it sound."
+al "I think I can start by making the first move, at least."
+al "hmmm maybe if I ask..."
+stop music fadeout 2.0
+scene black with dissolve
+PL "dooropen"
+pause 2.0
+
+scene alvyhouse with dissolve
+yal aly "Hey, do you wanna grab a bite?\nHey, would you like to go eat?"
+yal aly2"!"
+yal aly3"Heehee.\nHahah."
+scene black with longdissolve
+scene outside2 with dissolve
+Q "And so the two twinks went out into the quiet, morning town. Finding a nice little restaurant that was by no mere coincidence picked by the leopard."
+Q "Which of course he found with a little help."
+PM "purplecat" fadein 2.0
+scene diner2 with dissolve
+Un cry"*Huff Huff* How am I so exhausted while he’s totally fine?! That’s not fair!"
+Un "I flew through half the city for him, I was preparing to laugh in his face when his legs give in and he falls down in defeat because I used too much of our shared energy…"
+Un sidee"But I guess this bond is evolving faster than I expected. *Huff*"
+y "You’ll love this place, especially since it’s so quiet."
+show alvy shy with dissolve
+al "Quiet… my favorite thing, I suppose you’re technically right…"
+al "Do we get to sit down and order here?"
+y sadsmile"Yeah, is that a problem?"
+show alvy pf
+al "Not at all."
+al "Not at aaall…"
+show alvy simple
+al "I have to ask, why here of all places?"
+y "No reason… I just heard they serve fruit sandwiches here."
+show alvy blush
+al "Huh. I am flattered you went to such lengths, truly."
+y smug"Hey, it’s not a big deal, besides, you clocked my preferred soda flavor so fast, the least I could do was find a place with your favorite food."
+show alvy simple
+al "You’ve been here two days, how did you find this place?"
+y awkward"The internet, duh."
+show alvy smug
+al "Flaunt your phone privileges while you can, city boy."
+al "I’ll try not to inquire further, just because this falls into my plans as well."
+y pf"What kind of masterful plan have you concocted? Because I was sure you’d be against having breakfast outside of your new, shiny home."
+y happy1"I thought I’d have to drag you here myself."
+show alvy shy
+al "I’m not that against the idea of being in public, at least not anymore…"
+show alvy simple
+al "Oooh, mango sandwich..."
+y s"Have you decided on a drink too? I’ll signal the waiter-"
+show alvy sur
+al "NO! W-wait-"
+y simple"Oh, sorry, I won’t attract attention to us if you don’t-"
+show alvy shy
+al "That’s not it, I want to do it."
+y shoked"Oh. Don’t let me stop you then."
+hide alvy shy with dissolve
+show alvy menu simple with dissolve
+q"The dog raises his paw, starting to sweat."
+al "Waiter!"
+q "An eager ashy pelt cat approaches your table."
+show sebastian with easeinleft
+Q "It looks like he just finished washing some coffee cups, drying his paws on his apron and taking out a small notebook."
+seb "Good morning."
+seb "Are you ready to order?"
+y pf"Do I want something for energy, something for hydration or… just something fun."
+y "Morning wine…? I shouldn’t…"
+show alvy menu
+
+al "Hi, good morning. Mind if I don’t give you my name? For confidentiality."
+y simple"You don’t have to-"
+seb "Oh, sure thing. We don’t require those anyway. Mine isn’t a secret though, Sebastian, at your disposal."
+seb "And you’ll have?"
+al "Right, I’ll just have this mango sandwich please."
+show sebastianec
+seb "Great choice!"
+al "Is it? I heard a lot of people find it a weird combo."
+show sebastiansimple
+Q "The cat looks a bit confused, unsure of what to say."
+hide sebastiansimple
+seb "Y-yeah, of course, anything on the menu is a great choice."
+y pf"How about a glass of Rosé?"
+seb "Uhmm, maybe not in the morning?"
+hide sebastianec
+y "Touche."
+seb "Right, so, beverage?"
+al "Ughh-"
+al "I… haven’t even looked at those."
+al "I’ll just-"
+al "What’s today’s special?"
+y sadsmile"I don’t think they have specials, it’s a café."
+seb "We don’t offer specials but we do have some items that are the most popular, I would recommend one of those."
+al "I’ll take that then, the most popular one."
+seb "Great, a large iced Latte coming right up."
+y simple"Oh, he doesn’t-"
+al "N-no! It’s fine, I locked in my answer, I’ll order that."
+show sebastian at left with move
+seb "Alright. And oh, almost forgot. Unfortunately, we ran out of mangos. Would you like to switch the order to the other fruit sandwich we’re offering?"
+al "The… keylime one?"
+seb "It’s actually our bestseller."
+al "I mean, yeah, sure, if it’s not too much of a problem."
+hide sebastian
+show sebastianec at left
+seb "Noted. I’m the only one working today, so excuse the extra minutes of preparation."
+hide sebastianec with moveoutleft
+show alvy menu2
+q "With the order taken, the white cat turns with quiet grace and drifts off between the empty tables, tail swaying like a curtain closing."
+Q "You turn to your partner with a slightly disappointed, but more so worried look."
+y worried"Alvy…"
+al "What? I’m fine, why are you asking?"
+y "You *hate* lemons."
+al "Uhh, It’s… lime? Very different."
+y bored"Name three things that are different."
+al "It's... green, uhh-"
+y "Very convincing."
+al "No matter, I don’t *hate* them! Just kind of dislike them, heavily…"
+y simple"And you know the Latte has coffee in it. I thought you prefer tea."
+al "It’s a café, maybe their coffee is different."
+al "I’m open to new things."
+y angry"You hate new things!"
+al "I don’t want to create problems."
+show alvy menu
+show sebastianec with moveinleft
+seb "I am so sorry. In my rush I completely forgot to ask about your order."
+show sebastian
+hide sebastianec
+seb "Even after years of experience in retail and pleasuring customers I can still be forgetful."
+y ec"I know that feeling, it happens."
+y "I’ll have the stack of pancakes with extra syrup, and the banana milkshake."
+seb "Glad we got that sorted, sorry again."
+hide sebastian with moveoutleft
+show alvy menu2
+Q "Once more, you two are mesmerized by the swaying of his white tail in those graceful hip movements."
+y simple"What were we… oh right-"
+y sad"I should really apologize."
+al "To Sebastian? Do you think he feels that bad about his mistake?"
+al "It was a bit unprofessional but not a big deal."
+y worried"No! To you!"
+show alvy menu sur
+y sad"I really shouldn’t have dragged you here, it didn’t even cross my mind it might be the first time you went to a restaurant."
+y "Even if it’s just a café."
+show alvy menu ang
+al "Are you forgetting we had the same idea at the same time?"
+y "Yeah but, it’s still my duty as your designated modern day educator to let you know about basic stuff like this."
+y worried"You probably feel terrible about this interaction."
+show alvy menu ang
+al "Cody…"
+y "I should’ve just ordered for you, or at least intervened to help when I notice you derailing."
+al "Cody."
+y sad"*sigh* Maybe it’s not too late to cancel our order, or maybe we’ll just take them to go and eat at home, you’ll be more comfortable-"
+PL "doorhit"
+stop music
+show alvy menu000
+al "Cody!"
+q "The dog’s chair scrapes against the floor as he shoots up, ears hot and face burning. For someone trying to stay invisible, he’s making quite the announcement."
+y shoked"Hey, hey, easy, someone might-"
+PM "steadybeat2" fadein 2.0 volume 0.6
+al "I don’t give a FUCK about other’s eyes on me right now!" with hpunch
+y simple"Oh ok. Wow."
+al "Not while you’re here at least!"
+al "Don’t you get it?"
+al "You’re right, I’m a failure, a shut in, a wild animal that just saw people for the first time."
+al "I hate this, I hate the spotlight, and I don’t know how to behave in basic situations because I’m just so unreasonably afraid."
+show alvy menu sad
+al "But if I’m with you… I don’t even care."
+al "I just like being around you, whether it’s embarrassing myself in a restaurant, or presenting some battles that I’m DEFINITELY underqualified for."
+y simple"I-"
+show alvy menu000
+al "No! Let me finish-"
+al "I know I made a scene this morning about not wanting to be a host, but I was just trying to get you out of it while saving my own pelt as well."
+al "I’d rather be surrounded by thousands of people knowing you’re close, than be alone in my cold, empty house."
+show alvy menu sad
+al "I know it sounds lame, I’m just such a lame guy and I’m so lucky to have you around my boring, lame self."
+al "And I don’t want a response right now for all of this, I just wanted you to not worry about me."
+al "Just don’t leave and I’ll be alright through any circumstance, I promise!"
+stop music
+show sebastian simple at left with easeinleft
+show alvy menu shy
+seb "Is… is this a bad time?"
+PM"purplecat" fadein 3.0
+al "Fudge."
+show sebastian sadsmile
+seb "Hey, don’t be embarrassed, I can hear anything you say even behind the counter, the space is small and echo-y."
+show alvy menu2
+al "That makes me feel much better, for sure…"
+seb "I can also come back later if-"
+y ec"No, this is the perfect time actually."
+y "Because if I don’t respond with words, I at least want to show you this neat trick."
+show sebastian simple
+Q "You gesture for the waiter. Plates touch the table: a stack of pancakes and a frothy banana shake for you, a key lime sandwich and iced latte for the dog."
+show alvy menu sur
+Q "Then you quickly switch the plates around."
+y "Dessert for breakfast is one of your favorites, after all, and I love me some coffee in the morning."
+y "So I didn’t really try to change what you ordered."
+show alvy menu blush
+Q "He melts into his seat blushing more by the second, and the polite white cat standing over him doesn’t help his situation."
+al "…"
+al "Thank you."
+show sebastian ec
+seb "Anything else I can get you?"
+y simple"Ah, could I get some sugar packets for this?"
+seb "Absolutely."
+hide sebastian ec with moveoutleft
+al "I don’t think you should eat any more sugar…"
+y pf"Am I getting that fat?"
+al "N-no, because you’re already very sweet. Maybe I shouldn’t try to flirt."
+y blush"No! No. When my brain works normally I love words like that, especially from you."
+y sadsmile"Do you really not want me to respond to what you said earlier?"
+al "You already responded with this gesture."
+show alvy menu sadsmile
+al "And this milkshake is so good… please try it."
+Q "You slide it over to yourself and take a sip."
+show alvy menu2
+y s"Mmm, I think it has mango in it too, probably mango juice."
+y sadsmile"But this wasn’t really a response to your grandiose statement, it was just… something to show that I care about you and take notice in how you behave and what you like."
+y smug"Now that I know you’ll do anything as long as I’m here-"
+show alvy menu blush
+al "I did not say it like that."
+y "I’ll get you in sooo much trouble."
+al "But you’re not a troublemaker!"
+y smug"Uhmm, I got familiar with the inside of a jail cell before my own dorm."
+al "That was mostly my fault."
+y "We already agreed it was also my fault for not guiding you properly."
+show alvy menu2
+al "And here I thought he said you’re a safe bet."
+y pf"Who’s he? You know other men?"
+al "He also said you can be a bit jealous at times."
+al "It’s just my friend."
+y shoked"Nightfallen friend?"
+al "You think I’d make friends with a real person aside from you?"
+y s"Terry is your friend now."
+show alvy menu2
+al "I… guess so."
+y smug"And Luis."
+al "He sure is interested in me."
+y ec"And if we do this task nicely, Dallan, Aiden and Tate will be your friends too, I’m sure."
+al "Why all three? We’re only doing this favor for Dallan."
+y s"They come as a bonded pair."
+al "Ah."
+y "I also really wanna meet those Nightfallen friends of yours."
+show alvy menu simple
+al "You said that already, and I really want you to…"
+y s"But?"
+al "It’s complicated… I don’t know how he’ll react really, and we can’t exactly summon inside the barrier anyway, you know?"
+y "Then we’ll go out!"
+show alvy menu sur
+al "No! I really can’t."
+y worried"Why not? I know, I know, I asked this before as well, but maybe our relationship grew enough for you to open up about it?"
+show alvy menu2
+al "This isn’t a choose your own adventure novel, Cody, it’s a bit more complicated."
+y simple"You could’ve said videogame."
+al "I only heard of those, never interacted."
+PL "doorhit"
+Q "You slam your head against the table." with hpunch
+show alvy menu sur
+al "A-are you okay?"
+Q "With quivering thighs and a blushing face, you hold your paws at your mouth, trying not to shed a tear."
+y hurt2"It’s just… a huge wave of dopamine and euphoria rushed over me, thinking of all the fun things I can introduce someone like you to."
+show alvy menu blush
+al "Please don’t ruin my innocence."
+y hurt3"Hey, I’m the virgin here, you’re already less innocent than me."
+y "Don’t worry, my plans won’t have drugs involved."
+al "That does not ease my worry by a lot, knowing you."
+y worried"Goodness, you probably don’t even know what a meme is…"
+show alvy menu2
+al "A what?"
+y scream"Agh!"
+Q "Your heart pounds faster, like you just fell in love for the first time."
+Q "But that’s impossible, you think, he’s not even naked, he has a milkshake mustache and looks at you with the dumbest… cutest, most innocent expression ever."
+Q "You have the urge to hug him, to hug him tight, tight enough to squeeze all the air out, to wrap him up in your own shirt and preserve him under your wing for all eternity."
+y simple"I… I can’t believe I’m saying this, I think I just had a glimpse of what your parents saw in you."
+al "Is… that a good thing?"
+y sad"No. No no no, very bad."
+y "Sounds good at first, to trick you! But it’s actually very bad."
+al "Ooook?"
+y ec"That’s why I’ll do the complete opposite of what they did."
+y "I will show you the world and have you experience everything, mark my words."
+show alvy menu blush
+al "…"
+al "I’m afraid that getting out of the barrier will trigger some kind of location tracking device my parents put on me."
+y simple"…"
+y "What?"
+show alvy menu2
+al "Congrats, you reached that extra point in your ‘videogame’ and unlocked this piece of lore about me."
+y shoked"What makes you think you have a tracking device?"
+show alvy menu0
+al "It’s just hard for me to believe they didn’t expect me to run away at some point."
+al "The barrier is keeping all signals inside, from any device, so as long as I’m inside, if there is something on me, they can’t find me."
+al "My.. uhh, dream ‘Demon’ friend told me that."
+y "How did you get here without them seeing it?"
+al "My friend used his magic. When he uses his mobility spell, we get transported through this other dimension, or something."
+al "Sorry, not super into magic, I studied mana but not spells."
+y simple"It makes sense, in any case."
+y s"Do you want me to remove it?"
+show alvy menu sur
+al "You can do that?"
+Un "Can you do that?"
+"I can’t, but you sure can."
+hide alvy menu sur with moveoutright
+Q "The dog turns around, tail already wagging."
+al "If it exists it’s probably somewhere in the back."
+Un bored"Uhh, no way, Jose."
+"What do you mean no? Pretty pleaaaaase? Please with a cherry on tooop?"
+Un "Your twinky charm and pathetic begging will not help you this time, because I literally can’t."
+Un "I’m too weak at the moment."
+y angry"What the FUCK do you mean?!"
+al "Something wrong?"
+y awkward"S-sorry, no, juust need to concentrate."
+Un "There are things happening at the moment, stars aligning, destinies being written, voodoo shit, I don’t know."
+Un "There are changes happening to both of us that is leaving me with little power."
+Un "I can still do some things, but don’t expect any more cleaning, repairing, or finding spells."
+"Fuck…"
+y "A-actually, you know what? I don’t wanna make your head explode by accident. It’s better I don’t even try."
+show alvy menu with moveinright
+al "That’s a possibility?"
+al "I seriously need to learn spells."
+al "Well, thanks for offering anyway."
+show alvy menu2
+al "My mother will probably find me eventually with or without this possible tracker, she probably wants me back, or worse, she couldn’t care less about me and wants her ring back by any means."
+al "Or maybe I’m just exaggerating everything and she’s just too busy to care about anything."
+show alvy menu sadsmile
+al"I mean, who’s this sleeper agent she could’ve hired? Sebastian? Heh."
+show alvy menu sur
+y shoked"Oh my God."
+al"What?"
+y "It’s Bean."
+show alvy menu scream
+al "Don’t scare me like that!"
+y laugh"Think about it! Nobody would suspect him."
+y sadsmile"I’m sorry to say Alvy… those sandwiches yesterday were poisoned."
+al "Stoooop!"
+show alvy menu2
+y pf"Hmm, speaking of Sebastian actually, where the heck is he?"
+y "I already finished my Latte, bitter as it was."
+y s"Our conversation just made it all the sweeter."
+al "We’re overusing the ‘sweet’ compliment."
+y simple"Perhaps."
+Q "As if speaking of the devil, the cat comes out of the staff’s door and hurries towards your table, taking a few sugar packets from the counter on his way."
+show sebastian bred at left2 with moveinleft
+show alvy menu
+Q "He’s looking disheveled, messy and even sweaty, his glasses crooked on his snout in a cartoonish way combined with heavy breaths."
+seb "A…apologies for the wait…*huff*, do… do you still need sugar?"
+y simple"Actually I’m done with the coffee."
+seb "I’m very sorry, a loyal customer from one of my other jobs came around with some requests. I tried explaining I’m off the coc- CLOCK! but he sure is good at persuading, hah."
+y "Does a barista not pay enough? We got some pretty good money with just a few hours of table service."
+seb "It’s a fine job, I just like to use my skills in many different places."
+seb "I love interacting with people, being around them and studying them."
+seb "I work as a barista here, a server at Sea-in-a-Shell, up by the coast, a barman at Dragon’s Cavern and… oh! I’m a licensed therapist as well."
+seb "Although I don’t practice much, only on request."
+seb "I heard you have some, uhmm, worries about an upcoming public event? Maybe I could help."
+al "How do you know that?"
+seb "My… client from earlier asked nicely if I could extend my knowledge to you. If you want, of course."
+y pf"Weird things are happening and I don’t know if I like it."
+al "I do. What do you suggest we could do to get over our stage fright?"
+seb "A bit of a cliché advice, but I think an easy way to do that is to imagine the audience as something or someone less scary or intimidating."
+seb "I heard earlier you said something about being able to go through anything as long as your friend is with you, well, imagine you’re having a conversation with him, instead of a crowd."
+show alvy menu2
+al "That… makes a lot of sense, it could work, but I think it’s easy to think that way now, but the fear will come back once I’m there."
+y s"Put on some sunglasses?"
+show alvy menu bored
+al "I’d like some more serious suggestions at the moment."
+seb "He’s actually quite on point there."
+show alvy menu simple
+al "oh."
+seb "The less you see your crowd the better it will be."
+seb "You, on the other hand, might have a better chance imagining everyone naked."
+y blushmad"Uhmm, maybe I also use the power of friendship to get over my fright, you don’t know me!"
+seb "You’re Cody White, aren’t you?"
+y bored"God damn it."
+seb "I’m quite familiar with you."
+y pf"How? Just who are you or these clients of yours?"
+seb "Here’s the cheque. Hope I helped at least a little bit."
+show alvy menu
+al "You really did."
+y bored"I won’t admit that, but thanks."
+y pf"And leave those sugar packets…"
+scene black with dissolve
+scene diner2 with dissolve
+q "Plates scraped clean and glasses emptied, the dog reached for it on instinct, but your hand was already there, firm and casual. For a second, Alvy’s ears drooped, pride bristling against reality, then he let go. Gratitude softened the edge, even if the blush on his face lingered."
+Q" You covered the bill with ease, a small smile as if to say it wasn’t up for debate."
+al "I got some money now, you know…?"
+y sadsmile"Yeah, but ‘some’ ain’t ‘a lot’, besides, I have a feeling you don’t know about tipping."
+al "What’s that?"
+y smug"Yup."
+stop music fadeout 2.0
+al "Seriously tell me!"
+scene black with longdissolve
+Q "The two step out into the daylight, Sebastian’s polite ‘come again’ following you out the door. The café’s quiet hum closes behind, leaving only the sound of their footsteps - side by side."
+Un bored"…"
+Un squint"That cat STANK of used bussy… nice and good."
+PM "outside2" fadein 2.0
+scene outside2 with llongdissolve
+y s"What did you think of Sebastian? Was he weird?"
+show alvy shy with moveinleft
+al "Not at all. One of the most ‘normal’ ones."
+y smug"More so than Bean?"
+show alvy bored
+al "Please stop mentioning Bean."
+y "Peak recognizes peak."
+y s"Where to now?"
+show alvy simple
+y "We still have like two hours until we even need to start prepping."
+show alvy ec
+Q "He takes your hand in his and squeezes."
+al "I know a spot."
+show alvy blush
+al "If you want to come with, that is."
+y ec"Do you even need to ask? I will go wherever you are."
+al "I mean with my friend? If you’d want him to get us there? It will be faster."
+show alvy smile
+y determined"No boring travel exposition? Hell yeah."
+y awkward"But I need to brace myself, last time it did leave me a bit sick and we just had breakfast."
+al "There shouldn’t be a problem like that anymore."
+show alvy awk
+al "Yesterday he didn’t really travel with you, we just kind of grabbed you along like loose baggage… sorry."
+y pf"Oh… so how do I actually get inside?"
+al "Just touch my hand, both our palms need to be around the ring."
+show alvy ring2
+y shoked"*gasp* Your friend…"
+al "Yup, so come on."
+y s"Already grabbed."
+show alvy ring3
+al "What? No you didn’t."
+y simple"Yes I did, my hand is on yours."
+al "Why are you just lying?"
+show alvy ring4
+y angry"IT’S THERE!"
+al "I DON’T SEE IT!"
+y scream"WELL MAYBE THE TIME BUDGET NEEDED TO SHOW IT COMPARED TO THE VALUE OF THE IMAGERY WASN'T WORTH IT, BUT I’M TOUCHING IT!"
+show alvy ring3
+stop music fadeout 2.0
+al "I’ll just trust you are… somehow."
+PL "horror" volume 0.8
+scene outside dream with longdissolve
+PM "heart"
+q "The world tilts and the ring breathes as if alive, at least that’s the best way you would describe the feeling that just engulfed your palm, gluing it together to the dog’s."
+q "From the world in front of you, colors drain away until only shades of grey remain, the street still familiar but hollow, as if life has been scraped out of it. The few people on it now drift by as pale silhouettes, their shapes sliding through you without a trace."
+q"The air presses close, heavy and muted, like walking through a dream."
+y shoked"Woah… it’s… kind of cold in here."
+y "It feels like someone took the world and turned the volume all the way down."
+show alvy simple with dissolve
+al "Yeah. It’s quieter here. Easier… but not exactly welcoming when I’m alone."
+al "Follow me, don’t let go."
+hide alvy simple with dissolve
+scene outside dream with dissolve:
+blur 10
+q "The dog takes the first step, and distance folds. Each stride pulls you forward tenfold, the hilltop you’re being guided towards looming closer with every heartbeat. You steady yourself and follow his lead, moving unseen through the grey reflection of the world, feeling like an ice skater."
+y ec"This is soooo awesome! A bit slower than what I experienced yesterday, but much more pleasant."
+al "Time moves the same here, as far as I know, but space doesn’t. We’ll be there in just a few dozen steps."
+y s"And nobody can see or interact with us here?"
+al "A saving grace for me, really."
+y "I can see why."
+q "Step by step, the hill folds beneath you, distance collapsing until the climb is over. The air grows thinner at the crest, the quiet pressing deeper into your ears."
+q "At the top stands a lone tree, its branches stretched like dark veins against the pale sky."
+stop music fadeout 2.0
+scene alvyhill at half_size with longdissolve
+Q "Suddenly, your ears pop and the colors reappear. You didn’t even realize it, but the sound of distant birds, the wind and grass swaying are no longer silent."
+PM "steadybeat2" fadein 2.0
+y sadsmile"I didn’t let go! I swear!"
+show alvy smile with moveinleft
+al "You didn’t have to. He stops his ability whenever he wants."
+y simple"Oh."
+Q "The dog turns towards the grand openness, with his back to the city, and takes a deep breath with a smile."
+show alvy sadsmile
+al "I always wanted to come here and relax, but I was too afraid someone would spot me."
+y "You’ve never been here before? I thought you’re taking me to some secret spot you’ve found with the help of wild Nightfallen friends on your first day or something."
+y smug"And just between us, the hilltop right outside the Academy walls isn’t really that unique of a spot."
+show alvy simple
+al "Then why aren’t there dozens of people here right now?"
+y "Because the hill looks like it would take the breath out of you if you don’t use magic to cheat."
+show alvy sadsmile
+al "Because it’s quiet and beautiful, but also boring for town people."
+al "Why hang out with the vast expanse of the city, and the forests, and the… the ocean… gosh it’s breathtaking."
+al "What was I saying again?"
+al "It doesn’t even matter, let’s just sit here and talk about things."
+y simple"If you like it so much, and you knew there wouldn’t be people here why did you never come?"
+show alvy sad
+al "I could always see the top of the hill from the city, which means people from the city can see me here…"
+al "Of course, I don’t care much about that with you here."
+show alvy sadsmile
+al "But I REALLY wanted to check out this tree for a while now."
+show alvy ec
+y smug"Heh, go ham, climb that tree, girl."
+Q "The dog wags his tail excitedly, but doesn’t really know where to begin."
+show alvy blush
+al "Can you-"
+y "I’ll keep your backpack safe. I promise."
+hide alvy blush with moveoutright
+Q "You hold it gently, then watch as he scrambles to get a hold of the lowest, toughest branch, and tries to climb with his weak, pathetic nerd limbs."
+"For the record, those were Scribbles’ words, not mine. I fully support my easily pinnable nerd dog friend."
+y s"Need some help?"
+al "N-no, I’m good, I’m almooost- Niagh! Up."
+Q "You clap gleefully."
+y "Are you going any higher?"
+al "No way."
+y "Understandable."
+Q "You decide to sit down in the tree’s shade, in a spot least affected by morning dew and with the shortest amount of grass."
+y "It actually looks like this place has been sat on quite often, judging by the shorter, trampled grass here."
+Q "The dog looks too busy studying the tree’s swirling bark to listen."
+y "Has nature always been a special interest of yours?"
+al "Huh- Oh, yeah, I mean, not all nature."
+al "I think it’s very interesting but please don’t think I’m some kind of tree-hugger."
+al "I’m mostly interested in Nightfallen, it just so happens this is their home."
+al "But when a tree has naturally swirling branches I can’t help but be mesmerized."
+Q "You don’t say another word. Ripping out a cat’s tail stem to chew on, you keep your gaze upwards at the dog, hugging the thick branch he’s on, scared not to fall."
+y smug"Whatever you say, my little tree-hugger."
+scene black with longdissolve
+scene alvyhill at half_size with longdissolve
+show alvy 2 ec with vpunch
+al "Hiya!"
+q "The dog, once again, pitifully displays his athletic skills by getting out of the tree, sloooowly."
+y s"You done with the biology field trip?"
+al "Yeah, more importantly I’m done with sightseeing."
+show alvy 2 simple
+al "It’s weird, I didn’t really see many people in town, and the few I did see were going towards the arena."
+al "Are the battles such a big deal?"
+y "This whole place revolves around the Academy, I’m assuming a lot of locals must go there to view entertainment."
+al "Like gladiators in a colosseum."
+Q "He looks towards the arena with a glint in his eyes."
+y sadsmile"You didn’t change your mind about fighting, have you?"
+al "No, no, not at all, especially now that we’ll have a job to do there anyway."
+show alvy 2 tired
+al "That climb left me thirsty."
+al "Give me the backpack please."
+al "Let’s see… this one’s my fur keeping essentials… this one’s my wallet… this one…"
+show alvy 2 sad
+al "Oh no! I didn’t put any drinks in my gems."
+y "Heh, well you’ll be very happy to hear then-"
+show alvy 2 ec
+al "*gasp* Did you try some summoning spells without help and stored drinks in the gem I gave you before?!"
+y pf"Uhh, no."
+y ec"Backpack drinks!"
+show alvy 2 simple
+y s"They’re still somewhat cold."
+y awkward"I… kinda forgot about that gem, sorry."
+al "No problem, I also forgot we both carry backpacks, I never even notice yours."
+y smug"Because I don’t carry mine like I’m holding the world’s wealth in it."
+y pf"Seriously, what’s in that thing?"
+al "Just… gems."
+y simple"So you store things in your gems then the gems in your backpack?"
+al "Not just objects of course."
+al "All summoners have a place to hold their Nightfallen."
+y sadsmile"You really love them that much, huh?"
+show alvy 2 sadsmile
+al "Don’t you love me too?- I mean, your friend! As a friend, don’t you love your friends? Don’t you want them with you to know they’re safe?"
+y sadsmile"I really do."
+show alvy 2 simple
+al "You don’t happen to have a picnic cloth in the backpack too, do you?"
+y smug"I’m not quite that resourceful."
+show alvy 2 ec
+al "But your shirt is white, it will- oh, what am I saying, cleaning specialist, duh."
+y angry"I’m NOT! *sigh*"
+y bored"That’s one of the reasons, sure."
+Un "Except you don’t have that power for a while."
+"Thanks for reminding me…"
+show alvy 2 simple
+al "It’s… hmm, how should I-"
+hide alvy 2 simple with moveoutleft
+Q "The dog tries different positions, against the tree, criss crossed, on his knees, fetal position, but nothing seems to really work in a satisfying way."
+scene alvyhill3 at half_size with longdissolve
+al "It’s not as comfortable as I imagined."
+y2 "Nature is beautiful but not very comfortable for city boys like us."
+y2 "You could lay down, fully."
+y2 "Maybe put your head here, I don’t mind."
+Q "You tap your thighs, half joking."
+al "Oh, uhmm, alright, if you’re offering."
+Q "Unfortunately for the reader, the artwork did spoil this part."
+"You’re drawing in there too?"
+un "Obviously, I’m making it a visual novel."
+"I’ll need to see that later…"
+y2 "Oh, look how nonchalantly you took that book about Demons out of your gem."
+y2 "Do you want to ask questions or hope I ask them?"
+al "I dunno."
+y2 "He says, hiding his blushing, giggling face."
+y2 "Fiiine, I’ll ask."
+y2 "Is it about your dream demon friend that we met yesterday?"
+al "It’s one of the only topics I can freely talk about."
+y2 "That guy… is very creepy."
+al "Yeah… at first glance."
+y2 "Are you sure he’s a demon?"
+al "Honestly no… but come on, what else could he be? A powerful sorcerer who took an interest in me?"
+y2 "Could be. I’m a powerful sorcerer who took an interest in you."
+y2 "Or with potential to be powerful, at least."
+y2 "Have you ever seen his face?"
+al "No. Always the same mask."
+y2 "You both seemed pretty glad to see each other."
+al "As I said before, we’re technically friends."
+al "While I was dreaming, he would give me advice on how to handle life with my… m-mom."
+al "He helped me understand Nightfallen and summoning better."
+al "My other, real, non-demon teacher did as well, but it was hard to understand when he couldn’t show me much in real life."
+al "He’d get in a lot of trouble if we were caught summoning."
+al "He’s also the one that came up with the plan to get my mother’s ring from her."
+al "Do you know why he was interested in you too?"
+y2 "I’m really trying to understand that as well, believe me."
+al "What did he give you?"
+y2 "It’s… supposedly a gift for me… sorry, I really don’t know much myself."
+al "That’s fine…"
+al "Can you do me a favor?"
+y2 "Anything."
+al "I have this pessimistic feeling I won’t see him again anytime soon, but you might. If you do… let me know. That’s all."
+y2 "That’s definitely something I can do."
+y2 "Can you do me a favor in return?"
+al "Anything."
+y2 "I want to quench my curiosity. That ring you’re so fond of…"
+al "Yeah yeah, I suppose it’s about time for that."
+al "I beat around the bush enough."
+al "I didn’t expect you to crack this part of me so fast. For some reason I feel totally content sharing this with you."
+al "It’s yet another of the few parts of me that I can share without needing to throw up, but I’m very cautious about the people who know."
+al "This-"
+Q "The dog takes the ring off its chain and holds it in front of you."
+al "He was my mom’s ‘wedding ring’."
+al "The family’s Blood Diamond, so it was called."
+y2 "Very on the nose."
+al "Nobody had any idea there is a Nightfallen inside this beautiful, yet small red gem."
+al "But I did. He talked to me. He called to me. And we became friends."
+al "Some of the fondest memories I have of my past is talking to him like an imaginary friend."
+al "I seriously thought I had an imaginary friend, heh."
+Q "He giggles to himself."
+al "Problem was… he was stuck on a finger."
+al "When I finally broke my leash and ran away… I obviously took him with me."
+al "I… when she…"
+"A nightfallen inside my ring?! I want this gem shattered!"
+al "When she found out… it finally gave me the courage to listen to my teacher and dream demon…"
+Q "The gem starts glowing and flickering frantically."
+q"The dog chuckles, rubbing the gem gently with his claw."
+al "He really wanted to meet you for a while, and now can’t contain his excitement."
+al "Would you like to meet him?"
+y2 "More than anything!"
+y2 "PLEASE!"
+y2 "PLEASE!"
+y2 "I’LL DO ANYTHING!"
+al "C-calm down, we both want you to-"
+y2 "ANYTHING!"
+q "Your surprised friend concentrates on the ring, the red gem on it catching the light around it like a black hole for just a moment. At first, it’s only a glow, a steady pulse, then the air stirs."
+show buddy0 with longdissolve
+q "The glow thickens, bleeding into the shape of something more, a figure pulling itself from the gem like smoke taking on weight."
+Q"The shimmer hardens, dark fur etching itself into place, horns curling, eyes burning bright crimson. A presence steps free, tall and solid where there was only haze before. Its gaze locks forward, alive with something ancient, summoned into form by the dog’s hand."
+hide buddy0
+show buddy
+with longdissolve
+q "In the end, in front of you stands… a tall, cute creature with a Demon’s eyes."
+y2 "Woah."
+y2 "What… are you?"
+q "It does not seem to have the ability to speak, nor does it have the intention to."
+al "Neither of us are sure, actually."
+al "By definition he’s supposed to be a Demon…"
+y2 "No way!"
+al "He can cast magic, something only people and Demons can do, and his gem’s color shows a higher end Nightfallen… but it’s so small."
+al "He’s far too weak for a Demon, no offense."
+Q "The supposed Demon glances at him but immediately gets his large, red pupils on you, transfixed."
+y2 "Oh my God… you’re so FUCKING CUTE!"
+Q "It appears surprised, raising its ears even higher and looking around."
+y2 "Sorry, language, but look how fluffy he iiis."
+al "He’s a good cuddler."
+y2 "YOU CUDDLE HIM?"
+y2 "Cuteness overload."
+Un eyeroll"Aghem."
+"I’m sorry Scribbles, you need to step up your game."
+Un sidee "Wha- y-you think this is some kind of competition for your attention or something?!"
+Un ang"Go cuddle every street Demon you find, as if I care."
+y2 "Does he have a name?"
+al "He does, I assume, but he wouldn’t tell me."
+y2 "Demons can’t reveal their names to anyone, or something really bad will happen to them."
+al "Huh, yet another hint he’s, in fact, a Demon."
+al "And you say you’re not a specialist."
+y2 "I hardly qualify."
+y2 "Have you named him yourself, by any chance?"
+al "I have been calling him Buddy for some time, but I didn’t make anything official."
+y2 "Do you like Buddy?"
+show buddy ec
+Q "The Demon thinks for a moment and nods happily."
+y2 "There we go."
+y2 "Now, why did you want to meet me, Buddy?"
+show buddy
+al "Sorry, he can’t talk."
+y2 "But haven’t you been talking to him before?"
+al "It only works from inside the ring, and even so, I’m pretty sure only I can hear him."
+al "It might be something related to trauma."
+al "Being in my family for all this time didn’t make him age too gracefully…"
+al "I have to carry him around on a chain by my pants, because if I place him on my finger, he freaks out, if I put him in my backpack or pocket, he freaks out."
+y2 "I always wondered what kind of fashion choice that was, heh."
+hide buddy with dissolve
+scene alvyhill4 at half_size with longdissolve
+Q "After multiple minutes of intense staring and shifting around, the Demon finally yawns and moves to his summoner’s side."
+Q "He places his head and arms on the dog, closing his eyes and sleeping like a common house cat."
+y2 "He must be bored already, since he can’t talk to me anyway."
+al "He’s the reason I even met you, or even stayed with you."
+al "I’ll owe him my life for that."
+y2 "What exactly did he do?"
+al "He said he knew where the Summoner’s meeting room was, but instead he led me to you… in the hallway."
+y2 "Ah."
+al "After that I thought he’s too unreliable to help, so I tried to find it my way, of course, that didn’t end well."
+al "Then, after our first positive encounter, I was going to use his power to run away… but he refused to do it."
+y2 "Do you think there’s a reason for it?"
+al "I’m not sure… he’s been very curious about you, and very pushy for us to go along, even when I was doubting myself."
+y2 "I think I just attract Nightfallen, more or less."
+al "Did you attract some before?"
+y2 "Yeah, but… it’s a long story."
+y2 "I feel like we have enough time to talk about the few interesting aspects of my life after we dig inside you deeper."
+Q "Buddy raises his ear and opens one eye, looking at you."
+al "Go back to sleep, you…"
+y2 "Oh, right. I suppose there is something about me worth mentioning now. I did have another dream about you."
+y2 "Sorry I didn’t tell you earlier."
+al "Huh? We… exchanged dreams again? No wonder my own dream was mostly blank."
+al "You keep dreaming about nothing."
+al "What did you see?"
+y2 "It wasn’t anything too good or too bad."
+y2 "Just you in a large, fancy looking bedroom, you were playing the piano while your… teacher? I think it was; watching and correcting notes. Your mom was having an argument with your aunt in the other room."
+al "A memory… although not a very specific one. That can describe my every Friday."
+al "Was I the main event in that dream? Bit hard to believe."
+al "Me- center stage. Imagine that."
+stop music
+y2 "Your teacher was hot."
+al "…"
+y2 "…"
+PM "wisp"
+PL "pop"
+scene alvyhit
+al "WHY WOULD YOU SAY SOMETHING LIKE THAT?!"
+y2 "S-sorry! I often say dumb things. It’s a toxic trait of mine."
+al "You horndog."
+scene alvyhill4 at half_size with dissolve
+y2 "Okay okay, but please, tell me… I have to know."
+al "What?"
+y2 "Did my mind make it up inside the dream, or was his ass really that PHAT?"
+PL "pop"
+scene alvyhit
+al "Staaawwwwwp."
+al "Buddy, attack him!"
+Q "The Demon lazily opens an eye to look at you both, and after a moment of confusion goes back to sleep, snuggling deeper into the dog’s chest."
+y2 "Ha."
+al "Traitor."
+stop music fadeout 2.0
+scene alvyhill4 at half_size with dissolve
+al "Leaving my teacher out of this-"
+PM "steadybeat2" fadein 2.0
+al "What exactly were my aunt and… you know what? I don’t want to know. If they were arguing about the usual things outside my door, I wouldn’t even be surprised."
+al "In fact, I think I’m regretting knowing any of this now."
+al "*sigh* But if you get my memories in form of dreams, that is such a weird relief and weight off my shoulders."
+y2 "Do you think you could… maybe try to tell me something personal if you really want to so much? Maybe our growing bond made some changes in the rules of your mind."
+y2 "I tend to have such an effect on people."
+"I think of Scribbles, who right now, doesn’t seem to want to grace me with his presence, not even as narrator."
+al "I…"
+al "I had these…"
+al "These friends- I… I can’t-"
+al "I can’t, I can’t, I Can’t I CAN’T I CAN’T I CANTH;T I-ACNNT’;!"
+y2 "Shh, h-hey, it’s okay, it’s okay, Don’t say anything."
+y2 "I’m sorry I brought it up."
+y2 "Let’s just change the subject."
+y2 "If the cat’s out of the bag, with your Demon friend and Demon teacher and what not… I kind of wanna tell you a little secret too…"
+al "I’m… listening."
+y2 "*inhale of courage*."
+stop music
+scene stare0 with longdissolve
+"Scribbles… I hope you forgive me for what I’m about to say."
+y2 "You see… seem to be plagued by Demons around you."
+y2 "Hah, ‘plagued’, get it?"
+al "It is very funny, yes. I am laughing."
+y2 "I do know one or two things about Demons, since, well-"
+y2 "I don’t know the consequences of telling you this, but when I got to the Academy, I met someone, mostly against my will-"
+y2 "And believe it or not, I ended up with him insi-"
+PL "scrib"
+scene stare
+window hide
+pause 2.0
+PL "heart"
+bud "…"
+y2 "-ide..."
+y2 "agh."
+y2 "I…"
+scene stare0
+al "What was that?"
+al "Who inside what?"
+y2 "Did you see that just now…?"
+al "See what?"
+y2 "Never mind."
+scene alvyhill4 at half_size with llongdissolve
+PM "steadybeat2" fadein 3.0
+y2 "S-someone… inside the Academy that m-might know more! That’s right!"
+y2 "I have no idea who it was, but they s-sure seemed like they knew a lot, haha."
+"What the hell was that…?"
+"He seemed… very interested in what I was saying."
+"It doesn’t seem like Alvy even realized he was gone, he must’ve used his power for a second."
+un "You make sure to keep the new freak away from me."
+y2 "Don’t ask who though, my memory is not great."
+al "Huh, who would know stuff about Demons around here anyway?"
+y2 "Maybe Therium?"
+y2 "Surely we can find out a lot of things from him."
+al "I don’t think I want to be around him…"
+y2 "Ouch, very blunt, but I do remember you didn’t get the bestest of feelings from him."
+al "And the summoner’s shard doesn’t have a leader, so realistically the only people who would know more than you, are teachers, and perhaps some senior Summoners."
+al "Hmm, what is it, Buddy?"
+al "Stop pawing at me– ooooh."
+al "Right, I did promise to ask him at some point…"
+y2 "Ask me what?"
+al "Buddy had a request for some time now, that if I present him to you…"
+al "He wants you to touch him."
+y2 "In what way?"
+al "He said he might be able to share his own memories with you, since I… can’t tell you mine, of course."
+al "Find some stuff out, if you’re interested, of course."
+y2 "Uhhh, possibly find out things about the best dog in the world AND touch a fluffy Demon?"
+y2 "Don’t mind if I do."
+scene alvyhill4 at half_size with dissolve:
+blur 10
+show buddy ec with dissolve
+y ec"Oh, you’re an excited one, aren’t you?"
+show buddy bored
+y "Who’s a good little demon? Oh yes you are, you are a good litt-"
+al "Cody please, he’s a grown man."
+y simple"Oh."
+show buddy down
+show codyhandmid with moveinbottom
+y sadsmile"Anyway, here I go."
+stop music fadeout 2.0
+y "You’re tall, I think I’ll go for a chest grab."
+show codyhandzap
+show buddy zap with hpunch
+PL "zap"
+"ZAP"
+hide codyhandzap
+hide buddy with moveoutbottom
+y scream"AH!"
+hide codyhandmid
+hide codyhandzap
+y "I’M SORRY!"
+y "I’M SORRY!"
+y worried"I don’t know what happened!"
+PL "crack2"
+pause 1.0
+"Huh? What was that cracking sound?" with dissolve
+show alvy sur with moveinleft
+al "I-it’s fine, I think. He says he’s fine."
+al "Buddy, what did you see?"
+show alvy simple
+al "…"
+PM "steadybeat2"
+al "He didn’t see anything, but he’s asking if you got anything out of it?"
+y simple"I don’t think so."
+y "My powers kind of zapped him away."
+show alvy conf
+al "Did I even ask what your powers are?"
+y "I don’t remember for sure, but it’s energy manipulation, it’s not a big secret."
+show alvy simple
+al "Oh, I heard about that."
+show alvy shy
+al "Hmm, I did study mana, but I never really got into energy all that much."
+al "I can’t really begin to explain it."
+y sadsmile"Is Buddy gonna come back out?"
+show alvy simple
+al "He says he’s tired."
+y worried"Oh… sorry again."
+show alvy sadsmile
+al "It’s really not your fault."
+al "And it’s probably for the best. Summoning Nightfallen is illegal and we’re in one of the most visible spots."
+y simple"I forgot completely, hopefully the police force is too busy banging to be looking out for us."
+al "We should just go anyway."
+al "We’re supposed to be there an hour earlier, as Dallan instructed."
+y "You’re right."
+y "Does that mean we’re going there by foot?"
+show alvy shy
+al "Duh, you electrocuted him."
+y scream"I didn’t meaaaan toooo!"
+al "I think he enjoyed it actually."
+stop music fadeout 2.0
+y pf"Noted."
+PM "chibiprologue"
+scene chibichips with longdissolve
+al "Nah, I don’t think not having to prep for bottoming is a worth enough point."
+y2 "It’s not just that, you also don’t have to wake up in the middle of the night to go to the bathroom, you’ll always smell good, no more stomach problems, and so many other reasons!"
+y2 "What would you choose then?"
+al "If I had to choose between never having to use the bathroom, never having to eat again, or never having to sleep again…"
+al "I’d choose not sleeping."
+y2 "You like eating too much, huh?"
+al "I’m eating right now, I can’t give up on chips."
+y2 "You can still eat, you just don’t have to."
+al "Then it would be a waste, because eating feels nice, always."
+al "If you don’t eat, doesn’t that mean you also don’t go to the bathroom?"
+y2 "I suppose it does, but it doesn’t include peeing, and I also wouldn’t be able to stop myself from a slice of chocolate cake."
+al "Imagine never waking up tired again, because you never go to sleep in the first place."
+y2 "I need sleep, if I don’t dream– I go insane."
+al "I wish I never had to dream..."
+al "Or wish I had your dreams, being inside an expansion of darkness instead of my own past sounds pleasant."
+y2 "Is that the main reason why you don’t want to sleep?"
+al "Mostly, yeah."
+al "But for the past two nights I slept well, thanks to you."
+y2 "Happy to be a nightmare magnet!"
+y2 "Mmm, this chip is the size of my palm."
+al "Woah!"
+al "I dare you to fit it all in one bite."
+y2 "Who do you think you’re dealing with? An amateur?"
+menu:
+"Hand it over.":
+$ alvy_points+=1
+y2 "Here."
+y2 "You look like someone who never had a three-biter chip."
+al "Was kind of hoping you’d say that."
+y2 "Really?"
+al "*Crunch* Yeah."
+y2 "Those exact words?"
+al "*Crunch* Exactly."
+y2 "Like exactly that?"
+al "*Crunch* *Munch* You better believe it."
+jump afterchip
+"Cheat.":
+y2 "Watch this."
+"*Cruuunch*"
+al "Hey! You can’t crumble it before putting it all in your mouth!"
+y2 "I did it in one bite, I don’t know what to tell you."
+al "*sigh* Cheater…"
+jump afterchip
+"Down the hatch.":
+$ alvy_points+=1
+y2 "Aaaaaah- *crunch* *munch* *crunch*."
+al "Huh. That jaw opens more than I thought."
+y2 "Was it weird looking?"
+al "No, just surprising."
+al "Remind me not to underestimate the depth of your mouth."
+y2 "Trust me, will do."
+jump afterchip
+label afterchip:
+stop music fadeout 3.0
+scene black with dissolve
+scene arena2 with dissolve
+show alvy worried with moveinleft
+al "This place is even more packed than yesterday."
+y sadsmile"You’ll be fine."
+"I take his hand in mine and squeeze upon seeing his worried eyebrows."
+show alvy sadsmile
+"He looks down and smiles."
+al "I will be."
+stop music
+PL "scratch"
+show alvy simple
+lu "You will, but he won’t."
+"We turn around to see a cranky figure approach us, pushing past everyone else."
+"And I also realized my narrator is slacking inside my mind…"
+PM "jazz5" fadein 2.0 volume 0.6
+show luis ang at left with moveinleft
+show alvy simpleleft at right with ease
+y "Oh, hi, Luis!"
+y "Uhmm, something the matter?"
+lu "Hey Alvy, Cody… are you sure you didn’t forget anything yesterday, Cody?"
+if luis_points>=1:
+show luis bored at left
+y pf"I already told you I’m not marrying you, wish I could but I have other candidates."
+al "What?"
+show luis ang at left
+lu "Not that!"
+jump noluissex
+else:
+pass
+label noluissex:
+lu "The Nightfallen gem I lent you!"
+y shoked2"OH!"
+lu "You’re lucky I didn’t get in trouble for it."
+lu "There has been some suspicious Nightfallen activity around lately, so they’re checking my storage more than usual."
+lu "Didn’t I tell you to bring it back after the auditions?"
+lu "If you wanted to borrow it for today’s battle you still had to bring it by me first."
+y awkward"I’m really sorry! It’s in my backpack and I swear I meant to do it but I got distracted, not to mention I’m new and summoning is so complicated and-"
+show luis bored at left
+lu "It’s fine, just… come with me. We have things to talk about. It’s best we do it in my office."
+al "Are you the one Dallan talked about?"
+lu "Fortunately for all of us."
+lu "Else I would’ve had to hunt Cody down for the gem."
+hide luis bored with moveoutleft
+hide alvy simpleleft with moveoutleft
+stop music fadeout 2.0
+PL "crowdd"
+scene black with dissolve
+y pf"It’s here somewhere…"
+scene underarena with dissolve
+ka "Huh? What was that?"
+ka "Oh you asked for a Savage Fur, not an Aquatic Elemental? Well maybe this isn’t your fucking gem order, did you think about that? DID YOU THINK ABOUT IT?! HUH?! SIT YOUR ASS DOWN!"
+al "Someone sounds stressed."
+lu "Karina, we’ll be in here for a bit, you can handle the lending for a while more, right?"
+ka "O-of course, boss! – HEY, DON’T PUT THAT IN YOUR MOUTH, ARE YOU FIVE?!"
+stop sound
+PM "onenine" fadein 3.0
+scene luisoffice with dissolve
+show luis simple at left with moveinleft
+show alvy simpleleft at right with moveinright
+lu "Yeah… with the battles happening, everyone is desperately trying to find the best possible Nightfallen to fight with, even if only a few students have powerful enough summoning abilities to do damage with them."
+show luis at left
+lu "Hey, you seem well, not as green as yesterday at least, did you get over your fear of crowds?"
+al "I got a new mindset."
+lu "That’s good, I was really judging Dallan’s decision here, but maybe I was worrying for nothing."
+show luis simple at left
+show alvy worried at right
+y determined"AHA! Here it is."
+y "Knew I didn’t lose it."
+show luis bored at left
+lu "There was a chance you could’ve lost it…?"
+y awkward"Ummm, n-no…"
+lu "Hmmm…"
+lu "…"
+show alvy simpleleft
+y worried"I swear!"
+y "Unless you’re thinking about something else?"
+y "It was chipped when I got it, mind you, I even mended it a little bit."
+show luis think at left
+lu "You sure did."
+lu "I was just thinking-"
+lu "Well… I gave you two and now it’s only one…"
+show luis bored at left
+lu "*Sigh*, might as well let you have this one."
+lu "It clearly likes you, and it’s not like I can explain what happened."
+lu "'This new guy just fused two gems together.'"
+lu "They’d think I’m mad until they see it with their own eyes."
+lu "I've had some problems with my mechanical arm lately, so I’ll just write them off as shattered by accident."
+lu "It’s not a living Nightfallen anymore anyway, so it’s usually not a problem."
+lu "Besides, it’s a beginner gem..."
+show luis smug at left
+lu "I keep whining that I’ll get in trouble, but I’m too valuable for them to lose, heh."
+y shoked"Seriously? I can just keep him?"
+show alvy ec at right
+al "That’s perfect! You didn’t have a Nightfallen of your own until now."
+lu "And maybe this way I won’t have to lend you one, like for today’s battles."
+y simple"Oh, we are not… signing up for those."
+show alvy simpleleft at right
+show luis sur at left
+lu "What?! Look, sorry, alright? I overreacted. You don’t have to give up on using Nightfallen because you’re a little distracted at times-"
+y "No no, it’s not like that."
+al "Neither of us are really that much into fighting, and since it’s not mandatory- we’d just rather keep out this time."
+lu "Not much into fighting? Two of the most interesting summoners we’ve got in years and two recommended students??"
+y "Also students who get sick by being in large crowds."
+show luis simple at left
+lu "That is a good point."
+lu "And I suppose you’ll be too busy presenting these battles to participate in them."
+show alvy worried at right
+al "Mind if we talk about that? Do we have a script to read from or something?"
+show luis at left
+show alvy sigh at right
+lu "Yeah, you’ll get some notes."
+al "Thank goodness."
+y s"So what do we do?"
+show alvy simpleleft at right
+lu "As hosts you have three jobs."
+lu "Entertain the crowd."
+lu "Present the contestants."
+lu "And sign in any new contestants that appear."
+lu "But I doubt you’ll need to do that last part. It looks like everyone is ready for some battles."
+lu "And don’t worry, only minimal commentary is necessary if any actual sex happens."
+show alvy sur at right
+alvycody "Huh?"
+y blush"That… that happens?"
+al "It’s a possibility?"
+show alvy simpleleft at right
+lu "Oh yeah, it’s pretty uncommon since actually getting into a position for that takes time and coordination. Besides, each contestant only has a few minutes until the hosts shout the victor."
+show luis simple at left
+lu "Did you seriously not expect it?"
+lu "You did see the ‘no children allowed’ posters outside the arena, right? What did you think those were for?"
+y pf"I never even noticed."
+al "I just thought violence isn’t good for children…"
+show luis smug at left
+lu "Not the kind of violence Kiraman delivers, hah."
+lu "Deep and messy."
+lu "Or very bloody, depending on his mood…"
+lu "Maybe it’s for the best you don’t partake."
+lu "But hey, I see you’re getting worried, or… excited in his case-"
+y "I’m just intrigued by this information, is all."
+lu "-so don’t worry, it’s very unlikely to happen, especially at the start."
+show luis at left
+lu "As far as I understand, you’ll only present the first half, before someone will take over."
+lu "You’re going to be located in that tower to the East. You probably remember it from yesterday’s auditions."
+lu "Although I can’t be the one to host in your stead, I did take some time to write some notes for you, here."
+lu "Dallan helped as well, and I think his vice leader got to them as well at some point, I’m not sure."
+y ec"This will actually be a big help, thanks, Luis."
+al "I'll go over it immediately."
+lu "Don’t thank me, the Headmaster thinks we’re giving first years the opportunity to expand their horizons and familiarize with our extracurriculum through this exchange."
+lu "So don’t tell him what the actual hosts are up to."
+show luis think at left
+lu "Not that anyone knows what the hell they’re doing."
+lu "Do you happen to know more?"
+y simple"No, Dallan was vague about it."
+show luis smug at left
+stop music fadeout 2.0
+lu "I’m sure it’s nothing, the other two probably dragged Dallan to relax somewhere. They’re probably having the time of their life right now, hah."
+scene black with dissolve
+"Meanwhile…" with llongdissolve
+PM "celtic3" fadein 4.0 volume 0.5
+scene misadventure with longdissolve
+t "You just HAD to punch the Chief in the face… of all people."
+a "He insulted me, I had to protect my reputation and manhood."
+T "HE JUST ASKED IF YOU’RE MY MATE!"
+A "Exactly."
+a "Cringe word, even worse thought."
+D "It’s okay guys, I think they always wanted to sacrifice us, Aiden just sped up the process."
+t "Dallan, don’t try to expla-"
+t "…"
+t "Why are you not tied up like us?"
+d "Uhm, I asked them nicely to not do it and they felt bad."
+t "The three hundred pound puppy eyes will have that effect…"
+t "I wonder how Cody is holding up…"
+a "Probably better than us."
+T "And whose fault is that?"
+A "Dallan chose me to come, I would’ve been perfectly content beating the crap out of some first years right about now."
+T "And have the other one impregnate half the tribe? I don’t think so."
+a "He can’t impregnate males, you idiot, that’s most of the tribe."
+t "He’d find a way."
+D "Oh, sorry guys, gotta go."
+T "HUH? WHERE?!"
+D "I promised Eureka I’ll help build the pyre they’ll burn us on later for the ritual."
+D "I’m the tallest guy that’s not on guard duty."
+T "Oh my god…"
+A "Tell him I want to kill his father-in-law."
+D "Will do!"
+T "At least Merina actually got Seraph, can only count on the girls to help around here."
+T "Now where is Chelsie?"
+ch "Alright, so this is called a condom. If a male and female want to have some fun without any crotch goblins spawning you just slide it on like this-"
+wf"Ooohhh… feel good, what price?"
+t "YOU’RE ALL USELESS!"
+t "I should’ve just come here alone with Cody… at least it would’ve been fun."
+stop music fadeout 2.0
+scene black with llongdissolve
+"Back to you…"with dissolve
+scene booth with llongdissolve
+PM "kevinpastsad" fadein 3.0
+y hurt2"That was a heavy door."
+al "I think you opened it the wrong way."
+y simple"Oh."
+y "It did feel like it was kind of bending weirdly."
+y pf"They should put a ‘pull’ sign on that."
+H "I’ll have a sign custom made just for you, mister White."
+show headmaster20simple2 with moveinbottom
+y awkward"Hahghlhg -Hello, sir."
+al "Good afternoon."
+y "Didn’t know you’d be waiting for us… already."
+show headmaster20smile1
+H "It’s a good spot to see every single one of my students present in the audience."
+H "Besides, I was very curious to see who will be these lucky first years who will replace our beloved hosts."
+H "Can’t say I’m too surprised they chose recommended students for this."
+show headmaster20foxy
+h "I have to say, I was definitely disappointed the slayer’s vice leader couldn’t be here today as a host."
+H "I heard you befriended him. Do you happen to know why he’s out? Did he get cold feet?"
+"Crap, what did Luis say to tell him?"
+y sadsmile"Uhmm, no, he... he had some... family problems."
+h "Family you say?"
+h "Interesting."
+h "The show must go on, I suppose, in any case."
+h "Are you two going to be fighting as well?"
+al "No. We’re just hosting today."
+show headmaster20smile1
+h "That’s a shame, I was really looking forward to it."
+H "What do you have there?"
+y "Oh these papers? They’re umm, just notes."
+show headmaster20simple2
+H "Notes? And who wrote those notes?"
+y "I think it was mostly-"
+al "-Us. We did."
+al "Obviously, we prepared for such an important occasion."
+"Although I’m conflicted with his reasoning for lying, I am a bit proud he has the boldness to do it."
+show headmaster20bored
+y awkward"That’s right. You don't think we spent all this time until now researching how to get over our fear of crowds and anxiety, right? HAHA!"
+H "Riiight."
+scene booth2 with longdissolve
+
+"We take our seats next to the Headmaster, squeezing past his skeptical eyes that rake our backs."
+"We look at each other with determination and put on our sunglasses, something the Headmaster was once again intrigued by, but didn’t ask any more questions."
+al "Five minutes till showtime."
+al "I think I will summon a Nightfallen to help with the bell."
+y2 "Awww, that would be so cute."
+y2 "Look there! I think I see the first pair getting ready."
+y2 "Remember what Sebastian said, imagine you’re just having a conversation with me and your anxiety will go away."
+al "I’m already doing that with the Headmaster."
+al "What about your fears?"
+y2 "I’m certainly feeling them, especially with the lion in the room."
+al "Then do as Sebastian said as well, imagine everyone naked."
+y2 "Will it actually work?"
+al "Test it on him."
+scene booth2 with dissolve:
+blur 20
+show headmaster20talk with moveinbottom
+y pf"Hmmmm."
+show headmaster20naked
+hide headmaster20talk
+with llongdissolve
+PL "whistle"
+pause 2.0
+y sal"Holy fuck…" with llongdissolve
+al "What?"
+y "Why is he so hung?"
+al "It’s not x-ray vision, you’re literally imagining it!"
+y pf"Yeah... keep that tie on you slut..."
+H "Why are you staring at me?"
+y bleed"I need you…"
+H "What?"
+y awkward"T-to tell us what brings you around these parts, haha."
+y "It’s not a super official thing, it’s battles for fun, after all."
+H "As the new Headmaster I want and need to see what my students are capable of, and make my own opinions on them, nothing more, nothing less."
+H "Do you… hear me?"
+al "Turn back around, you’re salivating…"
+y pf"Sorry!"
+H "If I’m not mistaken, mister White, your gaze fell, multiple times in the past few seconds, upon my cro-"
+stop music fadeout 2.0
+scene booth0 with dissolve
+
+y2 "O-OH! TIME TO START THE ANNOUNCEMENTS!"
+PM "kevingiants" fadein 4.0 volume 0.6
+y2 "HELLO AND WELCOME, LADIES, GENTLEMEN AND ESTEEMED GUESTS!"
+"As my voice suddenly rings out, snapping the attention of the excited crowd towards the announcement booth, we’re met by a roaring wave of applause, shouts and whistles."
+y2"Well that gives me a boost of confidence, we barely started."
+H "I’ll remind you that they’re excited about the battles starting, not hearing or seeing you."
+al "Now why would you say something like that?"
+"He shrugs."
+"The dog- I mean… Alvy takes a look into his notes and speaks into the mic before I get the chance."
+al "This is a special day for many reasons, especially since presiding over today’s event is the unparalleled genius of our age-"
+al "*Inahaaale* -a man whose brilliance outshines the very stars, whose wisdom humbles even… the wisest of sages? Uhm, and whose mere presence elevates us all… our radiant guiding light… Headmaster Argus Kiraman!"
+y2 "Dallan sure loves this guy."
+H "I have to say, you’ve written a pretty impressive script over there, boys."
+al "Uhm, thanks."
+y2 "The rules are simple and well known, but for our first years and new town’s people present we’ll go over them again quickly before sparks start flying."
+al "Because what’s a fight without some ground rules? Rules are very important to follow and respect, as they are the pillars of our community and society!"
+al "Why do I keep getting Dallan’s weird parts…?"
+y2 "Aghem."
+y2 "First off, this is a two vs two format. We hope you’ve picked your partner carefully before signing up for this."
+al "And if you didn’t, do not worry, we have magic healers watching from the sidelines. At your disposal for any kind of bodily leakage."
+y2 "Each match lasts TEN minutes, as soon as the bell rings it’s over."
+al "That same bell will signal the start of the match, as well as stop it in the event of rule breaking."
+y2 "You win by getting your opponents out of the arena, incapacitating them fully or having them surrender."
+al "But be careful, lethal attacks will not be tolerated."
+al "Last but not least- sexual moves are permitted, and, uh… penetration encouraged."
+y2 "Now why would they put that in the official rules?"
+h "Don’t look at me. I’m just as new here as you."
+y2 "First up on the list:"
+al "Connor the shepherd and Benjamin the dog, from the Slayers’ Shard, who I am apparently instructed to mention are a newly formed couple, very much in love…?"
+ben "I LOVE MY BOYFRIEEEEND!"
+al "Uhm, congratulations. Anyway, they will compete against Caladin the Caracal of the Defenders and Rune the wolf of the Sorcerers."
+al "First years against second years, let’s see how this plays out."
+y2 "Hit the bell, little guy!"
+PL "bell"
+stop music fadeout 2.0
+scene booth2 with dissolve
+y2"Phew, that was fun."
+al "I thought we’d have to freestyle way more than this."
+y2 "Yeah these notes we have, that we totally wrote ourselves, are a lifesaver."
+y2 "So gramps, how’d we do?"
+H "First of all, I will try to ignore what you just called me or else we’d have a falling student out that window."
+y2 "What a reaction, reminds me of someone else I know…"
+H "Second of all, you… didn’t really do much? You just talked for two minutes. I don’t think you’re seriously asking for a commendation from me.."
+y2 "If only you knew how hard it is for people like us to do this."
+H "Oh, I’m genuinely very sorry in that case, I had no idea you were ‘special’, Lakonia doesn’t discriminate, maybe we should’ve-"
+y2 "NO! No, we’re not… I mean, not in that sense, at least… right?"
+al "Does emotional trauma count as ‘special’?"
+H "No…"
+y2 "Leeet’s just go for now, a light snack would definitely help us focus before those guys finish duking it out."
+H "What?!"
+H "Where do you think you’re going?!"
+H "You have to commentate on the fight!"
+y2 "Oh shoot! I completely forgot!"
+al "I didn’t want to say anything… but yeah."
+PM "kevingiants" fadein 3.0 volume 0.6
+H "Unbelievable."
+scene booth0 with dissolve
+y2 "UHMM, RIGHT! SO, THE TWO TEAMS! LOOKS LIKE THEY STARTED, GREAT!"
+show waterink with hpunch
+y2 "Our first participants are already hard at work, trading blows with mostly magic."
+y2 "Fireworks of Water, Fire and… is that black magic? No! It’s ink! Rune’s unique affinity, says right here, on the paper we wrote."
+al "We can already see Benjamin hard at work in the back as well, using a spellbook to enchant his partner’s magic from afar, making him able to hold his own against two people at once."
+al "Says here Benjamin’s unique affinities are long distance enchantments, the perfect support for a hands-on fighter!"
+al "It is unfortunate he’s forced to fight in such a tight space, under normal circumstances he’d be far away, concentrating on those incantations that leave him defenseless BUT buffing fellow Hunters the same way he does to Connor now."
+al "Connor’s opponents have just stopped their relentless attacks, and are discussing something in private."
+y2 "Team communication is key, folks, it isn’t a two V two for nothing."
+al "The two aggressors have now split off, ignoring Connor completely! They might go for Benjamin, as I suspected."
+al "It seems like Connor did not enjoy that decision."
+al "He turns towards the announcers tower, and looks up."
+al "He flails his hands around in disbelief."
+al "Is… is he looking at me?"
+y2 "Uhmmm."
+y2 "Now, folks, you might be asking yourselves: ‘is it normal for the hosts to shout out crucial information about the participants like that? Wouldn’t that be interfering with the battle?’"
+y2 "And do not worry, behind us, as you may recall, is the Headmaster of the Academy! The BRILLIANT Argus Kiraman! He would’ve said something if it were a problem."
+H "What? I don’t-"
+y2 "Please direct any indispositions you may have on the matter towards him."
+y2 "His office is open twenty-four seven for all his beloved students."
+"The arena, as full as it is, visibly shifts as thousands of eyes move up towards the wide-eyed lion."
+H "Am I… getting bullied right now?"
+al "Should I continue?"
+y2 "Yes please, this is very entertaining for me specifically and hearing you talk soothes me."
+al "Noted."
+al "*Aghem* I’ve been informed that Connor possesses the ability to copy other people’s magic, not even someone with a trickster affinity is a wild card as large as him."
+al "For now, all we can assume is that he got some water elemental magic with him."
+al "On the other side, Caladin is described as a flame user, although his control is less than desirable."
+cal "Hey! I… I will control it, some day! The Fire Witch wasn’t born perfect either!"
+con "Actually, I heard she could kill Nightfallen with her mind since she was three months old."
+cal "Awwww…"
+al "And Rune, second year student as well, yet still a mystery in a lot of cases. For now, he uses manifested ink to fire projectiles and write magic circles on any surface."
+y2 "Lucky for everyone, his ink does disappear after a while, imagine getting hit by one of those when you only wear white shirts."
+"A wave of chuckling passes through the crowd. Huh, nicely done, me."
+h "You’re not taking this seriously enough."
+y2 "Well… since we’re here to entertain, isn’t making the crowd happy through whatever means our way of being serious?"
+y2 "It’s quite literally our job."
+H "Pff, one and only time you’ll be doing this job."
+y2 "No more free labor after this? Oh, the tragedy."
+H "I am legally required to pay you for today… actually."
+y2 "Oh. Nice."
+al "While Team Second Years divert their attacks towards the enchanter, Connor tries to kick their weakest link- Caladin, out of the arena with some water attacks."
+PL "buzz"
+"Bzzz, Bzzz, Bzzz."
+y2 "Who the heck…?"
+y2 "Damn it, it’s Aiden… sorry, Aiden… I can’t talk right now, I hope it’s nothing too impor-"
+H "Oh no no, I think you should answer, he’s usually a host and also your friend, right?"
+H "I think you can spare a minute or two, come on, pick up."
+y2 "Yeah but… well, if you say it’s alright."
+y2 "Are you okay doing it alone for a little while, Alvy?"
+al "AND HIS FEET TOUCHED THE EDGE IN A SELF DETONATION ACCIDENT, IT IS OVER FOR THE CARACAL, BUT NOT BEFORE RUNE GETS HIS REVENGE BY GLUING BENJAMIN’S MOUTH FOR GOOD, LITERALLY! INSANE MOVE JUST INSANE!"
+y2 "Someone is really into it. I’ll take that as a yes."
+show aidencall with moveinbottom
+"Click."
+A "Heeey, Snowflake! You finally picked up."
+a "Keeping me on my toes, wanting. I like that."
+y2 "Hi, Aiden. I was a bit slow since I have these battles to present, remember?"
+A "Thanks again for doing this, I really needed a break."
+A "Remind me to pound some more gratitude into you later, you can bring that doggie you’ve been hanging out with too, I don’t mind."
+y2 "Will do!"
+y2 "Wait, what did I agree to again?"
+A "Nice, so how’d they go? The battles?"
+y2 "I’m literally in the middle of one right now."
+A "Oh, word? Let me see!"
+
+"I turn the phone around and show him the arena, with only Rune and Connor remaining standing."
+A "So who fucked who so far? That white one with ink markings is kinda cute, he single? Ahaa, just kidding, don’t care, I’ll get him anyway."
+y2 "Uhm, sorry, nobody had any kind of sex as of this time."
+A "Booo! What’s the point then?"
+y2 "Sorry, why did you call again?"
+A "Oh, right. I just wanted to give you a little warning."
+A "The battles are usually pretty fun to host and easy going, but I think the Headmaster is going to be present there today, last I heard, and maaan, he’s a major fucking bitch-"
+y2 "A-about that-"
+A "If you see him, IMMEDIATELY German Suplex his ass, I’m not even kidding, he deserves it."
+A "Also, he will NOT let you jerk off in the announcement booth so don’t even try. I learned that the hard way."
+A "Can you believe that?"
+y2 "He’s behind me…"
+a "…"
+a "You could’ve said that earlier…"
+h "Good to see you’re well too, Aiden."
+stop music fadeout 2.0
+y2 "I’ll just… slide out of the room for a moment."
+hide aidencall with moveoutbottom
+scene black with dissolve
+PL "doorclose2"
+scene lobby with llongdissolve
+show aidencall with moveinbottom
+PM "kevingiants" fadein 2.0 volume 0.1
+y shoked "Where even are you? Is that a brothel?"
+a"Umm, no? It’s a strip club, duh."
+a "Had to get off some steam."
+A "Wanna join me perhaps?"
+A "Not even these professional dancers compare to your mesmerizing fur."
+y blush "Ooah, I-I…uhmm. W-wait, no-"
+y "I thought you were supposed to be… on a super secret mission of some sort?"
+a "What are you talking about? What super secret mission?"
+y simple "The… the one Dallan talked about last night? He said you’ll be there too."
+y "That’s why we agreed to host?"
+a "That son of a-"
+a "He said he has to keep that cat in detention all day... and HE said he’ll train our body for the upcoming test."
+y "What, they lied?"
+A "Yes, and, well, no?"
+A "Either way, it’s complicated."
+A "I have to go now, the private dance rooms just opened."
+A "Good luck with that lion over there."
+hide aidencall with moveoutbottom
+y simple "Thanks…"
+y pf "Hm, interesting."
+y "So we just got scammed or I am not totally grasping what’s happening."
+scene black with dissolve
+PM "kevingiants" fadein 2.0 volume 0.6
+scene booth0 with dissolve
+"I slide back into the room, seeing Alvy with a foot on the desk and mic in hand, shouting at the top of his lungs at what looks like the climax of the current battle."
+al "The Slayer bursts forward, water swirling around him like a rushing tide, Benjamin’s magic buffs still giving him that extra edge- but ohhh, they’re starting to fade, and his range is decreasing!"
+al"The Sorcerer counters with an attack of his own, ink flying like razor-sharp whips across the arena, cutting through Connor’s waves, forcing him to dodge, twist, SPIN!"
+ben "YOU CAN DO IT LOVE! DON’T WORRY ABOUT ME!"
+al "Connor spins, spiraling his water into a towering vortex to make up for the lack of range! Rune threads his ink tendrils through the torrent, SLASH! SNAP! The arena’s a chaotic swirl of black and blue waves crashing, ink snapping, tension so thick you could cut it with a sword!"
+al "Look at them circling! Every step, every splash, every flick of Rune’s ink met with a counter from Connor’s water! Neither giving an inch! Ten seconds left! TEN SECONDS FOLKS! Connor surges back! His best bet right now is to hold his own and dodge as much as possible."
+al "BUT WHAT’S THAT? Rune is almost out of magic! He still has an edge because of the spells written on the ground beforehand!"
+al "Connor knows that, so instead of letting his opponent hurl more things at him, HE ENGAGES IN CLOSE COMBAT FISTING!"
+y2 "Oh that’s not-"
+al"The crowd’s on its feet! They’re evenly matched in strength. Five… FOUR… THREE… Connor pushes with everything he’s got, RUNE PUNCHES him square in the face but the shepherd tanks the hit like a champ! TWO… ONE…"
+al "AND THAT’S THE BELL! BOTH STILL STANDING! IT’S A TIE! CONNOR AND RUNE SURVIVE TO THE VERY END! OH MY GOODNESS, WHAT A MATCH! Benjamin’s buffs gave Connor the boost he needed, but Rune’s focus, his sheer precision- it all comes down to this! UNBELIEVABLE!"
+PL "bell"
+"Alvy’s little Nightfallen friend rings the decisive bell, and both men collapse on their knees."
+PL "cheering"
+rune "*Huff* You’re good."
+con "*Huff Huff* Wouldn’t be as good without my love."
+con "You need to give me some of that magic at some point."
+rune "We can negotiate."
+stop music fadeout 2.0
+y2 "Hey, what happened to Cal?"
+h "Little man blew himself up and out of the arena."
+H "Nurse’s office."
+"The Headmaster responds, as Alvy is still hyperventilating from excitement, but is recovering slowly."
+al "That was… fun."
+y2 "I had even more fun watching you over the fight."
+y2 "You have a natural talent!"
+al "It helps when your parents are such language snobs."
+al "Mumbling or stuttering wasn’t allowed..."
+al "I didn’t even notice you weren’t here, because in my mind, all of these people were you."
+y2 "And my conversation with Aiden helped me envision everyone naked even more effectively."
+PM "catjazz" volume 0.5 fadein 3.0
+y2 "Oh wait, there’s a red part of the text in these notes saying ‘super important after every battle.’"
+al "Oh, I almost missed it."
+al "Aghem-"
+al "Are you tired after long, grueling battles in the arena? Do your spells leave you drained, your weapons heavy, your palms sweaty, knees weak, arms heavy? Then grab yourself a Mama’s Crunchy Super Mana Enchanting Fun Bar™! Now with pistachio filling."
+al "Certified by… Chelsie… intellectual property of Chelsie… uhm- redistribution of goods punishable by…"
+al "I don’t think I should continue that sentence on air."
+h "And you wrote that part of the notes as well?"
+y2 "Chelsie’s hard at work, she deserves a minute in the spotlight, r-right?"
+al "Yup, I bet she has all the right qualifications to produce and sell magic energy bars."
+al "For…"
+al "20.98 A PIECE?!" with hpunch
+H "Hmmm."
+y2 "Oh look! The next teams are ready to jump in! Let’s present them, haha."
+stop music fadeout 2.0
+"With no more interruptions, and fully over any fears you might’ve had beforehand, the two of you have a blast describing the next fights, less exciting than the first one, but entertaining nonetheless."
+PM "kevingiants" fadein 3.0 volume 0.5
+"First off we got a labrador from the Defender’s shard, who charges forward with shield raised, while a capybara, from the Summoner, summons two tiny Nightfallen to attack."
+"Across the arena, they faced a senior member from the Slayers, a donkey versed in martial arts, who can hold his own quite well against a sword with bare hands. A ferret assists him from afar with what looks to be wind magic."
+"Unfortunately, any summoner who isn’t a senior, or at least, a recommended student proved not to be very useful in battle, so team ferret-donkey swept this win."
+"The next one was a bit… interesting, to say the least."
+al "The lynx Slayer might be fast, but one grab from that bear is enough to offset any hopes of winning."
+al "What happens now? Will the lynx surrender on his own or try to escape?"
+al "I believe that… yeah, their clothes are coming off, probably to offer some kind of friction advantage aaand that’s his penis."
+al "Uhm, Cody?"
+al "Do you mind-"
+y2 "I’ll take it from here."
+"Alvy covers his little Nightfallen’s eyes while lightly blushing."
+menu:
+"In fact, with the imposing figure of the Headmaster behind him... he's even thinking of dimming his own senses until this battle is over."
+"Alvy will cover his eyes and ears.":
+al "This is way too awkward... I'll just wait until the messiest parts are over."
+scene black with longdissolve
+jump afterarenasex
+"He'll power through for Cody.":
+$ alvy_points+=1
+al "I can watch this unfold, I have to, otherwise how do I ever hope to... nevermind."
+jump arenasex
+label arenasex:
+y2 "Psst, little guy, mind taking my phone and film the action upclose?"
+y2 "Omg it understood me... little raccoon hands... so cute."
+y2 "Aghem."
+show alvyarena0 with moveinbottom
+y2"Silas the lynx is struggling but those 300 pounds of ursine muscle are too much! Brutus is positioning himself behind him- this is turning into a display of dominance we haven't seen since… well, probably the last arena battle event, I’d assume."
+show alvyarena with vpunch
+hide alvyarena0
+y2 "*gasp* He’s actually doing it! With only his spit Brutus has entered him!"
+y2 "My gods, the sheer force of that thrust just slammed Silas face-first into the sand! His tongue hanging loosely from his moaning mouth. You can see the agony and pleasure mixed on the lynx's face as those massive bear hips piston into him!"
+y2 "Didn’t get a good look at the sheer girth of that weapon, but we can assume it’s nothing to laugh at."
+al "Twenty centimeters… cut, veiny, just some quick observations…"
+y2 "Oh, you heard it here first, folks."
+y2 "The arena is shaking with every impact! Silas is clawing at the sand but he's not tapping out - he's taking every inch of that grizzly cock like a champion!"
+y2 "And he has every opportunity to be one, as his battle partner looks to own the superior magic between the teams."
+y2 "If Silas can hold up without surrendering for another minute or two, he might be saved by his partner and secure the win together!"
+Br "Tap out already, I’m not even going all the way in yet!"
+Si "I… I will NEVER be the *AGH*- the reason my team loses – FUCK!"
+Br "GRRR."
+y2 "Those words angered the bear quite a bit, lifting the poor Lynx up in a prisoner’s position."
+al "Do you know all the sex positions by heart?"
+y2 "All the ones that count."
+y2 "THERE WE GO!"
+show alvyarena1 with vpunch
+y2 "As the hot liquid flows inside Silas’s guts, the same goes for the Bear’s partner!"
+y2 "As in… he gets flowed out of the arena? I don’t know what I’m saying at this point."
+al "I think you mean: Brutus – 0 Silas – 1."
+Br "SCREW YOU! Why are cats so fucking stretchy?"
+Si "Feline secrets, babe."
+hide alvyarena
+hide alvyarena1 with moveoutbottom
+y2 "Thank you so much little gu-"
+y2 "...right."
+y2 "How would you know what a record button is?"
+y2 "Oh well, the moment is stored in my mind at least."
+label afterarenasex:
+scene booth0 with dissolve
+y2 "In a moment, the sand under Brutus’s feet shifts, shooting up into the air just as the lynx slides off his member with a pop."
+al "AND GAME! r-right?"
+y2 "Let’s seeee-"
+"The bear lands on the floor, barely moving and half naked."
+Br "I… I surrender."
+stop music fadeout 3.0
+PL "bell"
+y2 "Victory achieved!"
+PL "cheering"
+"The crowd makes much more noise at the end of this round than any other, screaming, chanting and throwing things at the victors."
+PM "kevinpastsad" fadein 2.0 volume 0.6
+al "That was… interesting, for sure."
+y2 "What did you think?"
+al "I was also more focused on you than the battle, heh."
+"I can’t help but look away with a smile when his amused eyes try to hold mine."
+y2 "I was smitten by the announcer spirit just like you were earlier, what can I say?"
+H "These battles are quite something indeed. I’m pleased with our students’ performances. This will look great on the website."
+y2 "Oh, these are being filmed?"
+H "Of course, if I’m not mistaken I was told the camera should be somewhere around… oh, there it is."
+y2 "That one over there?"
+H "That’s the one."
+al "Why is it pointing at us?"
+stop music
+H "…"
+y2 "…"
+al "…"
+y2 "Let me guess, the announcers usually turn it around."
+H "Goodness gracious…"
+scene black with llongdissolve
+"After turning the camera around to face the arena, we start the next few battles."
+"Each one lasts about five minutes, give or take."
+PM "kevinpastsad" fadein 3.0
+scene booth0 with dissolve
+
+"No more raunchy stuff happening, and any summoner going in uses either a weapon or magic, so they don’t embarrass themselves with the weak Nightfallen they might summon."
+"Alvy takes care of most of the fighting commentary while I explain any magic that might be used."
+"All my magic obsession from way back when finally pays off."
+"The Headmaster continues to be grumpy from our lost footage of the early battles, but hey, maybe they can use me and Alvy as host advertising, heh."
+"They would have to pay us though…"
+al "Those last guys weren’t very impressive, huh?"
+y2 "Well, we’re all here to learn. I literally never fought anyone ever, so I’d probably be just as pathetic."
+al "I guess you’re right… without my Nightfallen I don’t think I can survive a minute in there."
+y2 "Who’s next? I don’t see any other team preparing, did they get bored?"
+al "Let me see, uhmm, oh, we reached half on the list. We’re supposed to do an intermission when we reach half. They’re probably expecting that."
+y2 "No, that can’t be right, if we’re already halfway, that means there’s one less team for the bracket for people to fight against"
+y2 "So, next are supposed to be Rose and Coal… but their opponents are not here?"
+PL "murmur"
+stop music
+scene booth4 with llongdissolve
+Th "Actually, you’re their opponents."
+y2 "Therium? Huh? What do you mean?"
+al "We didn’t sign up for this."
+Th "Yes you did, check again."
+PM "kevinpastsad" fadein 3.0
+y2 "It’s literally impossible, we just- huh?"
+"Indeed, just below Rose and Coal our names are there."
+y2 "How in the…"
+al "They were not there before."
+H "Please, boys, this isn’t preschool, if you can’t read properly that isn’t a reason to keep everyone waiting."
+al "You know those weren’t there just as well as we do."
+"Alvy holds Therium’s eyes in a stare down."
+y2 "W-we need to present the battles, who will do that i-if we go fight, right, mister Argus?"
+Th "That’s why I’m here."
+Th "I’m not great with crowds, but I can survive a single battle, for your sakes."
+Th "So… are you going to show off? I heard you two are… some of the best summoners around."
+Th "I’d like to see it with my own eyes, is there any point to you two, besides making pretty gems glow?"
+Th "Wouldn’t you agree, Headmaster?"
+H "You terrify me."
+Th "Tick tock…"
+"For the first time, I sense a new emotion from Alvy… anger, or maybe even rage?"
+"In any case, whatever he’s thinking, I know it’s a decision made with determination and purpose."
+if alvy_points >= 4:
+jump thegirlsarefighting
+else:
+y2 "WE will do it!"
+al "NO!"
+al "I do this. Alone."
+al "Just stay here."
+y2 "No way!"
+y2 "I know you're stronger than me when it comes to summoning but I at least want to look like I'm trying."
+al "...Fine, if you have to."
+jump thegirlsarefighting
+
+label thegirlsarefighting:
+al "You should know this wasn’t a good idea better than anyone, Therium."
+al "But fine, if you or THEY want us to go against each other so much we’ll do it."
+Th "Good doggie."
+stop music fadeout 3.0
+al "Come on, Cody."
+y2 "R-right behind you!"
+y2 "Good luck, Therium."
+Th "Sure."
+PM "fight" fadein 2.0 volume 0.4
+scene battle with longdissolve
+Th "Apologies for the wait everyone, our next opponents are a bit special."
+Th "All of this year’s recommended students will be taking the ring."
+Th "In team one, we have the foreigners, Rose and Coal. Against the born and bred city boys, Alphonse Arufar and Cody."
+Th "Let the battle… BEGIN!"
+PL "bell"
+PM "raye" fadein 3.0
+scene battle2 with longdissolve
+"Our opponents, although looking very battle ready, seem happy to see us, too happy."
+r "Well well, look what the cat finally dragged in."
+Th "The match starts with some friendly banter, our elite summoner looks to be taking his time, slowly walking towards his opponents."
+Th "Bold move for someone who should be fighting from a distance."
+r "We’ve been looking all over for you, you know?"
+al "Yeah, I can imagine."
+co "We’ve already made friends with Cody, we just wanted to say hi as your fellow recommended students."
+al "I’m sure that’s all you want. But that’s enough."
+Th "Would you look at that, a few Nightfallen have finally appeared on the battlefield, let’s see if they’ll be any stronger than our previous summoning attempts today."
+y2 "I don’t wanna alarm you, Alvy, but I don’t think my summon will be very useful…"

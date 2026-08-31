@@ -1,0 +1,2000 @@
+zoom 1.0 # start fully zoomed in
+linear 15.0 zoom 0.5
+transform pan_up2:
+xalign 0.5 # center horizontally
+ypos 0 # show bottom half first
+transform pan_up:
+xalign 0.5
+ypos -1080 # show bottom half first
+pause 10.0
+linear 15.0 ypos 0 # pan up to top half
+define offscreentop = Position(xalign=0.5, yalign=-1.0)
+define offscreenbottom = Position(xalign=0.5, yalign=-1.0)
+define longer_movein = MoveTransition(6.0, enter=offscreentop, enter_time_warp=_warper.easein)
+define longer_movein2 = MoveTransition(6.0, enter=offscreenbottom, enter_time_warp=_warper.easein)
+define longer_easein = MoveTransition(3.0, enter=offscreenright, enter_time_warp=_warper.easein)
+transform anim_a:
+xalign 1.5 yalign 0.5
+linear 6.0 xalign 0.8
+repeat 1
+transform fall_down:
+xalign 0.5
+ypos -1080 # start one screen height above
+linear 8.0 ypos 0 # slide down until aligned with top of screen
+transform rise_up:
+xalign 0.5
+ypos 1080
+linear 8.0 ypos 0 # end aligned with top of screen (centered objects show)
+define alvy_points= 0
+define luis_points = 0
+define thehorse = 0
+define thedog = 0
+define ringsave =0
+define goodhorseending_points = 0
+define neutralhorseending_points = 0
+define badhorseending_points = 0
+define yessex =0
+define compliment = 0
+define samsex = 0
+define theriumhome = 0
+define refuse_points = 0
+define theriumbed = 0
+define nightfallen = 0
+define scpoints = 0
+define auditions = 0
+define thepoints =0
+define book1 = 0
+define book2 = 0
+define book3 = 0
+define yessex2 = 0
+define yessex1 = 0
+define chocolate =0
+define flowers = 0
+define condoms =0
+define scam = 0
+define adventure = 0
+define detention_points = 0
+define coall_points = 0
+define rosee_points = 0
+define beann_points = 0
+define blowjob = 0
+define spell = 0
+define device_points = 0
+define stallfuck_points = 0
+define cover_points = 0
+define question_points = 0
+define questions = 0
+define sex = 0
+define sex2 = 0
+define Chelsie_points =0
+define curse_points = 0
+define Test_points = 0
+define kiss_points = 0
+define Hit_points = 0
+define Secret_points = 0
+define Secret1_points = 0
+define Secret2_points = 0
+define Secret3_points = 0
+define Secret5_points = 0
+define Secret6_points = 0
+define Haima_points = 0
+define Therium_points = 0
+define Tate_points = 0
+define Dallan_points = 0
+define Aiden_points = 0
+define demon_points = 0
+define Portrait_points = 0
+define wine_points = 0
+define Dallankiss_points = 0
+define drunk_points = 0
+define foodba = 0
+define foodsh = 0
+define food = 0
+define foodfr=0
+define foodsc = 0
+define fish = 0
+define atsex_points = 0
+define relationship_points = 0
+define betray = 0
+define dinner = 0
+define merinainvite =0
+define ollieinvite =0
+define Ollie_points =0
+define Merina_points = 0
+define catkiss =0
+define refuse =0
+screen center_text_line(msg):
+text msg at truecenter slow_cps 30
+stop music
+PM "nightsounds"
+scene black with dissolve
+show logo with longdissolve
+pause 3.0
+stop music fadeout 3.0
+hide logo with longdissolve
+show warning1 with dissolve
+pause 4.0
+hide warning1 with longdissolve
+show recommended with llongdissolve
+pause 3.0
+hide recommended with llongdissolve
+scene black with dissolve
+pause 1.0
+window hide
+PL "typing" volume 0.2
+show screen center_text_line("[[We interrupt today's program for breaking news.]")
+pause 5.0
+hide screen center_text_line
+PM "emergency" fadein 3.0 volume 0.1
+PL "fire" fadein 1.0 volume 0.4
+scene dreamnews1 at Zoom((1920, 1080), (1920, 0, 1920, 1080), (1920, 0, 1920, 1080), 0.0) with longdissolve
+scene dreamnews1 at Zoom((1920, 1080), (1920, 0, 1920, 1080), (200, 0, 1920, 1080), 6.0) with ease
+window show
+rep"I am currently in front of Elphedor High, where reports are coming in about a devastating explosion that has left twelve injured."
+rep "Six remain in stable condition at the hospital, but one individual has suffered serious injuries – The Sophomore teacher of Class 2-B, who was reportedly closest to the blast's epicenter. His condition is still unknown."
+rep "Most of the children seem to be alive with minor injuries."
+scene dreamnews1 at Zoom((1920, 1080), (200, 0, 1920, 1080), (0, 0, 3840, 2160), 10.0) with ease
+rep"Thankfully, we have an eyewitness who escaped the tragedy unscathed."
+rep "Some would call it a miracle, others pure luck."
+rep "But a question everyone will be asking in no time is: Who shall pay for such a horrific mishap?"
+scene dreamnews2 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0) with dissolve
+rep "Sir, could you give us any information on the matter?"
+yyy "…" with llongdissolve
+rep "Sir?"
+rep "The explosion?"
+yyy "Why am I here…?" with longdissolve
+rep "The paramedics would like to know where his arm flew, before it’s too late to be reattached."
+rep"Any guesses on its whereabouts?"
+yyy "..." with llongdissolve
+rep "Did you have anything to do with it?"
+yyy "I-"
+scene dreamnews1 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+rep "Ooof, I’m afraid you’re too slow. You lose today’s game of- repeat after me: Wake Up Before It’s Too Late!"
+stop music
+rep "Unfortunately, it is time for capital punishment."
+window hide
+PL "tension1"
+scene dreamnews3 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0) with longdissolve
+pause 2.0
+scene dreamnews4 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0) with llongdissolve
+pause 3.0
+window show
+yyy "You got to be kidd-"
+PL "hammer"
+window hide
+scene dreamnews6 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+pause 0.1
+scene dreamnews5 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+pause 0.2
+scene black
+pause 3.0
+PL "triangle"
+scene codyawakes0
+pause 4.0
+scene codyawakes with longdissolve
+window show
+yyyy "…"
+yyyy "Well..."
+yyyy "That sure was something."
+yyyy "What was he saying about the- uhmm, about..."
+yyyy "Not even five seconds awake, and I already forgot my dream. Hate when that happens."
+yyyy "My forehead hurts; I feel like I was struck with a hammer. It could also be the usual Monday effect."
+PL "sheets2"
+scene codyawakes2
+yyyy "Or I dropped my phone on my face while falling asleep. I did promise myself not to do that anymore… but I’m not great with promises, especially to myself."
+yyyy "How much longer do I have to sleep? It’s-"
+yyyy "35:97…"
+yyyy "That sure is a number of all time, but not one that should be on the clock, which meaaans-"
+PL "sheets2"
+scene codyawakes3
+yyyy "Yup, I'm still dreaming."
+scene codyawakes4
+yyyy "Not only do I have to dream about terrorist attacks in the midst of a cold war… I also have to deal with you so often-"
+yyyy "With that thought at least some vague memories of the dream came back. That’s good, wouldn’t you agree?"
+window hide
+pause 1.0
+PL "scrib"
+scene scrib1 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+scene CGs1 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+scene scrib1 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+pause 4.0
+window show
+un3 "…"
+yyyy "…"
+PM"dark" fadein 2.0 volume 0.5
+yyyy "Are you the one giving me these nightmares? Be honest."
+un3 "…"
+yyyy "I’ll forgive you if you are, just tell me."
+un3 "…"
+yyyy "Careful, I’m not bound by law or a justice system. In my eyes, you’re guilty until proven innocent."
+PL "sheets"
+scene scrib2 with fade
+scene CGs2
+scene scrib2
+yyyy "Can't you- I dunno, let me dream of hot, naked men for once? Something normal?"
+un3 "…"
+yyyy"Sigh"
+yyyy "I’d be satisfied with just you alone, but you’re the shyest hunk of meat I’ve ever met, and I thought I was the socially anxious one."
+yyyy "If you're gonna make me suffer every night with these nightmares and false memories, you could at least let me touch you once."
+un3 "…"
+yyyy "Or at least say something back..."
+un3 "…"
+yyyy "Even a plain 'no' would be great."
+un3 "..."
+yyyy "Figures."
+show scrib3 with dissolve
+yyyy "Hmm-"
+yyyy "Flying books? Random flowers? Some blood as well, because why not? You really took my last comments to heart, huh?"
+yyyy "Didn’t mean to be rude by complaining about your empty void, but us alone in here was starting to be quite boring, especially with your refusal to collaborate in any way, shape, or form."
+yyyy "You’re lucky I like talking to myself so much. I’ve grown used to it."
+yyyy "But I can’t touch myself- well, I could, but y’know… it’s not- I mean, it’s not the same- aghh, this is so awkward."
+un3 "…"
+yyyy "Would’ve been funny if you nodded for the first time ever after that. You should take some lessons in comedy from me."
+yyyy "I’ve been told I’m quite the clown many times."
+un3 "…"
+yyyy "You’re right, that was sad."
+hide scrib3
+show scrib4 with dissolve
+yyyy "Sooo, can I touch you just this once? It's a special day, you know?"
+yyyy"I’m going to a shiny new academy today. You might’ve heard of it - pretty cool place for the hottest and smartest people."
+yyyy "I’ll finally be able to use my magic for something useful while having lots of fun, surely. They call it Lakonia."
+"The man jolts, just a little."
+yyyy "Ha! I saw that!"
+yyyy "Geez, the biggest reaction I’ve ever gotten from you, and it was to basically insult me."
+yyyy"Alright, fine, maybe I can’t comment on my looks or compete with supermodels, but I am smart."
+yyyy"My grades are very much the only reason I got in."
+yyyy"That place is, like, literally a sex school. Though they don’t love it when you call it that, especially when you pitch the idea to your family. Learned that the hard way."
+yyyy "Bringing up the fighting and becoming a millionaire aspects is a much better convincing plan."
+yyyy "Thankfully, the Headmaster was smitten by all my other wonderful qualities and put in a good word for me!"
+yyyy "Heh, not only is there a very limited number of recommended students, but I got in with a personal nod from the Headmaster himself!"
+yyyy "It’s not every day students are recommended directly by him."
+yyyy"I've been dreaming of this place my whole life!"
+yyyy"Okay, fine, not my whole life - since four years ago, when I found out I had magic."
+yyyy"I’m the only one in the family with it. My sister’s not exactly thrilled about that."
+yyyy "I’m also not exactly sure if my father had any, but I’m not about to meet him any time soon anyway."
+yyyy "Thinking about it, I wouldn’t be surprised if she messed with my alarm just to make me late…"
+yyyy "Are you going to wake me up as usual, or do I have to figure out what time '35:97' is supposed to be?"
+un3 "…"
+yyyy "Still giving me the silent treatment, huh?"
+yyyy "At least I found a topic I know you’re somewhat interested in."
+yyyy "Also learned that you can, in fact, hear me."
+yyyy "Well, you know what that means…"
+yyyy "Time for my nightly attempt to see what’s under those garments."
+$ renpy.music.set_volume(0.00, delay=0, channel='music')
+PL "sheets"
+scene black with llongdissolve
+"I unveil the sheets, jump out of bed and kneel in front of the man, as I have been doing almost every night for months."
+PL "scrib"
+scene scribsex with dissolve
+yyyy "Yeah yeah, keep your dramataic horror sound effects to yourself, I'm about to have the time of my life here."
+$ renpy.music.set_volume(0.40, delay=0, channel='music')
+yyyy "Maybe even your life."
+yyyy "All you must do is tell me to back off, or perhaps keep going, because that blush does not seem to be a refusal."
+"Every night is the same: I talk with him for a while, it’s always a one sided conversation, obviously, then I make my move trying to seduce him."
+"I can’t let a body like that slip through my fingers; it’s quite literally the body of my dreams, ha, get it?"
+"You can take the dick out of the leopard but you can’t… I’ll stop before I embarrass myself further. Even if it’s just in my mind."
+PL "thighs"
+scene scribsex1
+yyyy "What the-"
+yyyy "You really are shy, huh?"
+yyyy "But usually you would’ve stopped the dream by this point, unless… you can’t?"
+yyyy "Or even better, you want me to continue."
+scene scribsex2 with dissolve
+yyyy "WELL, missy! If you so insist, my good paralysis Demon friend."
+yyyy "This is what happens when you forget the paralysis part around me."
+yyyy "Let- me just- get these, big, muscular… LEGS!-"
+PL "swoosh"
+scene scribsex3 with hpunch
+yyyy "OPENED!"
+scene scribsex4 with dissolve
+yyyy "Well, that was a workout."
+yyyy "You got some strong muscles down here."
+yyyy "Keep them open baby boy, mama’s about to have a feast-"
+yyyy "Exciting, isn’t it? No need to tremble, I’ll take good care of your goods."
+yyyy "This is the farthest I’ve ever gotten; even a single quick touch would be lucky on most nights."
+"Although just a dream, everything feels so lucid. His rough scales against my paws as he’s trying to close his thighs again, the light heat radiating from the front, inviting my muzzle closer…"
+"My nose almost touching the massive growing bulge my eyes are targeting."
+yyyy "Glad to see you’re equally excited."
+scene scribsex5 with dissolve
+"I let go of his knees with one hand, and now he has a choice: either squish my head like a watermelon, or keep those legs opened."
+yyyy "Both very good and welcomed outcomes."
+yyyy "It is checkmate, old friend."
+yyyy "Now let’s take a peek at what we’re working with juuust under this-"
+show bdaygift1 with moveintop
+yyyy "Huh?"
+yyyy "What’s that?"
+yyyy "A letter for me?"
+yyyy "Happy… birthday…"
+yyyy "Holy… you… actually know?"
+yyyy "Did you write this?"
+yyyy "So you know my birthday was yesterday. I didn’t think there was any connection between this and… well, thank you, in any case."
+yyyy "Also where do you keep the pen?"
+yyyy "Doesn’t matter."
+show bdaygift2
+hide bdaygift1
+with dissolve
+yyyy "Uhmm, let’s see."
+yyyy "Is this some kind of code?"
+yyyy "Left, right, left, front…"
+yyyy "Do I end with an Alt F4? What is this?"
+yyyy "It was a great opportunity for you to appear fully wrapped with birthday ribbons, just saying."
+yyyy "Would’ve been less of a hassle."
+hide bdaygift1 with moveoutbottom
+yyyy "Anyway, back to business-"
+stop music
+PL "static"
+scene black
+pause 2.0
+PL "alarm" volume 0.1
+PM "knocking" volume 0.5
+yyyy "…"
+yyyy "Sigh."
+scene bedroom2 with dissolve
+Y nakedbored"Of course. Of course I’d wake up now. I always wake up right before any kind of fun actually starts."
+Y "These dreams are so stupid."
+Y nakedangry"'They’re gonna stop after a while.' HOW LONG IS A WHILE?!"
+Y nakedbored"I told them a therapist wasn't going to cut it..."
+"Alarm going off, knocks on the door, birds outside chirping their little beaks off and a random ringing in my ear. I love mornings."
+Y nakedpf"Did my birthday present just cuck me…?"
+sis "WOULD YOU WAKE UP ALREADY!?"
+stop sound
+stop music
+sis "THAT ALARM’S BEEN RINGING FOR TWENTY MINUTES!"
+PM "firstday" fadein 3.0 volume 0.5
+Y nakedsurprised"WHAT?!"
+Y "Damn it, how come I didn’t wake up when it started?"
+Y nakedangry"WHY DIDN’T YOU TRY HARDER TO WAKE ME?!"
+sis "I’VE BEEN KNOCKING AND SCREAMING FOR AT LEAST THE PAST SEVEN MINUTES, BE SO FUCKING FOR REAL RIGHT NOW!"
+Y nakedbored"So that’s where the ear ringing is from… and my head still hurts from the phone, but-"
+Y nakedconfused"Huh?"
+show bdaygift1 with moveinbottom
+Y "The hot lizard's present?"
+sis "I’M NOT ENTERING THAT CAR IF YOU DON’T GET TIME TO SHOWER, JUST SO YOU KNOW!"
+Y nakedangry"FINE! I’M GOING! Geez."
+sis "AND HURRY UP!"
+Y nakedbored"Of course I’m gonna hurry. If I don’t listen to all of Mom’s worries before we step out the door the car ride will be a looooong one."
+hide bdaygift1 with moveoutbottom
+Y nakedpf"I’ll just think about you later, mysterious piece of dream paper."
+Y "You just… stay right there and don’t follow me, m’kay?"
+"I put my slippers on while doing a big stretch."
+Y nakedhurt2"Damn, I’m too young for my bones to be cracking like this."
+scene black with dissolve
+"Opening the door, I look around for a certain noisy sister, and after making sure the way is clear- I rush to the bathroom in my underwear and a big towel over my shoulder."
+scene shower with dissolve
+PL "shower2" volume 0.2
+"The boring, mundane bits follow: brushing my teeth, turning on the water, you get the gist. I doubt you need me to narrate this part."
+"But all epic stories must start somewhere."
+"While my mind drifts away and my hands instinctively rub the shampoo into my fur- I can’t help but think about tonight’s dream."
+Y nakedbored"I mean, duh, it literally manifested in real life, it would be stupid to not give it some thought."
+Y nakedsimple"But even more stupid to bring it up to my family…"
+Y "In any case-"
+Y "Was I being a bit much back there?"
+Y nakedpf"Maybe I went too far with my personal fantasies."
+Y nakedsimple"I mean, at the end of the day, it was just a dream, the same one I’ve been having for months…"
+Y "It’s the only place I feel comfortable enough to show my true colors, so to speak."
+Y "Being a little perverted isn’t really a personality, but still- I’m supposed to be…"
+Y nakedsad"A little innocent angel…"
+Y nakedsimple"That guy, man, thing, was the only one to kind of get me - not that he ever said or did anything aside from listen to me, but maybe that’s good?"
+Y "I don’t know."
+$ persistent.name = None
+$ persistent.NAME = None
+Y nakedsmug"I can’t wait to be on my own. I’ll be sleeping with so many people, just as hot as him, if not hotter. I swear it, or my name isn’t-"
+if not persistent.name:
+$ persistent.name = renpy.input("Ughh, what is my name again?", length=15)
+$ persistent.name = persistent.name.strip
+$ persistent.NAME = persistent.name.upper
+
+if persistent.name == "":
+$ persistent.name = "Cody"
+$ persistent.NAME = "CODY"
+
+$ name = persistent.name
+$ NAME = persistent.NAME
+y nakedsimple"Cody."
+y nakedsimple"Cody."
+Y nakedblush"Did I really just forget my own name?"
+Y nakedsimple"That tends to happen when my emotions get a little heated."
+Y "Hopefully it doesn’t happen at the academy, when I meet potential new friends."
+Y naked"Hmm, the academy, finally, my little quirks are actually going to be useful for once."
+Y nakedsimple"They better be, when the whole world kind of revolves around magic, and lust, and- wait, I feel like this part of the exposition should be said later-"
+Y nakedpf"What else can I monologue about while drenched in hot water?"
+Y naked"My super unique energy manipulation abilities?"
+Y "More thoughts on those weird dreams?"
+Y nakedpf"Maybe more about my wretched sister-"
+PL "knocking"
+sis "GET OUT ALREADY!"
+stop sound
+Y nakedbored"Speak of the devil."
+Y nakedangry"I’VE BEEN HERE FOR LIKE FIVE MINUTES!"
+sis "FIFTEEN ACTUALLY!"
+Y nakedsimple"Oh, must’ve lost track of time again."
+Y "ALRIGHT! I’M COMING!"
+"I step out of the shower and use the fur dryer with one single, silly worry remaining."
+Y nakedasleep"Please please PLEASE let it be a good fur day; I don’t want to meet people looking like a big ball of fluffy white mess."
+scene black with dissolve
+"With eyes tightly shut and towel wrapped around the waist, I hurry back to my bedroom."
+scene bedroom2 with dissolve
+"Shoot. What’s the underwear situation?"
+"I prepared my whole outfit two days ago, planned everything head to toe, but this…"
+"Think Cody, sexy? Comfy? Do I even care what they look like? Will other people care? Will other people even see them ever? Well, I hope so. Maybe not on the first day though, so surely it doesn’t matter."
+Y nakedsmug"Yes! That is my final decision: a simple, modest pair. Logical decision, very smart, very big brained of me."
+Y "Didn’t even need a whole choice menu for it, surely there’s no other reason I came to such a fast conclusion."
+scene black with dissolve
+Y nakedasleep"Now for the fur reveal-"
+scene mirrorportrait with longdissolve
+Y naked"…"
+Y nakedblush"Woah-wee!"
+Y "You know what?"
+Y nakedsmug"Maybe I really am good looking."
+Y "At least cute, almost… dangerously cute."
+Y "Huh, did I always look like this?"
+Y "I think that mysterious dream guy raised my self-confidence subconsciously."
+Y naked"I lost weight in the past two years as well, that’s a big plus."
+Y "I need to look good and feel good in my fur if I am to become a hunter."
+Y nakedsimple"Unfortunately I did give up putting on actual muscle mass, but who needs that anyway when you can learn strength and agility spells off the internet."
+Y nakedbored"Well, I can. Support-oriented affinity, yeeey…"
+scene mirrorportrait2 with dissolve
+Y nakedsmug"And what do you know? Luck is finally on my side, at least in the fur department."
+Y "Smooth. Sleek. Like I just stepped out of a drama-free romance novel."
+Y "Oh, how I wish I was the Mary Sue of my own life."
+Y "I’ll have to be content with this small win for now."
+Y "Yup. Looking sneplicious, you outdone yourself."
+Y "All you need now is a partner to enjoy the fruits of your labor."
+Y naked"I wonder what they’ll look like."
+Y nakedss"A gentle giant? Maybe a himbo? A bad boy? A twink even smaller than me? Perhaps not even a man, the possibilities are-"
+PL "doorhit"
+scene mirrorportrait3 with hpunch
+sis "HOLY MOTHER OF GOD! WHAT ARE YOU STILL DOING IN THERE?!"
+Y nakedangry"I’M GETTING READY!"
+sis "If you need help with your makeup, you should’ve said so."
+Y "HA-HA. I’ll be down in five."
+Y nakedbored"Right. Only three people in this house yet not a single minute alone with my thoughts."
+Y "Kind of wish I was back in my dream right about now."
+Y naked"In any case."
+scene mirrorportrait with dissolve
+"I look towards the neatly arranged clothes on the table. My new uniform that I’ve been ironing everyday for the past week."
+"It’s simple, just custom jeans, white shirt, and tie, with the mandatory insignia of the Academy."
+Y nakedec"And a little pin I made myself! For good luck!"
+scene bedroom2 with dissolve
+PL "sheets"
+"As promised, I hurry to put on the uniform, which fits like a glove. Not like I tested that multiple times over the last few days, or anything like that…"
+"And lastly… I look at the piece of paper still on my bed…"
+"I fold it neatly and place it in my back pocket."
+Y simple"It would be more stupid to leave it here than take it with, besides, it's a birthday gift, it would be rude to leave it."
+scene black with dissolve
+"I grab my bags and run out before that goblin can return with another ear-piercing scream."
+stop music fadeout 3.0
+"On my way downstairs, an entire story wafts up into my nose. Hurriedly sprayed perfume, greasy fried bacon and slightly burned eggs."
+scene kitchen20 with longdissolve
+PM "randaldo" fadein 3.0 volume 0.5
+Y ec"Gooood morning everybody!"
+mom "There you are!"
+mom "Oh thank God you’re all covered."
+mom "Sit down and eat, you’re not going anywhere on an empty stomach."
+Y pf"Wow, crazy, lots of words, and none of them are ‘good morning’ from anyone."
+sis "I exchanged enough words with you for the day."
+Y ec"Couldn’t agree more."
+mom "Sorry, I just have so many worries on my mind; I know I’m overthinking the whole ordeal but still… it’s hard to think you’ll be gone for so long."
+Y simple"We’re not opening that can of worms again. You know I’ll be fine."
+mom "I was convinced into believing you’ll be fine, that is NOT a guarantee; I’m just willing to be trustful."
+Y pf"Yeah, ok, all cool with that but… what did you mean by ‘all covered’?"
+mom "A-ah, w-well, you see, I’ve been researching the dress code at the Academy and a lot of them are… very revealing."
+sis "An understatement, the beach has more clothes on it."
+Y pf"You told her."
+sis "Won’t deny it."
+mom "I was just hoping you wouldn’t take any risks on the first day, you know?"
+Y simple"Duh, I won’t ruin my uniform so soon."
+Y "Besides, it’s an exaggeration. Students are allowed to make any modifications to the uniforms but there are still limits."
+sis "The clothes are the least of your worries."
+Y scream"Can we PLEASE change the subject, like why are you making pancake batter? Don’t we have to leave in like ten minutes?"
+mom "Right! Good news about that. My friend, Jessie, from work. You know, big guy, bigger heart, always confused about lemons?"
+Y simple"Oh yeah, remember him."
+sis "Jessie’s a guy?"
+mom "Well, his cousin works at the main portal gates on the East Side, so I convinced him to open one for us around 8 AM, so I have time for pancakes."
+Y confused"The East Side? But those only go up to the nearest city."
+mom "Better than nothing. Turns our 5-hour rushed car ride into a chill, three-and-a-half-hour family road trip!"
+Y "Why didn’t you tell her that earlier so she didn’t yell at me to hurry up and get ready? Four times?"
+mom "I totally lost track of what I need to do and remember. It’s getting better, slowly."
+Y simple"The batter is dripping from the whisk."
+mom "Oops."
+sis "I bet all the other students went there a day before to be ready."
+Y bored"Well, other students don’t have their birthdays a day before the academic year starts…"
+mom "Don’t eat all of the strawberries!"
+sis "Cody isn’t eating any of the cake anyway, he can’t even look in its direction."
+Y hurt2"I should not have eaten four whole slices… death stared me in the face."
+Y "Death by cake…"
+Y simple"What’s the fatal amount of cake?"
+mom "All sugar is death."
+mom "I was going to bring Jessie some of it as thanks."
+sis "Ughhh… fine."
+sis "Bring the death to your feminine coworker."
+sis "Hey, Cody, so when you come back are you gonna buy me a car?"
+Y confused"Me and what money?"
+sis "Aren’t all hunters, like, millionaires?"
+Y "That’s after I graduate, and get signed up, and start to actually work."
+sis "So in like ten years…"
+mom "Doctors don’t need to be ‘signed up’…"
+Y bored"Not again, I’m literally at the doorstep ready to leave."
+mom "Just saying! At least you wouldn’t have such a high chance of getting hurt."
+Y "But countless chances to get sued."
+Y simple"Besides, I’d have to work extra hard because I have no healing magic."
+sis "Unlike your phone charging powers, that will be sooo useful for a hunter, speaking of, do you mind-?"
+Y angry"ENERGY MANIPULATION IS MORE THAN CHARGING PHONES!"
+Y simple"…here."
+sis "Thanks."
+Y determined"I’ll be able to do all sorts of things by the time I graduate!"
+Y "Lighting, healing, burning, supporting, you name it!"
+mom "There is still time to enroll you into a university."
+mom "With your grades it will be easy!"
+Y simple"And give up the opportunity of a lifetime? This is a pretty weak last attempt at convincing."
+mom "Sigh… I know, I just never thought about… you in this field, you know? I’m proud! I swear, just a bit on the edge."
+sis "I’m not."
+sis "I know his talents."
+Y blushmad"SHUSH!"
+mom "What kind of talents?"
+stop music fadeout 2.0
+Y awkward"AAAHH-HA! LOOK! THE MORNING NEWS!"
+scene kitchen20 with dissolve:
+blur 25
+show tv with moveinleft
+PM "news" volume 0.2
+rep "Good morning and welcome back to Rapid-Fire News, I’m your host, Clark Barkson."
+show tv2
+rep"We begin this day’s broadcast with breaking developments in the ongoing battle against the Nightfallen. Another city has successfully erected a barrier, ensuring safety for its residents against the relentless threats of the dark and lustful."
+rep "Flamecraven, a city that has faced months of unyielding attacks. Thanks to the tireless efforts of elite hunters, the threat has been repelled once more, with not much blood spilled, but many holes stretched."
+mom "Why did he have to say it like thaaat?"
+Y "It’s Rapid-Fire, that’s what they do."
+sis "Isn’t that Uncle’s hometown?"
+Y determined"They deserve the barrier, those Nightfallen have REALLY wanted to get in that town for some time now."
+y "There were, like, over a hundred high ranking Defenders around the borders."
+mom "Timothy was complaining that their taxes increased because of all the needed Hunters."
+sis "He was throwing hints he wants to come live with us last month... hopefully the barrier makes him change his mind."
+rep "And speaking of hunters, leading the charge was none other than the Fire Witch herself, whose swift and devastating tactics ensured that the demon’s rampage was halted."
+rep "However, reports confirm that the creature was not slain — only driven back into the shadows. A temporary victory, but a victory nonetheless."
+mom "My goodness."
+Y surprised"A Demon? No wonder the Fire Witch is on the front page, they had to get the big guns out."
+sis "They didn’t even kill it."
+Y bored"I’d like to see you try to kill a Demon."
+sis "Good thing I have a heroic Hunter big brother to protect me then!"
+mom "Awww."
+Y angry"Don’t ‘aww’, she’s mocking my very being!"
+show tv
+rep "Meanwhile, tensions continue to rise in neighboring territories, with conflict displacing thousands and sending waves of refugees toward Arcanvale’s borders."
+rep "Humanitarian aid efforts are underway, though the strain on resources has begun to spark political debates within the Council. Could Fossil Fuels ever make a comeback in the age of Lust Energy? Are other nations going to continue allowing Arcanvale to be the sole user of this power?"
+mom "These politics have recently been getting on my nerves; world leaders should just kiss and make up."
+rep "Some would say these leaders should kiss and play with each other’s butts."
+mom "That’s NOT what I said!"
+Y smug"Ha, they got you this time. Classic Clark."
+mom "Let’s watch something more relevant…"
+rep "Next up, the Whoroscope-"
+stop music
+show tvstatic
+pause 1.0
+show tv3
+PM "paparazzi" volume 0.2
+rep "Mister Argus, what kind of relations will the Academy keep with neighboring countries’ Hunters Academies?"
+Y surprised"Woah, is that the new Headmaster of Lakonia?"
+rep "Sir, can you spare any more details on the new test for the young hunters this year?"
+rep "Were there any other people involved in its making?"
+rep "What was your relationship with Mr. Mandrake? Were you secret lovers?"
+h "All will be answered in good time."
+h "Except for that last part. I’ll answer now. No."
+mom "This isn’t the man that recommended you, is it?"
+Y simple"No, that was the old Headmaster."
+Y "I heard he retired this summer, right after accepting the new recommended students."
+mom "I can’t believe they changed the Headmaster all of a sudden."
+mom "This is throwing many of my plans off."
+mom "No, don’t panic, it’s gonna be fine, just a minor inconvenience for your son."
+Y bored"I literally don’t care, and if there’s anything to have a panic attack over it’s those burning pancakes."
+mom "SHOOT!"
+H "I take this responsibility very seriously and will do anything and everything to ensure our Academy creates the best hunters there can be."
+stop music
+show tvstatic
+pause 1.0
+scene kitchen20 with dissolve
+PM "randaldo" volume 0.5
+mom "All good! They’re just extra crispy."
+mom "Now that I think of it, I suppose you lucked out in that interview; doubt this man would’ve been very kind."
+Y simple"Are you saying it because of the new ‘test’ he’s implementing?"
+Y smug"It will be fine. There is no test I can’t at least pass, even if not with full marks."
+mom "That lion is not the kind to accept mediocrity."
+Y confused"How would you know that?"
+sis "Look at the bright side, Mom - when he fails, he can come back and continue to serve a greater purpose."
+mom "Like getting a degree in magic medicine and work across the street at the potion shop? Close to me? Great idea!"
+sis "Yeah, or be our personal phone charger, just a thought."
+Y pf"You’re encouraging her by ignoring her, you know that?"
+mom "It worked for all these years, didn't it?"
+Y bored"Barely."
+Y angry"And no! Even if you want me to sell potions, I still need to go to a magic academy, and oh! Look! The best one in the country is begging me to join them!"
+sis "Humble yourself."
+Y pf"Ok, they’re accepting me. But that’s much more than any other institution."
+Y bored"I bet most colleges, universities, and Academies have a 'don’t let Cody in under any circumstance' pasted on the first page of the rule book."
+mom "The accident wasn’t your fault, Mr. Reymond assured us of that. So if they were to do something like that, we would have grounds to sue."
+Y simple"That’s not how- sigh. "
+Y sadsmile"Maybe we should just get going a little earlier?"
+Y "I was supposed to be there yesterday anyway; if I get to the afternoon speech earlier, it won’t be the end of the world."
+mom "Are you sure?"
+Y bored"Why? Do you have even more questions you need to ask for the sixth time?"
+mom "I’m not nagging that much, am I?"
+Y pf"Not enough to drive me nuts, but we’re slowly getting there."
+mom "Did you double check your bags?"
+Y ec"Yup."
+mom "Triple check?"
+Y pf"Slooowly getting there."
+Y simple"I checked them like seven times."
+mom "Did you eat your fill?"
+Y s"I ate enough to not be sick on the road."
+mom "In that case: Forward, my little goblins!"
+scene kitchen0 with dissolve
+mom "Don’t forget-"
+Y bored"My bags? Seriously, I’m not that stupid, there are only two."
+mom "Your backpack is on the chair…"
+Y simple"Oh."
+Y awkward"Was wondering why they seemed lighter on the shoulders."
+sis "Are they heavy?"
+Y sadsmile"Yeah, quite heavy."
+stop music fadeout 3.0
+sis "Cool."
+"With that, she walks out the door browsing her Stripify playlist."
+Y pf"You wench."
+scene black with dissolve
+PL "dooropen"
+pause 0.5
+PL "doorclose"
+pause 1.0
+PL "cardoor"
+"The car ride starts like any other; I get the front seat so my sister can act like the cool, unbothered queen she thinks she is."
+"Mom is tapping the steering wheel restlessly and humming nervously."
+scene carride with longdissolve:
+blur 30
+stop sound
+PL driving
+Y sadsmile"Are there any more questions I can answer that would ease your worries?"
+mom "No, no, I’m totally chill like that, on God. Period."
+mom "I’m kind of getting used to the idea."
+Y pf"Lying is a sin, and so is… every word you just said."
+mom "You know what? Why don't we listen to some music?"
+sis "Can I choose it?"
+mom "No I already have the perfect one in mind."
+y worried"Oh come on! Not that one!"
+mom "Why?! It's lovely?"
+y simple"It just feels a bit cliche..."
+mom "Cliches are only bad if they're forced or happening in fiction, this is real life."
+PM "kevinmorning" volume 0.4
+scene carride with longdissolve
+mom "Worried you're gonna cry?"
+y bored"You're only trying to avoid your true feelings."
+mom "Okay, fine. I'm VERY worried."
+mom "And yes, I do have SOME questions, but I’m ready to let you go on your own."
+mom "I'm very serious."
+mom "You're an adult, you need to live your life and I know that better than anyone."
+mom "Besides, me and your sister will have a lot of fun together."
+"Although my sister has her headphones on and eyes glued to the screen, her twitching ears betray that she’s somewhat listening."
+Y smug"Then come on, shoot your questions so I can at least ease the worries."
+mom "Phew, okay-"
+mom "Why the hell don’t cell service and internet work in there? What’s up with that? How am I supposed to keep in touch with my kid?"
+Y simple"Well I’m an adult so…"
+"She shoots me a mean look from the side of her sunglasses."
+Y awkward"I-I mean, I told you before, the barrier works different from ours. There are a lot more Nightfallen looking to get in, so the extra power interferes with signals."
+sis "How are the people there surviving without internet?"
+Y s"Locals still have all of those things as far as I read, there are cables and antennas that extend beyond the barrier, but they need protection 24/7."
+"I bet many people just like me probably have a couple terabytes of movies, games, and, of course, porn to entertain them, heh."
+mom "So why can’t they give the students these benefits? It just rubs me the wrong way."
+Y simple"I don’t know, prices? Other things?"
+Y "If it’s such a big deal, I’ll call you by exiting the barrier first, then-"
+mom "NO!"
+mom "Don’t you dare exit the barrier, especially alone."
+mom "I’ll feel much better not getting any calls, because I’ll know you’re safe in the city."
+Y worried"Fine, but you know that means I’ll be home for Christmas at the earliest."
+sis "YEY!- I mean… we’ll be trying not to grieve…"
+mom "You can write letters."
+Y simple"I don’t even know how to send letters."
+mom "You’ll figure it out."
+mom "If you can figure out how to squeeze Energy out of those monsters you can do anything."
+mom "Speaking of, when do those kinds of classes start-"
+Y bored"We talked about it a million times…"
+sis "And it’s just as awkward to hear it from a third person POV every time."
+mom "You turn your volume up back there."
+Y "Yes, safe sex will be discussed, both for people and Nightfallen."
+mom "Good. Good good good… there’s that then."
+mom "Another question: have you thought about which Shard you’ll choose?"
+mom "And you can’t gaslight me that ‘I told you a million times’, cause last week you said you’re still deciding."
+Y confused"How do you know that word?"
+sis "Guilty."
+Y awkward"Anyway, uhmm, not really?"
+"I say shyly, retreating my head like a turtle."
+mom "Seriously? You said you’d make up your mind before your birthday!"
+Y scream"It’s a big decision!"
+mom "Yeah, that’s why it needed to be sorted out a long time ago."
+mom "Come on, I thought you were more serious than this."
+Y worried"But I am! They all have good qualities and bad ones."
+Y simple"Defenders would be a safer career while being close to people-"
+mom "Sounds great, pick that one."
+Y sad"But Slayers have an easier time getting by; it would be easier to graduate."
+mom "Great! We have a winner."
+Y worried"But why do I even have magical powers if I don’t expand on them with the Sorcerers?"
+sis "You think your little sparks are going to ever be on the scale of the Fire Witch?"
+Y simple"If not, I could always be a Summoner; you still need magic to summon."
+sis "Are you even considering the Janitor Shard?"
+Y pf"I’m gonna break your iPawd."
+sis "I’ll break your kneecaps with its remains."
+Y simple"Gulp."
+mom "Why are you like this…?"
+sis "You made me this way, Mother."
+scene black with longdissolve
+"The road stretches ahead, endless and boring, and I’m half-dozing against the window, watching the scenery blur past."
+PL "magic" volume 0.2
+"The teleportation gate shaved about an hour from our trip. I'm sure Jessie will appreciate the cake quite a lot. He has a very sharp sweet tooth, thus his confusion for lemons."
+scene carride with longdissolve
+"I was supposed to teleport directly to the academy, but nooo, I insisted on a last day to celebrate with mild indigestion."
+"Now I’m stuck in the front seat. Why is that a bad thing? Well, certain sisters don’t want to respect the radio privileges of the shotgun seat, so I am either held hostage by a playlist I did not approve of or have to fight her stretching from the back seat trying to change the song."
+"Thankfully our music taste is not too different, but obviously I’m not letting her know that."
+Y bored"Do you have an even more obnoxious song in there, Miss DJ?"
+"She just smirks and turns the volume louder."
+"Mom, the ever-patient driver, just hums along to whatever plays; she’s too focused on the road to care."
+"Even more so focused on remembering as many little questions as she can before we arrive there."
+mom "About food-"
+Y "It’s free."
+mom "All three meals?"
+Y simple"Uhm, maybe?"
+mom "I admit, you did your research, more or less. Guess you have no use for this old hag anymore."
+Y smug"Don’t be dramatic. I’ll always need someone to protect me from being viciously mocked."
+mom "I’m pretty good at that."
+sis "Oh yeah? You need your mommy to protect you from a little girl beati-"
+scene carride with hpunch
+"Mom suddenly presses the breaks, making the only person without a seatbelt almost plant her face in the dashboard."
+"I have to try really hard not to burst out laughing."
+sis "MOM! OMG!"
+mom "Bullies will be punished in this household!"
+Y determined"Yeah! Bully!"
+"She grumpily retracts into her seat, but her frustration quickly fades when the new window view steals everyone’s attention."
+scene carride2 with longdissolve
+Y s"Oh! Oh! Look! We’re here!"
+mom "So that’s the so-called Lakonia."
+Y ec"Yup!"
+sis "Huh, so it really is a city, not just a secret creepy school in the middle of the woods."
+Y s"A small one, but it has so many businesses open it makes our city look like a farmer’s yard."
+Y surprised"There! There’s the forest path I’ve been seeing in pictures."
+mom "Seems like this is the end of the road for us."
+sis "What?!"
+sis "We came all the way out here and we’re not even going to visit a café or something?"
+mom "According to Cody there are no paths directly to the Academy by car."
+Y s"Yes, cars are not permitted in there, for safety and environmental reasons."
+sis "Not even crystal-based cars?"
+Y "Nope."
+sis "No internet, no signal, no cars… maybe I’m not that jealous after all."
+Y determined"HA! So you WERE jealous!"
+sis "Yeah."
+Y simple"…"
+Y simple"No… scornful remarks?"
+"She shrugs."
+sis "See ya in four months, chud."
+Y ec"Aw, I’ll miss you too, come ‘ere!" with hpunch
+"I reach over to the back seat to give her a big ol’ goodbye hug. She might be a pain in the-butt, but she’s still my goblin."
+sis "Ah! W-what are you doing?! GET OFF! MOOOM!"
+mom "WHERE’S THAT DAMN CAMERA?!"
+Y "I give Mom a hug too."
+mom "Thanks for announcing your intentions."
+stop music fadeout 4.0
+Y ec"Byeee! Have a nice trip back!"
+mom "Wait wait wait! So fast?"
+mom "I have more questions!"
+mom "Did you bring the lunch I made you? Do you have a physical map? The extra energy crystals?"
+mom "Is everything ready in the first aid kit? Do you-"
+Y smug"I’ll be fine! Promise."
+mom "What if you encounter a Nightfallen?"
+Y laugh"Then we’ll both have a good time."
+sis "EW, gross. Let’s go already."
+mom "Fine… but remember, if you ever decide this life isn’t for you, I’ll come pick you right up and figure something else, okay?"
+sis "And if you fail to graduate, I’m not letting you into my future college, just to be clear."
+Y pf"Pff, I’m not thinking of going to Hoe School anyway."
+mom "Cody!"
+y awkward"HOME! I said home."
+sis "YOU DIDN’T YOU LITTLE-"
+mom "ZIP!"
+sis "Complete disbelief."
+Y s"I promise I’ll let you know."
+"I WILL graduate, no matter what."
+mom "We’ll miss you, and take care."
+Y "I’ll miss you too."
+PL "cardoor"
+scene black with llongdissolve
+PM "forestsound" volume 0.4
+"With those last exchanged words, my old life drives away, and I’m left in front of a path that calls for me."
+stop sound fadeout 2.0
+scene tatescout at Zoom((1920, 1080), (0, 0, 3840, 2160), (1920, 440, 1920, 1080),0.0) with longdissolve
+"My bad boy era has arrived, pff, ‘care’? Nah, if a horny monster gets me it is what it is - I’ll fully embrace it."
+"Practice will be good for the future."
+"Although I’d lie if I said I’m not a little scared."
+"I’m debating putting my earphones on and letting the wind guide me, but every little twig snap and bush rustle makes me jump; I don’t want to lose my hearing in a place like this."
+Y simple"Technically there shouldn’t be any wild animals around, Nightfallen often drive them away."
+scene tatescout at Zoom((1920, 1080), (1920, 440, 1920, 1080), (0, 0, 3840, 2160), 15.0) with ease
+Y "They’re attracted by magic, and I’m not the most magical around so I should be fine."
+Y s"The barriers are the real magic emanators, a double-edged sword, keeps Nightfallen away and draws them nearer at the same time."
+"I get lost in thought, watching the treetops for horny monsters ready to attack."
+Y sad"Why am I getting so excited at the thought? They could be dangerous."
+Y simple"Sometimes I wish I was normal."
+Y "I just need a boyfriend or girlfriend, surely then my random desires will die down."
+Y "Lust is a dangerous thing, even for people."
+scene beginforest20 at Zoom((1920, 1080), (2020, 540, 1920, 1080), (0, 0, 3840, 2160), 0.0) with fade
+Y worried"Uhm, is it possible to get lost around here? The path doesn’t look as walked on as I expected."
+Y "Am I going the right way?"
+Y "Maybe I should check the map…"
+Y pf"Hmmm."
+Y s"Oh. Yeah, I strayed away a little bit, but it’s ok I can take this little shortcut and I should-"
+"Fall in a random deep hole?"
+Y smug"Heh, a hole for me? I wish-"
+Y shoked2"Wait what?"
+stop music
+PL "falling"
+scene black with vpunch
+Y scream"AH-"
+Y dust"Ouch…"
+Y "My narration thoughts processed the fall before my body did, how is that even possible?"
+PM "forestsound" volume 0.2
+scene hole with dissolve
+"Yup, just by walking in the wrong direction for less than a minute won me a ticket straight to hole town… Population: Me."
+Y dust"This must be at least four meters tall, what is it for? Why is it here?"
+Y "To catch idiotic leopards? Well, kudos to the maker then, it works great."
+Y "When I thought about the dangers that could befall me in this forest, I was dreaming of different kind of holes… ok, enough with the hole jokes."
+Y "At least my heavier bags didn’t fall with me."
+menu:
+"Let’s see… what do I do about this…? What would a student of Lakonia Academy do?"
+"Shout out for help, no need to be embarrassed, it could happen to anyone anytime, really.":
+y determined"I have the perfect plan."
+Y asleep"inhaaaaale"
+Y scream"HEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEELP!"
+Y "FOR THE LOVE OF GOD HEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEELP MEEEEEEEEEEE!"
+Y "I DON’T WANNA DIE ALONE! HEEEELP!"
+un3"Yeah, yeah, geez, I heard you fall, give me a second."
+Y simple"Oh."
+"I hear rustling for the next couple of seconds and a pair of ears appearing and disappearing at the mouth of the hole, presumably checking if I’m still here."
+"I had to resist the urge to bark a sarcastic comment."
+"The moisture and darkness are already starting to get to me."
+"Then, a thick rope comes falling down in the hole, resting on the wall in front of me."
+"I begin to climb with no hesitation, and soon, I'm out."
+jump cathero
+"Call Mom, she might not be that far away yet.":
+Y hurt"I can’t believe I have to do this…"
+"I dial her number and wait anxiously."
+y hurt"This will be soooo embarrassing."
+y"I JUST said goodbye."
+"As the beeps keep going, I think to myself that maybe staying in this hole isn't that bad after all..."
+"Yeah, that's right, it's cool and humid, with less bugs than I expected."
+"I can totally-"
+"Alas, she picks up."
+mom"Hey sweetie, you didn't forget anything in the car, did you?"
+y awkward"N-no it's not that… uhm, where are you?"
+mom"Your sister really wanted to stop for some cupcakes. She was very disappointed we didn’t set foot in Lakonia, but hey, maybe you’ll give us a tour sometime, hah."
+y"Yeah… about that, you might have to turn around..."
+mom"Hmm? Why is that?"
+un3"Hey, anybody there?"
+"At the top of the hole I see a pair of pointy ears, fixed down towards me."
+un3"Hold on, I'll get you out."
+"And so, my hero showed up, just in time! Actually, a little late… but better late than never!"
+mom"Hellooo, what was that? What's the big emergency?"
+y"Oh, ahhmm, I… I need you to turn around because... I miss you?"
+mom"Awww, you scared me for a second there, miss you too already! You wanna talk about anythi-"
+y "Oop, gotta go, sorry, byee, love you."
+"I hang up, very relieved, as a rope's end starts to fall down into the hole."
+"I grasp it tightly and begin my ascending."
+jump cathero
+"Start climbing out, like the Alpha Chad you are.":
+y determined"What am I? A baby? I should be able to get out of here on my own, it's not THAT deep."
+"The walls are soft enough for my fingers to penetrate the surface, but not enough to crumble away."
+"There are big boulders here and there that I can use as leverage."
+"I am not world champion when it comes to raw strength, but a simple climb like this is not a problem at all, so I don't even bother buffing myself with a spell."
+Y worried"Oh little bugs in the walls, please stay away, please stay away, please don’t kill me."
+Y smug"Oh what’s that? A spider the size of my hand crawling on my arm? Yeah, that makes sense, it’s not a bug after all."
+Y simple"With that being said-"
+scene black with vpunch
+Y scream"AAAAAAAAAAAHHHHHHHHH!"
+"Scream? Check. Let go of the wall and fall to my death? Check. Die? In progress."
+"I close my eyes and wait for my inevitable demise."
+Y asleep"Hmm, I sure fall a lot for a four-meter hole."
+scene hole with dissolve
+"I open my eyes."
+Y shoked"What the-"
+"I’m levitating in place, then start to gently fly upwards."
+un3"Don't worry, I got you."
+"It’s an angel!"
+"I saw my life flash before my eyes as I fell down, but this person saved me. it is comedic even, if someone saw the single teardrop from my eye."
+"The next thing I know, light shines brightly in my eyes, and my feet touch the grassy ground."
+jump cathero
+label cathero:
+"I take a second to catch my breath, then raise my head to see my hero; it is only natural I should thank them."
+PM "catjazz" fadein 2.0
+scene forestbase with longdissolve
+show cat20 with moveinbottom
+"Standing before me is a short, youthful-looking tuxedo cat with a questionable fashion sense."
+"He wears a cropped hoodie over what I can only describe as a DIY version of our school uniform, made from the same fabric but stitched together in a very unique way."
+"That’s my first example of how unique our academy’s dress code can be. I wonder if this is the limit… or if there’s more."
+"His lithe figure is accentuated by the fact that his entire stomach is exposed. I’m honestly surprised the insects haven’t convinced him to cover up."
+"But hey, it’s… a pretty nice view, so I shouldn't complain."
+hide cat20
+show cat20simple
+un3 "Are youuu... okay?"
+"It just hits me that I’ve been checking him out for a bit too long. Now he’s looking at me curiously."
+"Think of something, fast!"
+menu:
+"Sorry, I'm a little shaken from the fall, don't mind me.":
+jump shaken
+"I was just wondering where this hole might have come from?":
+jump hole
+"What a cute cat…":
+$ Tate_points +=1
+jump cute
+label shaken:
+stop music
+hide cat20simple
+show cat20ec
+un3"Yeah, I assumed as much, I dug that hole pretty deep after all."
+PM "jam" fadein 2.0 volume 0.2
+un3 "You’re lucky I didn’t put anything at the bottom - it was pretty fresh, so I didn’t have the time."
+y confused"Wait wait wait, YOU made the hole? WHY?!"
+hide cat20ec
+show cat20
+un3"I'm hunting!"
+y"Did it have to be so close to the main path?"
+un3 "Main? Never mind, if anyone were to walk around these parts of the forest they wouldn’t be straying away from the only path around, or so I thought."
+y"..."
+y "Unfortunately I can’t argue with that."
+Y"So you’re hunting for Nightfallen? With traps?"
+hide cat20
+show cat20ec
+un3"Yep."
+un3 "Magic traps!"
+un3 "I mean, the only magic thing is the alarm I set for when someone or something falls in, but still! Magic!"
+Y shoked"So all this time, I actually had a chance to get ambushed by a horny monster…"
+hide cat20ec
+show cat21smug
+un3"Not anymore, you're welcome."
+hide cat21smug
+show cat21bow
+"He gives me a polite bow."
+Y pf"Y-yeah, very grateful to you for that."
+jump names
+label hole:
+stop music
+hide cat20simple
+show cat20ec
+un3"Oh, that, yeah, I made it to hopefully catch a bear."
+PM "jam" fadein 2.0 volume 0.2
+un3"But it looks like I got a twink, hehehehe."
+hide cat20ec
+show cat20smug
+un3"..."
+un3"..."
+un3"I'm funny."
+y simple"I would laugh, but my head is still spinning. Thanks for getting me out, I guess."
+hide cat20smug
+show cat20
+un3"It's the least I could do."
+un3"You can pay me later."
+un3"I accept cash, gems, and food, just no fish."
+hide cat20
+show cat20simple
+y bored"Why would I pay you? You made it!"
+hide cat20simple
+show cat21bored
+un3 "Ex-CUSE me, you kind of ruined my trap, AND I’m not even supposed to be here. I’m doing you a huge favor and you don’t even know it."
+Y "I suppose you’re somewhat right. Sorry, I should’ve stayed on the marked path."
+hide cat21bored
+show cat20ec
+un3 "Apologies accepted."
+"How did I end up apologizing to him… he’s a dangerous cat, dangerously cute…"
+"My slight blush might be an indication for him that I'm not too mad about the situation."
+jump names
+label cute:
+y blush2"You are… so cute."
+stop music
+PL "scratch" volume 0.2
+hide cat20simple
+show cat20blush1
+"The cat freezes like a deer in headlights. His ears twitch, his pupils dilate, and his tail shoots straight up like someone just plugged him into an electrical socket."
+"Did I just… break him?"
+"His entire face turns pink enough that it’s visible through his fur. His tail flicks wildly, and his ears twitch as if they’re trying to escape the situation entirely."
+"He stammers something unintelligible before clearing his throat and shaking his head."
+PM "naruto" volume 0.4
+hide cat20blush1
+show cat20ec
+hide cat20ec
+show cat20smug
+un3 "Pfft—ha! Tell me something I don’t know!"
+"Just like that, he flips the switch. Smirk back. Confidence restored. Absolutely refusing to acknowledge whatever just happened to his brain."
+un3 "I mean, obviously, I’m adorable. Friends and strangers alike say I’m dashing, charming, and devilishly handsome, heh."
+"Although I don’t deny seeing those qualities definitely being present in front of me, I doubt he’s being serious."
+Y pf"A little cocky too, I presume."
+un3 "Keep your fetishes until our second meeting."
+Y blush2"What?"
+un3 "I don’t blame you for falling for me in the slightest."
+show cat20smug1
+un3"Literally."
+un3"Fourteen feet worth of falling, to be more exact."
+"Seems I was spot on with my depth assessment."
+hide cat20smug
+hide cat20smug1
+show cat20ec
+stop music fadeout 2.0
+y simple"It sure felt like it."
+PM "catjazz"
+un3"Aaanyway, since I'm the one who made the hole in the first place, and I got you out, I suppose we're even now."
+un3 "You also kind of ruined my trap and wasted some of my precious time, so the scale is actually leaning on my side."
+un3 "Find me later for my further compensation."
+"Woah!"
+"He’s good at changing the subject fast."
+"My mind is now spinning from all the words that came out of his mouth in such a short time."
+"He seems unbothered. I just complimented him like a weirdo at first glance and he’s brushing it off, while standing there…"
+"Smiling."
+"What a nice smile-"
+hide cat20ec
+show cat20smug1
+un3"Hmmm."
+hide cat20smug1 with moveoutright
+"Before I can finish that thought, he suddenly starts circling me, his tail swishing behind him, eyes scanning me up and down like evaluating a prize at an auction."
+un3"Although… you're not too bad yourself."
+"He grabs my waist with his paws-"
+Y blush"W-what are you-"
+"Then starts rubbing every inch of my shirt, some fur and even my pants."
+un3 "Heh, it jiggles."
+"Between the awkwardness and rising temperatures I’m feeling, it took a moment to realize he’s simply dusting me off head to toe."
+"He must feel bad for what happened even if he’s not saying it."
+show cat20smugclose with moveinleft
+un3 "Still a little dirty, but no worries, I’ll bathe you myself if you’ll allow it."
+"He comes back around and rearranges my tie, while being dangerously close to my face."
+Y blush2"I-I’m not usually dirty…"
+hide cat20smugclose
+show cat20smug
+with dissolve
+Y blush"But I’ll take you on that offer nonetheless."
+"His ears spring up like he’s surprised I’m still there when he finishes with the mild touching."
+un3"We might just be friends."
+un3"One could even say that you're a great CATCH."
+PL "drums" volume 0.4
+hide cat20smug
+show cat20ec
+un3"Huehuehue."
+"Woah! Ignoring the dad joke-"
+"-a friend already? That’s awesome! But is it wise to be friends with the guy that digs deep holes in the forest for fun?"
+jump names
+label names:
+scene forestbase
+stop music fadeout 2.0
+hide cat20smug1
+hide cat20ec
+show cat20
+un3"Sooo."
+PM "catjazz" fadein 2.0
+un3"You're new here?"
+y shoked"Oh, right- yes I am."
+y ec"Late introductions but my name is Cody, yours?"
+un3"You are in the presence of-"
+stop music fadeout 2.0
+show cat20smileleft
+"He takes a small pause and looks around."
+"He looks very excited, with his tail flinging and eyes shifting around, turning the small pause into a whole waiting room."
+show cat20smileright
+"Did he..."
+"Forget his name?"
+"Maybe I'm not the only one capable of that after all."
+un3"Drumrolls, please!"
+PL "drumrolls" volume 0.6
+hide cat20smileright
+hide cat20smileleft
+show cat20ec
+un3"..."
+y simple"..."
+s"Tartarus."
+"Huh?"
+scene forestbase
+hide cat20ec
+show cat21bow
+s"The pleasure is yours."
+PM "catjazz" fadein 1.0
+y simple"..."
+hide cat21bow
+show cat20ec
+y bored"That’s… really your name?"
+hide cat20ec
+show cat20angry
+s"Yes it 'ReAlLy' is!"
+s"What?"
+s"It's a good name."
+s"Great even."
+y awkward"I-I'm not saying it isn't, totally suits your- uhmm, fashion style! Yup."
+y"I was just taken aback by the long suspense, that's all."
+hide cat20angry
+show cat20
+s"I get that a lot actually."
+show cat20confused
+s"Huh, people don’t seem to appreciate a nice extended pause before a dramatic reveal anymore."
+s"Is suspense dead?"
+s"They always groan when I announce my new names."
+"Names, plural…?"
+Y smug"Weirdo…"
+hide cat20simple
+hide cat20confused
+show cat20
+"Oops, didn't mean to say that out loud. Though he doesn’t seem to mind - in fact, he looks pleased."
+"It must be a compliment for him."
+"After another long pause with those amber eyes staring at me, his back straightens, and I swear I can see a twinkle in his eye, like he finally found his purpose in life."
+s"So, I suppose you are on your way to the Academy?"
+s"Need some help?"
+s"The road there is more dangerous than you think, even if I got rid of most of the Nightfallen around."
+s "You’re very brave for venturing on your own like this as a newcomer, but I love a risk-taker in my life to keep me on my toes."
+y happy1"Oh, uhm, yeah, I’d love some help."
+y"I'm not necessarily lost, nor am I afraid of Nightfallen much, but I could use someone to get me out of holes juuuust in case I stumble upon more of your work, heh."
+hide cat20
+stop music fadeout 2.0
+show cat20ec
+s"Ha!"
+PL "fluster"
+s"Yeah, that sounds about ri-"
+hide cat20ec
+show cat20simple
+stop music
+"His ears suddenly perk up, like a realization just hit him."
+hide cat20simple
+show cat20awkward
+PM "catjazz"
+y confused"What was that ring?"
+s "That’s another one of my alarms."
+s "Sorry, I have to go, it’s super urgent!"
+s "Cya later! Good luck on the way, and don’t let the horny monsters, uhmm, y’know- do stuff to you."
+s "Unless you’re into that."
+s"Tartarus, out."
+stop music fadeout 3.0
+PL "teleport" volume 0.5
+show cat20teleport
+hide cat20awkward with dissolve
+hide cat20teleport with dissolve
+"And just like that, he teleported away."
+y shoked"WAIT!"
+y angry"WHY DID YOU EVEN OFFER TO HELP ME IF YOU'RE JUST-"
+y bored"Aggh, who am I kidding, he's not around anymore."
+PM "forestsound"
+y simple"Teleportation, huh?"
+y "That is very handy."
+y "Sure wish I knew how to do that right now."
+y s"Well, let's get going."
+y "Thankfully my luggage didn't fall in the hole with me."
+Y simple"I wonder if… ‘Tartarus’ actually caught a Nightfallen with his traps, and what is he doing with it if he did?"
+"I keep walking on the path, with nothing out of the ordinary happening for once."
+y hurt3"Heeey there strange crystal monsters, pspsps…"
+Y "It’s your last chance! I’m entering the barrier in mere seconds!"
+Y simple"…"
+Y bored"Why am I like this?"
+scene barrier with dissolve
+"I see the main gate of the Academy in the distance, but before I can get closer, I'll need to bypass the barrier."
+"From afar, it’s barely visible - just a faint shimmer in the air, like a heatwave in the summer or rainbow rays refracting into your eyes. But up close, it’s unmistakable: a thin golden veil of light, audibly humming with energy."
+y simple"Let's see, how do I-"
+"I try to touch the barrier."
+scene forestbase with hpunch
+"Then a sudden pull, like being yanked into a vacuum. Before I can even react, my entire body is sucked clean through."
+y shoked"It deflects Nightfallen but absorbs people."
+stop music fadeout 2.0
+y smug"Neat."
+scene campus at Zoom((1920, 1080), (0, 0, 3840, 2160), (0, 840, 1920, 1080),0.0) with longdissolve
+scene campus at Zoom((1920, 1080), (0, 840, 1920, 1080), (0, 0, 3840, 2160), 15.0) with ease
+PM "randaldo" fadein 2.0 volume 0.4
+"The barrier stretches way beyond the Town’s reach, so there’s still some ways to walk to the gate."
+"The scenery shifts abruptly, from the wilderness of the dangerous forest to peaceful meadows."
+"A lot of it looks like yet-to-be-used farmland, with scattered constructions here and there, buildings and windmills and sheds."
+"The barely-used forest path also turns to worn out roads and even cobblestone further up."
+"Locals are starting to appear as well - a small group of people wave to me from the distance, from the edge of a little river."
+Y awkward"O-oh, HI! HELLO! YUP I’M NEW HERE!"
+Y sadsmile"Doubt they can hear me."
+Y "They seem busy fishing, or whatever else you work on in a body of water."
+Y s"They were dressed quite modestly. The students must be the only ones with crazy fashion. Or maybe you don’t care what others think of your clothes when you work."
+Y "What do I know?"
+scene campus1day with dissolve
+"Soon, the grand entrance gate’s shadow looms over me, inviting me to step onto the grey stone path that seems to cover most of the streets, as far as I can see."
+Y ec"I can see the Academy from here! Aaand the Arena, actually. Is it that huge, or just closer than I realize?"
+"I start remembering the videos and photos I've seen online, and it mostly checks out."
+"I can’t wait to go shopping and eat at all the incredible restaurants I’ve been scouting for months."
+Y determined"No, Cody! You’re not a tourist now, you’re a student!"
+Y smug"Althoooough… I should have some time to rest before the assembly; we got here early, after all, hehe. Thank you, Jessie."
+"Surprisingly, nobody else outside of the river people are to be seen, no students, no locals, no tourists."
+y simple"Huh, I wonder why?"
+Y "What time is it?"
+"I take out my phone aaaand-"
+y"..."
+stop music
+PL"scratch" volume 0.5
+y scream"WHAT DO YOU MEAAAN?!"
+PM"naruto"
+y "IT's 12:18 ALREADY?!!!"
+y "THE GATHERING STARTED EXACTLY AT NOON!"
+y worried"They were pretty serious about it in the e-mails."
+y "Surely, I wasn’t stuck in that hole that long, right? Maybe I spent too much time looking for Nightfallen… or talking with the cat?"
+y angry"Doesn’t matter, I have to get there fast."
+Y "At least I can see the Academy from here and don’t need a map."
+scene black with dissolve
+y scream"Excuse me! Coming through! Student here, yup, recommended too, might’ve heard of me!"
+"All around the Academy building there are people gathered. Mostly family members and locals there to wish good luck to the new students and give their blessings."
+stop music fadeout 3.0
+"It’s a very heartfelt tradition, if only they weren’t blocking my way."
+scene hallway4 with dissolve
+Y sad"It’s my fault for being late anyway…"
+PM "steadybeat2" fadein 2.0
+PL "wind" fadein 2.0 volume 0.3
+"Thankfully, the inside of the castle is actually pretty much a ghost town."
+"Cold air drifts through the open windows, and my steps are echoed by the stone walls."
+Y worried"Damn it, I just realized I have zero clue how to get to the gathering room."
+Y hurt2"I can’t miss it!"
+Y shoked"Huh?"
+"My pants have been lightly vibrating since I set foot inside, but I took that as simple shivers from the cold atmosphere and anxiety."
+show bdaygift1 with moveinbottom
+Y confused"What the-"
+"Turns out it’s a little letter begging to be read."
+Y simple"That’s fucking creepy, or magical? Depends on how paranoid one is. Can’t believe I forgot about you."
+Y pf"Alright, weird dream gift, I’ll do what you suggest. Hope you’re here to help me."
+hide bdaygift1
+show bdaygift2
+with dissolve
+Y "I’m going to make an educated guess and say these are the ways I must move to get… somewhere inside this building. Hopefully the gathering room."
+PL "run"
+Y simple"First a Left, then Right, Left, Forward... up these stairs, I presume, Forward again, Left, Right, Forward…"
+scene wall with llongdissolve
+y "Aaand this is where I end up."
+Y simple"That’s literally a dead end… oh, there’s one more direction."
+show bdaygift2 with moveinbottom
+Y confused"360?"
+hide bdaygift2 with moveoutbottom
+y "As in degrees?"
+Y simple"Ok."
+scene black with dissolve
+stop music fadeout 1.0
+"I turn around and-"
+window hide
+PL "scrib"
+scene wall:
+blur 25
+show demondoor
+pause 3.0
+window show
+Y simple"A door has now materialized in the middle of the hallway, huh."
+Y bored"That’s not my goal, is it? The paper said 360, that was a 180. Dumbass piece of paper, doesn’t even know geometry."
+"The paper quickly turns to ash in my hand with bright flames."
+Y pf"It has an attitude."
+Y angry"Now, here’s the thing: I would be super curious, and mesmerized, and awestruck by this… IF I WASN’T LATE TO MY GATHERING!"
+Y "I don’t give a damn about crazy dream adventures right now - I need to meet that new big, sexy lion I’ve been hearing so much about."
+window hide
+PL "triangle" volume 0.4
+show demondoor2 with dissolve
+pause 2.0
+window show
+Y simple"..."
+y "....."
+Y pf"Maybe just a peek."
+PL "doorclose"
+scene black with llongdissolve
+"The door closes behind me."
+y bored"Aww man. The door closed. Is it really another trap? Who could’ve seen this coming?"
+y pf"Still better than the hole."
+y angry"What is this? Trap Simulator?"
+y"And why do I keep falling for them?"
+y bored"How did I never get kidnapped as a child?"
+PM "unspoken"
+scene gemfar with dissolve
+"The room is engulfed in darkness, except for a light coming from a crystal in the middle of the room."
+"I have a feeling I'm not supposed to be here."
+"It's not much of a feeling as it is common sense."
+Y awkward"Uhmm, you can keep the free men, I’ll just find my own outsi-"
+Y simple"The handle’s gone too…"
+Y bored"Sigh"
+y worried"Don't panic, the birthday present lured you here, surely it just wants to give you a second present."
+Y "If that huge crystal is my new present, you have to know that it’s actually illegal to take it, as it seems to power something already, uhmm, sooo… yeah, thanks but no thanks."
+un3 "Smart kitty."
+"I spin around faster than I ever did in my life."
+Y shoked2"Who’s there?"
+un3 "You’re smarter than I gave you credit for. If my cheap attempts of bribery failed how about you be a good little boy and come closer on your own accord? Let me see what other juicy qualities you possess beyond wits. "
+"A deep, somewhat raspy man’s voice echoes in the dark chamber."
+"Is it coming from the crystal?"
+Y awkward"I-I think I’m good staying right here, against this wall, h-haha."
+un3 "Come ooon, let me take a look in person, let me… rate you."
+stop music
+PL "scratch2" volume 0.3
+Y angs"Oh FUCK no. HEEEEELP, HEEELP ME! SOMEBODY-"
+PL "button"
+un3 "Q-QUIET DOWN!"
+PL "button"
+Y "PREDATOR ALEEEERT!" with vpunch
+PL "button"
+un3 "RaTe! Let me raTe you!"
+PL "button"
+Y simpleblush"Ooh… raTe me…"
+PL "button"
+un3 "Yes, rate you…"
+PL "button"
+y "I thought-"
+PL "button"
+un3 "Yeah-"
+PL "button"
+y "Y’know-"
+PL "button"
+un3 "It sounds-"
+PL "button"
+y "Yeah-"
+PL "button"
+un3 "kind of-"
+PL "button"
+y "-sounds similar, yeah."
+PL "button"
+un3 "Similar, I get it."
+PL "button"
+Y"From this distance, at least."
+PL "button"
+un3 "Yeah."
+PL "button"
+y "My bad."
+PL "button"
+un3 "okay…"
+PL "button"
+PM "unspoken"
+Y sadsmile"Well, uhmm, sure, I can… get a bit closer, for a rating. I love numbers, and compliments, or getting humbled, whichever one."
+un3 "Shocker."
+"Maybe it’s my need to be liked in every way possible, or my horny ass loving to do what others order me, but I decide to get closer to the gemstone."
+scene scribmeet0 with dissolve
+"After all, when am I going to get the chance to talk to a gem again, and have it respond?"
+un3 "Hmmm."
+"I do a shy little pirouette."
+Y simple"Sooo?"
+un3 "I’ve seen better."
+Y "Better what?"
+un3 "You know what."
+y bored"You can assume that."
+Y simple"And out of ten?"
+un3 "I’ll tell you-"
+un3 "If you touch me."
+Y bored"Hah, like that’s gonna happen."
+un3 "You got this far, what’s one more step?"
+Y "I know my limits."
+"Circling the pedestal it sits on, I try to spot anything odd about the gem."
+y pf"I’m not too keen on taking orders from a rock."
+"Outside of the fact it is one of the biggest I’ve ever seen, and bright red, it looks like any other household energy crystals."
+"Maybe a summoning one, turned into an energy source after it exhausted its use."
+"A place like this sure needs a lot of power."
+stop music fadeout 3.0
+un3 "Trying new things is fun, don’t you think?"
+Y pf"I do love trying new things."
+PM "blizzard" volume 0.3 fadein 2.0
+un3 "I know that aaall too well… then how about you-"
+"A sudden jolt pieces my skull, like a migraine, but only for a fraction of a second." with hpunch
+"I just can't stop looking at it, and thinking of its remarks."
+"Maybe I do want to experience something new…"
+PL "sinister" volume 0.2
+show hypnosis with longdissolve
+un3 "Look how beautifully it pulses, it’s hard, warm, and excited to meet your touch."
+"I feel drawn towards it, like invisible shackles pulling my hand."
+scene scribmeet2 with dissolve
+un3"That's right, come on, touch me, touch me hard. I know you want to..."
+"My mind goes numb, and my hands are both raised at… at-"
+show scribmeet3 with dissolve
+y simple"What if I just... just a little-"
+PL "electricity"
+scene scribmeet00 with hpunch
+pause 0.3
+stop sound
+y shoked"Ouch!"
+scene scribmeet0
+stop music fadeout 2.0
+"A shock of energy zaps my hand away, making me come back to my senses. The coldest Winter wind surges through my body for just a moment."
+y hurt2"Brrr."
+Y "Really? An elaborate zap trap? I came here just to get pranked by the oldest trick in the book?"
+un3 "…"
+un3 "Huh…?"
+Y bored"Looks like I stumbled upon a childish Fae, ha ha, very funny, now how do I get out of here?"
+un3 "What…?"
+Y simple"I said how do I-"
+PL "wack"
+un3 "I HEARD YOU!"
+un3 "I meant…"
+PL "wack"
+un3 "HOW THE HELL ARE YOU ABLE TO RESIST MY CONTROL?!"
+PM "fivesteprhythm" fadein 2.0
+y confused"You're... trying to control me?"
+"The crystal starts to talk nonsense."
+Y "I did feel something weird seconds ago in my brain, and a chill, but it wasn’t a big deal. I have no idea what you’re talking about."
+un3"'I HaVe nO IdEA wHaT yOu'Re tAlKiNg AbOuT', BULLSHIT!"
+un3"Nobody has set foot in my chamber in years for the fear of being exposed to a single particle of my magic, and you’re telling me you’re somehow immune to my mind cont-"
+un3 "Control…"
+un3 "Could it be…?"
+y bored"Someone must’ve gaslit you, Fae, your magic must not be as impressive as you think."
+un3 "I’M NOT A FUCKING FAE YOU IMBECILE!"
+Y "Wow, you sound just like my sister."
+un3 "How many millennia old are you, child? Do not lie to me."
+Y "Millenia? Really? You’re asking that in a serious way?"
+un3 "Centuries?"
+Y "Lower."
+un3 "Decades…?"
+Y simple"Nearly two."
+un3 "So… you weren’t lying about energy manipulation then."
+Y shoked"How do you know about my powers?"
+un3 "I was not expecting all those things to be truthful…"
+un3 "Hmm."
+un3 "You truly are… unusual."
+Y simple"In a good way?"
+un3 "You can think that."
+un3 "But I do indeed like you, that is no lie."
+un3 "So young, so fresh, with a hint of uncertainty in every step. A true gamble on my part. I just hope it pays out, he’ll just have to forgive me."
+Y confused"What the hell are you bumbling about?"
+un3 "I’d like to bond with you further, if you don’t mind."
+Y bored"I mind so much that my head might start to expand from so much mind."
+un3 "Heh, funny play on words there."
+un3 "And can I blame you?"
+un3"It is a strange encounter, I admit."
+un3"And yet, hearing those words truly hurts."
+un3"I want to make this attraction of curiosity I’m feeling mutual, and because you impressed me, I will make you a deal you can’t refuse."
+un3 "For the low low price of…"
+un3"A body, your body, to be more exact, just in case your infinite wisdom misinterprets what I mean."
+Y "Usually people tell their offers before setting the price, but what can I expect from a talking rock?"
+un3 "I’M NOT- grrr…"
+un3 "Say, you do actually know who, or what I am, you’re just toying with me, aren’t you?"
+Y simple"Swear to God I’m not."
+un3 "Hmm, I thought for sure you’d realize from the hints, but no matter, in short I am a-"
+un3 "…"
+un3 "A Demon."
+Y simple"…"
+un3 "…"
+Y s"Seriously?"
+un3 "Absolutely."
+un3 "You… you look happy about that information. Happier than any normal person would. Did you finally realize?"
+Y ec"Yup."
+un3 "Great, and you’re taking it better than I imag-"
+Y smug"Demons are cursed with truth, they physically cannot lie, and if somehow they do, they will suffer major consequences."
+y "Which means I have a major upper hand here."
+un3 "My, you really did do your homework. That is very much true."
+un3 "Although it wasn’t what I was referring to…"
+un3 "So then you will know if the deal I’m about to make is true to its core."
+un3 "..."
+un3 "What’s happening? You’re visibly getting more and more excited by the second."
+Y ec"It also means… you can rate me, and it will be one hundred percent true!"
+un3 "Are you kidding me? You’re still thinking about that?"
+Y smug"I’m self-conscious but also confident that I’m above a five, so getting a Demon’s opinion on it would be so cool."
+un3 "I overestimated your IQ."
+Y sadsmile"Come oooon, please? Just a number, one through ten."
+un3 "…"
+un3 "Eight."
+Y laugh"YES!"
+Y determined"I did it, I’m above average."
+un3 "That’s just my opinion, not a fact. There are still people that will find you very unattractive."
+Y "Tasteless people."
+un3 "Can we go back to our deal…?"
+un3 "I hope I scored some empathy points after that."
+Y pf"We’ll see, what can you offer me, and what did you mean by ‘your body’?"
+un3 "Glad you asked, at last, so-"
+stop music
+Y simple"Hold on, I need to change the music back real quick."
+un3 "The what?"
+PM "unspoken"
+Y determined"There, speak your truth, Demon."
+un3 "Okay?"
+un3 "So-"
+Y determined"Not so fast."
+un3 "COME OOOON, KID!"
+Y "To make sure you aren’t lying, I’ll be the one asking questions."
+un3 "Sure, just make it quick."
+"He wants my body and will give me stuff in exchange. What would be the best questions to ask a Demon in this situation…?"
+Y confused"First off, what are you going to gain from this deal?"
+un3 "Hmm, putting the safety of the world before your own desires with this first one, ey? Not bad, I respect it."
+un3 "As I said, all I want is your body to be my host."
+Y simple"That’s a big ask."
+un3 "Not as big as it seems."
+un3 "Part of my conscious being will simply live inside you, and another part will remain here in this gem."
+un3 "Most of my feelings and part of my magic will go to you in the process."
+un3 "I will be able to feel everything you feel, see what you see, smell what you smell, and so on."
+un3 "In short, I gain a fraction of my freedom back."
+un3 "I haven’t felt the outside world in so long… I miss it."
+Y "What are you going to do with my body if you do get access to it?"
+un3 "Quite literally nothing to hurt anyone. See? I’m not lying."
+un3 "Without your consent, I will not be able to do much of anything, you’ll still be in complete control."
+Y "Huh. So you really just want to regain your senses."
+un3 "Precisely. Inside this gem I can’t even breathe. I’m eternally suffocating but without the pain. Like wanting to yawn but never getting it out."
+Y "That does seem like a bother."
+Y bored"Next up, what do I get from it?"
+un3 "A lot of fun, my dear new friend."
+un3 "My magic is vast. Of course you can’t use any of it yourself, but if you command me to cast magic, I could very much do so. With some limitations, like your magic and energy pools."
+Y surprised"What kind of magic?"
+un3 "Any kind of destruction that comes to mind, I can create."
+Y simple"That is one aspect I’m missing… seems like a sweet deal so far."
+un3 "So we sign the contract?"
+Y "Not yet, still got questions."
+Y pf"Like: are you evil?"
+un3"What are you asking?"
+y simple"If I accept your offer, will something bad happen to me or anyone else, at any point?"
+un3 "No."
+y "Simple, straightforward answer, not sure what else I expected."
+Y "Were you ever evil?"
+un3 "Heh."
+un3 "I suppose by your standards, yes, I was."
+un3 "I’ve done a lot of things your kind would frown upon, to say the least."
+Y "But you’ll never do it again?"
+un3 "I’ve learned my lesson, I’m not a fan of eternal prisons."
+Y confused"Next up, what are you doing in here? On school grounds."
+un3 "…"
+un3 "Pass."
+Y bored"The first one you refuse to answer, can’t even find a way to twist the truth, Demon?"
+un3 "I prefer not to answer, that’s all."
+Y "And I prefer not to gamble with demons. Good day."
+scene black with pushleft
+"I turn around and start walking away."
+un3 "W-WAIT!"
+scene scribmeet0 with pushright
+Y smug"Yeees?"
+"I don’t even know how to get out of here yet, but my little bluff worked better than expected."
+un3 "You’re a smart one, you surely figured I’m the one powering the Academy."
+Y simple"Yeah, but I need more details."
+un3 "Thousands of years ago, I was defeated and imprisoned in my own gem. It is being kept in this special room because of my powers that reach beyond my shackles."
+un3 "About a hundred years back, they found a way to harness my energy."
+un3 "Usually, there is someone to keep an eye on my door, but they seem to have left their post for a while, for whatever reason."
+un3 "In the meantime, I took the opportunity to lure you here, to hopefully get you to accept my offer. Before anyone comes."
+un3 "Satisfied?"
+y worried"So someone might be watching?"
+un3 "I'm positive they're not doing it now. But they could be very soon."
+Y simple"So we're both working on borrowed time?"
+un3 "Very much so, that’s why I’d like to be done with these questions already."
+Y "Fine, one last question then."
+Y "What is your end goal?"
+un3 "As much as I’d just LOOOVE to be the little toy of an inferior species, and that’s sarcasm not a lie, I want-"
+un3 "To be fully summoned again."
+Y worried"You… want your body back? At full strength?"
+un3 "Does that come as a surprise?"
+Y simple"Not really, the more I think about it."
+un3 "I already promised not to be evil or hurt anyone, even if I’m summoned. I just want to live."
+Y sad"But what do you want me to do about it?"
+Y "I can barely charge a phone with my powers, there’s no way I’m summoning a Demon."
+un3 "You’ll learn. I didn’t say you have to do it today or tomorrow."
+un3 "Are you satisfied with my answers?"
+Y s"I believe so, let’s recap:"
+Y "You’re an ancient Demon, thousands of years old with immense power, who was defeated and imprisoned here."
+Y "You gave up on your evil ways after a long self-reflecting session, and now you want nothing more than to feel something again."
+Y "You’re going to inhabit my body and help me on my journey with whatever I need, as long as I’m strong enough to handle your spells and will not act on your own otherwise."
+Y "When I’m strong enough, I’ll attempt to summon you, and if I manage to do it you won’t pose a threat to people in any way, and we’ll part ways."
+Y "Did I miss anything?"
+un3 "You… that was pretty much perfect, yeah. That would deserve a small clap, but… you know, I’m a rock."
+Y ec"Let’s change that."
+un3 "Are you serious? Are we really doing it?"
+Y sadsmile"Well, yeah, besides your convincing argument, I know listening to a Demon would be risky, but I have some demons in my mind that I’m fighting at the moment… and maybe you’ll be able to help."
+Y "I’m supposed to be enrolled in this super cool Academy for hunters, quite literally the best one in the country, if not the world."
+Y sad"And I don’t think I’m good enough to be here…"
+Y "Sure, the Headmaster saw something in me, I suppose, so that’s why I got recommended, but I’m sure I’m subpar compared to others."
+Y determined"So I’ll need ALL the help I can get, even if it’s from an evil Demon."
+un3 "Formerly* evil."
+Y sadsmile"That does ease my worries a bit."
+Y s"So what do I do? Sign a contract in blood?"
+un3 "Something like that. Just touch the gem and I’ll bond us together."
+un3 "That way, if you evict me from your body before I’m summoned, the shackles will rupture and you’ll die. Same thing if I disobey your orders for too long."
+Y "Seems reasonable enough."
+scene scribmeet1 with llongdissolve
+stop music fadeout 3.0
+PM "blizzard" volume 0.2
+"At last, I take a deep breath and look at the glowing crystal in front of me."
+"Is… is it starting to glow brighter?"
+"As if showing emotions of restlessness."
+scene scribmeet2 with dissolve
+"The voice does not dare speak with all this tension in the air."
+"Tension created by me, since I'm still a tiny bit on the fence about it."
+"Is it safe? Is it wise? Is it necessary?"
+"No, no, and yes."
+"So obviously, I continue on."
+scene scribmeet3 with dissolve
+PL "buildup"
+stop music
+"The glow gets ever so intense while the tip of my claw grazes its surface, and then-"
+PL "shatter"
+scene scribmeet4 with hpunch
+scene CGs3
+scene scribmeet4
+PM "heart" volume 0.9
+"Before I realize what I'm feeling or what's happening around me, my body gets hit with a wave of hot air that pierces my heart."
+"For a moment I feel heavy, tied down or chained to the earth beneath me, after that-"
+scene scribmeet0 with dissolve
+stop music
+"Relief."
+un3"Oh, man!"
+PM "unspoken" fadein 2.0
+un3"This is already so amazing."
+un3"Hey, can you take some deep, and I mean DEEP breaths for me?"
+"I find it weird, but I do just that."
+"It's not like it's hurting me."
+un3"That's the stuff..."
+un3"Hmm."
+un3"I can see now what you meant by 'the music' earlier."
+un3"Is this always playing in the back of your head?"
+y simple"Pretty much."
+un3"Fascinating."
+"Hoy."
+"Can you hear me?"
+un3"..."
+un3"Yes... yes I can."
+un3"Are you listening to me?"
+"So you can read my thoughts?"
+un3"Technically."
+"Can you read ALL my thoughts?"
+un3"Not all of them, no."
+un3"Just the ones you're not guarding."
+"That's sinister, and awesome!"
+"Can I see your face now?"
+un3"What?"
+un3"No."
+un3"What's wrong with you?"
+un3"You can't just ask a Demon to show their face."
+un3"Not so suddenly at least..."
+"Sorry, I just have a thing for seeing faces because of some dreams, long story."
+"Maybe after we get to know each other better?"
+un3"That's an acceptable compromise, maybe one day."
+y ec"Whenever you’re ready, I’ll be waiting."
+Y smug"For now, I’m just glad there are no side effects to this deal."
+un3 "About that-"
+Y angs"Oh COME ON!"
+Y "Couldn’t you tell me earlier?"
+un3 "Calm your tits, it’s nothing too serious. I just didn’t want to ruin my chances."
+Y angry"What’s gonna happen? My head explodes if I don’t have gay sex five times a day?"
+un3 "A less ironic form of that."
+Y simple"What?"
+un3 "My presence will sometimes amplify your Lust levels, making you… a bit hot in the head in already intense situations, so to speak."
+Y confused"Why? How does that even work?"
+un3 "Look, because I have no body, that would mean all of my usual needs and feelings would transfer to you. Since I’m a Demon, I don’t feel hunger, don’t need sleep and don’t feel much pain, but I sure do need some action from time to time."
+un3 "My own Lust will be amplifying yours at times. I can’t say how much or how often that will happen."
+Y simple"And that’s all?"
+un3 "Yes, that would be all."
+Y "Ok, I can live with that."
+un3 "Now, I’ll make the door reappear, I believe you have a gathering to get to. I’ll guide you to-"
+un3 "You’re not moving. What’s on your mind?"
+Y simpleblush"Oh, uhmm, I was just thinking…"
+Y "Earlier, when you said that you’ll ‘need my body’ I had something else in mind, not gonna lie."
+un3 "You were probably thinking of some painful possession, especially since this deal is so incredibly in your favor, but no, you lucked out."
+menu:
+y "Well, yeah, and-"
+"You’re right, let’s just get going.":
+Y smug"So far it does seem like I got my cake and ate it too. I won’t push my luck."
+un3 "By the way, that incredibly attractive man you’ve been dreaming about for the last couple of months? That was me."
+Y shoked2"AHSBHJFBKAEJKN- WHAT?!"
+Y pf"That explains so, so much."
+un3 "I was very shocked you didn’t realize sooner."
+Y "And no wonder you’re a Demon, you’re great at manipulation."
+Y simple"What’s your specialty?"
+un3 "You could say I’m a Demon of Lust."
+Y "That makes… so much sense, again."
+"The Demon snaps his fingers, and the original room replaces the void."
+un3 "Are you ready to go now?"
+un3 "There’s the door."
+jump afterscribblesdeal
+"I’d like to meet you in person.":
+$ renpy.music.set_volume(0.00, delay=0, channel='music')
+Y bleed"Dude, I wanna fuck you so bad it’s not even funny."
+un3 "W-what?"
+$ renpy.music.set_volume(0.50, delay=0, channel='music')
+Y awkward"I-I mean-"
+Y "Is there a way I could see you in person?"
+un3 "In person?"
+Y sadsmile"I know you don’t want to show your face to me, but could you describe your body? Or give me some kind of mental image I can work with?"
+Y "It might make our quote-unquote ‘bond’ grow stronger, at least in my eyes."
+un3 "I understand… you finally figured it out."
+Y confused"Figure what?"
+un3 "Very well. I’ll let you meet with me in person, but only for a little while."
+Y shoked"You can actually do that?!"
+un3 "Only as long as we’re in this chamber or inside a dream."
+stop music fadeout 2.0
+un3 "Here we go…"
+scene black with dissolve
+"This is it, I’m going to see a Demon for the first time."
+"Even on the news, on the rare occasion hunters fight a Demon, no camera survives the encounter."
+"I wonder what kind he is."
+"Incubus? Devourer? Devil? Ghoul? Furry? Scalie? Maybe even feral?"
+"My eyes get blurry, and the gem in front of me fazes out, being replaced by darkness."
+"Moments later, the Demon appears..."
+window hide
+pause 2.0
+PL "scrib"
+scene scrib1 at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+pause 4.0
+Y simple"…" with longdissolve
+un3 "..."
+y "..."
+Y bored"Are you deadass?"
+PM "fivesteprhythm" fadein 2.0 volume 0.6
+un3 "Don’t tell me it’s a surprise for you."
+Y angs"YOU’RE HIM?!"
+un3 "HOW THE FUCK DID YOU NOT CONNECT THE DOTS YET?!"
+Y screamblush"I don’t know! I’m stupid, okay?"
+un3 "It’s alright, I was mentally preparing for this outcome for some time now."
+Y blush2"I don’t understand. So the guy I’ve been seeing in my dreams, the one I’ve been talking to for months, was you?"
+un3 "Yup."
+un3 "And before you ask, let me explain."
+Y bored"Please."
+un3 "You already know I can’t quite use my powers in such a weakened state, but there are a few things I’m capable of."
+un3 "One of them is some lighthearted mind control, as well as creating bonds."
+un3 "More importantly, and this was the only reason I remained sane as centuries passed – Astral Projection."
+un3 "I’ve been jumping from dream to dream every night, visiting people and laughing at their nightmares."
+un3 "But when I found you… I didn’t expect you to be able to see me. Nobody could before."
+un3 "I was too shocked to speak or interact, but too intrigued not to come back."
+un3 "It turned out… having someone to talk about anything to me felt nice, even if it was a one sided conversation."
+Y hurt2"My head hurts so bad…"
+un3 "You’re not upset at me, are you?"
+Y sad"No… I don’t know exactly how to feel, but I think most of my emotions are somewhat positive right now, the ones I can process at least."
+Y blushmad"OMG… I told you like all of my kinks…"
+un3 "All four hundred and twenty-seven, yes."
+un3 "Quite extensively."
+Y "You took advantage of the rating one…"
+un3 "Guilty as charged."
+Y "You old pervert."
+show scribblush at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+un3 "Perv- PERVERT?!"
+y "PERVERT!"
+un3 "ME!?"
+Y "YES YOU!"
+un3 "I’M NOT THE ONE WHO KEPT TRYING TO REMOVE MY CLOTHES FOR MONTHS ON END EVERY NIGHT!"
+Y "THEN COVER YOUR MAN BOOBS, SLUT!"
+y "YOU COME INTO MY HOUSE UNINVITED, WEARING BARELY ANYTHING AND EXPECT ME TO BEHAVE?!"
+un3 "I’LL WEAR WHATEVER THE FUCK I WANT, YOU SHOULD CONTROL YOURSELF!"
+"Is he blushing? You don't see a Demon do THAT every day, heh."
+stop music fadeout 3.0
+Y simple"…"
+Y sad"Why didn’t you ever want to talk to me…?"
+hide scribblush at Zoom((1920, 1080), (0, 0, 1920, 1080), (0, 0, 3840, 2160), 0.0)
+un3 "…"
+un3 "I was scared…"
+Y worried"Of what?"
+un3 "It doesn’t matter."
+un3 "I just couldn’t bring myself to, until I met you in person and made sure you’re not just a crazy creation of my mind from so many years of isolation."
+PM "fivesteprhythm" fadein 2.0 volume 0.4
+Y simple"You’re gonna have to pay for that, you know?"
+un3 "Heh, you want to strike another deal, perchance?"
+un3 "Unfortunately for you, I don’t have much else to offer, our done deal already gives you everything I have."
+un3 "See how nice I am?"
+Y smug"You can do something for me that you’ve refused to do for so long…"
+un3 "What’s with that wicked grin on your face? Y-you don’t mean you want to-"
+Y "You know I always wanted to explore you in my dreams, now you can offer me that chance to make up for your silence."
+Y "It’s the only way you can regain my trust."
+un3 "You know what? Fine. I’d love to have your grubby little furry hands on me, come here."
+Y shoked"Woah, that was fast."
+scene scrib1 with dissolve
+"Excitedly, I get closer, a feeling of familiarity rushing over me. Even if he’s a Demon, it’s nice knowing he’s someone I’ve technically met before."
+"It looks like he’s serious about the offer, although I can’t see his face beyond the scribbles, he’s definitely confident."
+"I’m not going to lose my chance, here I go!"
+Y smug"HA! GRABBED YOUR-"
+Y shoked"Huh?"
+Y "I just went through?"
+un3 "Ha Ha Ha Ha."
+"He laughs like a billionaire on a golfing course."
+Y angry"Very funny. You lying bastard. Show your real self!"
+un3 "Hey hey, look, I didn’t lie about anything, and this is my real body."
+Y simple"Then why-"
+un3 "In your dreams I’ve been projecting my full being into them, and your bodiless mind could touch me, since we were basically made of the same thing."
+un3 "Now, part of me is inside you, so it is impossible to reach me fully until I’m either out of there, or… you get me my real body back."
+stop music fadeout 2.0
+"The Demon leans closer, whispering in a new seductive, deeper tone."
+un3 "So here’s our new, unofficial deal, dear mortal: You find a way to summon me, through whatever means necessary, and when I’m free, I’ll stick around for a while and make sure All. Your. Fantasies. Come. True. All 428 of them…"
+Y awkward"gulp, uhm… 27."
+un3 "Oh I think you just acquired one more."
+"He looks down at my crotch where I’m kneeling."
+Y simpleblush"Touché."
+Y "And no wonder you’re a Demon, you’re great at manipulation."
+Y "What’s your specialty?"
+un3 "You could say I’m a Demon of Lust."
+Y pf"That makes… so much sense."
+PL "cancel"
+scene scribmeet0 with llongdissolve
+"The Demon snaps his fingers, and the original room replaces the void."
+un3 "Are you ready to go now?"
+un3 "There’s the door."
+jump afterscribblesdeal
+label afterscribblesdeal:
+PL "dooropen"
+scene hallway with dissolve
+PM "steadybeat"
+"I walk out the highlighted door, and to my surprise, the room I exit is just a regular classroom, a normal door on the wall, where doors belong."
+un3 "I feel your sadness growing, why’s that?"
+Y sad"I probably missed the whole gathering by now… with all our talking."
+un3 "I wouldn’t be so sure."
+"I take out my phone and check the time, this day is truly full of surprises, only about three minutes have passed since I entered the strange room."
+Y surprised"That means I can still make it!"
+Y "But where is it?"
+un3 "May I create a marker for you?"
+Y "You know where it is?"
+un3 "I’ve been projecting all over this place while stuck in the gem, I know almost all the ins and outs, I was here when it was first constructed."
+Y happy1"Then yes!"
+scene hallway2 with dissolve
+Y simple"Thank you! Let’s go!"
+y"Hey so, what’s your name? I didn’t even think to ask."
+un3 "You just don’t learn, do you? No, I can’t show you my face and no, I can’t tell you my name. That’s Demonkind for you."
+y"I don’t need your real name; I just need something to call you."
+un3 "Just Demon is fine, I take pride in what I am."
+y pf"No, that’s boring."
+un3 "Are… are you calling my whole species boring?"
+Y s"How about Scribbles?"
+Y ec"Get it? Because of your scribbled face? I’ve connected the dots."
+un3 "You haven’t connected shit."
+Y s"I’ve connected them."
+un3 "It’s a humiliating name; it sounds like a pet."
+Y "Think of it as a familiar’s name."
+un3 "Tomayto Tomahto."
+Y "If you don’t tell me your real name, then you’ll have to be okay with what I come up with."
+un3 "…"
+Y ec"Scribbles it is then!"
+Y "And I’m Cody, but you already knew that."
+Un "Sure did, nice to formally meet you."
+"As I continue running, a small cloud of floating Scribbles appears near me. It’s quite funny looking, but cute."
+y surprised"Woah! Is that you, Scribbles?"
+Un sidee"Ughh, yeah, I suppose. I appear as you imagine me."
+Un "As embarrassing as the form takes."
+un bored"I'm already missing the eternal suffocation."
+un"I wonder if breathing is worth this torture and humiliation."
+Y simple"Your voice changed a lot too."
+un suspicious"I still have my sexy man voice, don't I? Please tell me that's the case..."
+y pf"It's more like a squirrel that smoked too many cigarettes..."
+un ang"WHY WOULD YOU IMAGINE ME LIKE THAT?"
+y sadsmile"Hey! It’s endearing, in a way, you don’t sound annoying or anything, so far. I like it."
+Y "The man voice went well with your other body."
+un bored"Fucking hell..."
+scene hallway4 with dissolve
+y ec"I hear them! There’s a crowd in that room there!"
+un "The one with the huge door that can fit twenty twinks your size lined up? Couldn’t have imagined."
+Y s"If they’re so loud that means they must’ve not started yet! Just my luck!"
+Un curious"Wait wait wait, are you going to be seen like THAT?"
+Y simple"What’s wrong with how I- oh, right. I forgot I’m still dirty from the hole."
+Un "Hole?"
+Y bored"Long story."
+Y worried"But where can I change? I have spares in my luggage but-"
+Un simple"I could clean you."
+Y shoked"You can do that?"
+Un "I can do lots of things, destruction is just my absolute specialty."
+"The little Demon did not know how much this was going to cost him in the future."
+Un suspicious"Huh? What the fuck do you mean?"
+Y simple"Sorry, don’t know what that was, an intrusive thought I guess, ignore it."
+Un "Hmmm."
+Un bored"So yeah, do I have permission to clean you?"
+Y "With a spell?"
+un eyeroll"No, with my tongue… of course a spell."
+un bored"I need your permission to cast it."
+Y ec"Then don’t let me stop you! Lick me up!"
+scene hallway4 with vpunch
+"The next second, a gust of wind goes through my clothes and fur, and suddenly, no more sticky feeling."
+"Actually, I think I'm cleaner than I was before falling in the hole..."
+Y ec"Thanks a lot!"
+Un bored"Don’t mention it. It’s just part of our deal."
+"Now let me just sneak in real quick..."
+scene black with llongdissolve
+stop music fadeout 1.0
+stop sound fadeout 1.0
+"I open the door very..."
+"very..."
+"slowly..."
+PL "creak"
+scene auditorium with longdissolve
+pause 4.0
+y pf"Stupid door…"
+PM "onenine" volume 0.4
+"The door creaks all the way, loud enough to stop some of the hubbub going on and turn a few heads."
+"Particularly, a large wolf surrounded by… fans? No. I think those are his Shardmates, hugging, touching, and looking up at him with adoring eyes."
+"He holds my gaze for an uncomfortable amount of time, enough for me to look away and land on a tiger with an even more intense glare."
+"He looks like he wants to make me dinner… his dinner, but shakes himself off and turns away, while his fur bristles and ears twitch."
+"My presence didn’t necessarily spark joy in him."
+Y awkward"Gulp, hope he’s a nice kitty."
+"Last and certainly not least, the weird cat I met in the woods! What was his name… Tar…tar…sauce? Oh yeah, Tartarus. He’s gleefully floating about. Being so small and in the back, he sure needs it if he wants to see anything above the crowd."
+"He smirks and waves immediately as he sees me."
+scene auditorium2 with dissolve
+"I really hope he stayed quiet about our incident."
+"I don't need the whole Academy to know I fell down a hole."
+"I'm glad there is someone I at least recognize, even if he's probably the weird guy of the Academy."
+"Although, looking around, most other people have quite eccentric clothing as well, he’s not alone, some very revealing, some just straight up bad, like, 'call the fashion police' kind of bad."
+"And some of them are borderline wearing lingerie with bells and whistles."
+"Summer just ended, so it is still pretty hot outside, but that's definitely cutting it close to the dress code limit!"
+scene auditorium3 with dissolve
+show cat20 with longdissolve
+"The cat floats slowly towards me and lands gracefully on his tippy toes."
+s"Hey there hole guy. Lucky you, they delayed the gathering, the headmaster got here just as late as you did."
+s"Although I doubt he fell in a hole as well."
+y bored"Hey crop top. Your trap did leave me a little raggedy, you know that?"
+show cat20confused
+s"You look fine to me. Good thing you brought spares."
+y awkward"Yeah, I sure did, that's what happened."
+y"I just changed."
+"I already forgot I got cleaned up..."
+un suspicious"Unappreciative bunch."
+"It's not every day a Demon puts spells on me, ok?!"
+hide cat20confused
+show cat20
+s "I’ll make it up to you in a big way for it, just after the gathering."
+Y ec"Oh, wow, thanks."
+s "We can talk about that later, for now, I’m really curious what this new guy has in store for us."
+Y simple"Oh yeah, it’s his first gathering too - probably why he was late."
+hide cat20
+show cat20smug
+s "Pff, Mr. Sebil was never late."
+Y "That’s the old Headmaster, right? I remember-"
+hide cat20smug
+show cat20
+s "Shhh! He’s starting! I need to know what the deal is with the new ‘test’."
+s "Let’s go closer."
+hide cat20confused
+hide cat20 with moveoutright
+stop sound
+stop music fadeout 2.0
+PL "entry" volume 0.2
+scene auditoriumscene with longdissolve
+show headmaster20
+show podium
+with longdissolve
+"I'm cut short by some loud music, and the grand figure of a lion."
+"He's... huge."
+"Seeing him was my main motivation to get here early."
+"Deathly silence envelops the room as his heavy steps echo on the stage."
+"I wonder if Mr. Mandrake commanded as much respect with his presence."
+"I wonder why he retired. He seemed very healthy for his age, and very into his job."
+Un bored"It’s very possible the higher ups wanted a lion over a rabbit to be the symbol of the most important establishment in the country."
+"That would be so racist if true."
+Un "You creatures are a strange and simple-minded kind like that."
+PM "orchestral2" volume 0.3
+hide podium
+show headmaster20talk
+show podium
+h "Good afternoon, distinguished guests, dear teachers, and beloved students."
+h "My name is Argus Kiraman, and it is my pleasure to welcome you to a new year at our prestigious academy."
+h "This will be my first year as Headmaster. Taking this shared experience into account, I do hope that both myself and the fresh talent present here today will get along well."
+h "I would like to extend my gratitude to the Student Council and Shard Leaders for their continued dedication."
+h "For handling the day-to-day challenges and assisting our newest arrivals in their new and magical journey."
+h "To the Teachers' Council and staff members, for their loyalty and tireless work."
+h "I hope that during my time in this position, we can all work together in harmony."
+"He seems very well-spoken for his first gathering."
+h "With that said, it is time to go over the academy's general rules and a brief history of Lakonia."
+"Some groans ripple through the audience as he says that."
+"I suppose this is the same speech every year. Most of the first years don’t seem too bothered, aside from my new cat friend."
+"The Headmaster pulls out a massive book, its cover adorned with gold—or some other yellow metal. It looks expensive but also ancient."
+y simple"Well, this is gonna take a while…"
+"He goes on about various rules - conduct expectations, disciplinary measures, and more - for about twenty minutes."
+"Detention is a popular punishment choice, although at its mention, many seem to chuckle to themselves and shoot some quick glances in this direction."
+"Even the headmaster almost slipped a laugh."
+"Since we’re all adults here, detention must be just a customary thing."
+"Another, more serious punishment is mandatory work around the city, essentially community service."
+"For a town so tied in its community that doesn’t sound too bad."
+H "You will receive various levels of punishment for misbehaving, being late to class, not doing your duties, and failing to meet a certain academic standard."
+H "Once you’re admitted into Lakonia, getting expelled is not an easy thing to accomplish, so you better be ready to pay for your mistakes up to your graduation."
+"Huh, that’s very interesting, although he didn’t seem too pleased saying that."
+"Everything else is fairly standard."
+"Your usual 'don’t bully others', 'don’t destroy academy property', and so on."
+"Public displays are forbidden as well, good to know, but behind closed doors relations are encouraged."
+"Now there’s something to get my full attention."
+"Despite everyone’s clear boredom, the cat, 'Tartarus' is beaming with excitement."
+"We look about the same age, so I’m guessing this is his first year too."
+"At last, the rules reading comes to a halt."
+"Everyone around us looks relieved, aside from the wolf from earlier whose ears drop, but who quickly gets a dozen hands petting his back to comfort him."
+s "The Shards! The Shards! He’s gonna talk about the Shards! Listen closely!"
+s "Especially to the one Shard that starts with ‘So’ and rhymes with ‘Forcery’."
+h "The first principle of sorting."
+h "As all of you must know by now, Lakonia Academy does not use the standard class system you are all accustomed to."
+h "Instead, we use a structure known as the 'Shard System.'"
+Y ec"Many Shards make a gem."
+s "Holy moly, I never thought of that!"
+"He looks quite awestruck at the small revelation."
+h "Our country focuses on four different Shards, each with their own unique properties, classes, rules, and goals to be achieved within them."
+scene sardine with longdissolve
+h "Slayer’s Shard."
+h "Their role is to eliminate Nightfallen threats swiftly and discreetly."
+h "They are also responsible for ensuring our protective barriers remain intact."
+H "They’re mainly dispatched alone or in small groups."
+H "Students are taught how to harvest the energy with utmost success from Nightfallen and refine their one-on-one."
+Y pf"As in… fighting ooor-"
+"The serious tiger from before actually smiles smugly, hmm, unexpected."
+scene sardinee with longdissolve
+h "Sorcerer’s Shard."
+h "They are typically assigned to work alongside Slayers or Defenders during missions."
+h "Their magic is highly versatile and applicable in many situations, though only a select few possess the raw ability to become true sorcerers."
+H "Through the years, the students will be working on improving whatever magical abilities they possess and find use for them in combat and daily lives."
+"The cat side-eyes me with a contained smirk, not very discreetly."
+scene sardineee with longdissolve
+h "Defender’s Shard."
+h "They are deployed in areas where protective barriers have yet to be established."
+"Like my uncle’s town just days ago!"
+h "Defenders serve as guardians, escorting travelers safely between barriers and ensuring security in high-risk zones."
+H "They are our healers, our peacekeepers, and protectors."
+H "You will learn to be empathetic, save lives, and do whatever is necessary for the sake of the world!"
+"The wolf from earlier sheds a tear. Geez, is it that serious?"
+scene sardineeee with longdissolve
+h "And last but not least, Summoner’s Shard."
+h "Summoners harness the power of defeated foes, binding them to gemstones and henceforth commanding them in battle."
+h"Their summons are invaluable assets in combat, hazardous tasks, and, most importantly-"
+h "A Summoner can learn to extract and manipulate a gem’s energy to power modern machinery, households, and even our protective barriers."
+H "Students do require a magic pool, but their magic skills are not as important - you’ll learn to expand upon that pool to share with the Nightfallen gemstones."

@@ -1,0 +1,2000 @@
+y bored"It's either no lunch for me, or lunch bought with my own money."
+th"Long line, huh?"
+show horse with longdissolve
+"The horse from yesterday approaches me."
+y"Sure is."
+y pf"uhm-"
+y smug"Therium, right?"
+th"Sharp memory."
+th"Or did I leave such a deep impression?"
+th"I know you did on me, Cody."
+y awkward"That's me."
+th"If you have nothing better to do, would you care to have lunch with me? my treat, of course."
+th"And I won't make a prince stay in line."
+"He gently picks my hand up."
+un simple"He's not beating around the bush."
+un bored"I'd say to just go for it, but your lack of power worries me too much to care about him."
+menu:
+"Should I go with him?"
+"Yes":
+$ Therium_points+=1
+y"I don't think my friend is coming anymore, so yes, I'd love to."
+hide horse with fade
+"I closed my eyes for just a second in embarassment, and Therium was gone."
+y confused"What the-"
+jump AidenArrives
+"I'll wait for Aiden":
+y awkward"I-it sounds nice, and I want to say yes, but I promised Aiden I'll wait for him here."
+hide horse
+show horse smug
+th"I see, so already taken."
+th"Don't think I'll give up just yet."
+hide horse smug with fade
+"I closed my eyes for just a second in embarassment, and Therium was gone."
+y confused"What the-"
+jump AidenArrives
+label AidenArrives:
+"Did he teleport away?"
+show tiger20awkward with dissolve
+a"Hey."
+un"Your boyfriend scared him away."
+"He's not my boyfriend!"
+"yet..."
+a"Sorry to leave you alone for the second time today."
+a"But I'm here now, and I remember someone said they're very hungry."
+y pf"I am, but there is a little problem."
+"I point at the line."
+hide tiger20awkward
+show tiger20smug3
+a"Oh, that? don't worry about it, we can just order something at a booth."
+y simple"Actually, I don't have money on me right now, so I'll just wait."
+a"Oh, you don't think I'll let you pay, do you?"
+a"My treat, payment for your time."
+a"And for not questioning me too much."
+"My stomach growls."
+y blush"How can I refuse such an offer?"
+a"So what will it be, pizza, sushi, tacos, pasta?"
+menu:
+un"I can't even express how much this choice does not matter..."
+"Sushi.":
+y"I'm feeling sushi."
+a"Can't go wrong with raw fish when we're right next to the ocean."
+jump Food1
+"Pizza.":
+y"I'm feeling pizza."
+a"What kind?"
+y smug"Meaaat lovers."
+a"You read my mind."
+jump Food1
+"Tacos.":
+y happy1"Tacoooos."
+a"Good choice."
+jump Food1
+"Pasta.":
+y"I wouldn't mind slurping on some spaghetti and munching on a meatball."
+a"Pasta it is."
+jump Food1
+"Tiger?":
+$ Aiden_points += 1
+y smug"Are you on the menu?"
+show tiger20surprisedblush
+"Aiden is taken by surprise."
+"Can't blame him, I surprised myself with this boldness."
+a"That, uhm-"
+hide tiger20surprisedblush
+show tiger20ec #eyes closed
+a"That's exclusive for the dinner menu."
+a"Heh."
+a"You know?"
+a"I'm glad you have a sense of humour."
+a"But also brains, unlike some other cat I won't name."
+y"Yes, that's me, the jokester."
+a"Heh."
+hide tiger20ec
+show tiger20smile2
+a"I'll go get us something."
+hide tiger20smug3
+hide tiger20smile2 with dissolve
+un"More like the fool."
+y simple"Might as well be."
+y determined"But just you wait, I'll win him over."
+jump Food1
+label Food1:
+show tiger20bored with dissolve
+"Aiden comes back with the food a minute later."
+"I've been scouting for empty seats, but no luck."
+y bored"Looks like we'll be eating standing up."
+hide tiger20bored
+show tiger20smug3
+a"Not if I can help it."
+"He grabs my free hand and drags me along."
+a"I know a spot, come"
+y surprised"Oh, guess I don't have a choice here, I'll follow my leader."
+y smug"Or, vice leader."
+hide tiger20smug3 with dissolve
+scene black with dissolve
+"We walk past other people at a rapid pace."
+"My hand is touching Aiden's fingers, his big and soft fingers."
+"Or touching might not be the right word, better said, his hand holds mine roughly."
+stop music fadeout 2.0
+"Making sure I can't let go"
+scene hilltreee with longdissolve
+PM "guitar" fadein 2.0 volume 0.2
+"He takes me up a hill, right outside the academy's gates, with the view of the ocean and beach right in front of us."
+show tiger20smug3 with dissolve
+a"This is still considered academy grounds, in case you were wondering."
+y simple"Is being out prohibited?"
+a"Not necessarily, but it is dangerous."
+a"Nightfallen are attracted by the academy's magic."
+"Aiden slowly lets go of my hand while we're talking."
+y"But I came through the woods, all the way from the road side."
+y"Haven't seen any."
+hide tiger20smug3
+show tiger20surprised
+a"Did you not get here on the main path."
+a"It's accessible by car."
+y awkward"Is-"
+y"Is the forest path not the only path?"
+a"..."
+hide tiger20surprised
+show tiger20ec
+"Aiden starts chuckling while covering his mouth."
+y smug"What's so funny?"
+a"I'm sorry, just-"
+show tiger20laugh with dissolve
+hide tiger20ec
+"He starts full on laughing."
+"I can't help but laugh along."
+"His big teeth on full display for the first time I met him."
+"And that sound is contagious."
+"I sit down on the grass in front of Aiden."
+y smileworry"What?"
+a"Did you really-"
+a"really not-"
+y laugh"I seriously had no idea."
+show tiger20smug with dissolve
+hide tiger20laugh
+a"I can just imagine a Nightfallen having its way with you."
+a"What a first day that would've been for you."
+hide tiger20smug
+show tiger20simple
+a"That didn't happen, did it?"
+y"No Nightfallen for me, but I did find Tate on the way."
+hide tiger20simple
+show tiger20laugh
+a"Oh, that's worse, at least a Nightfallen will offer you a good time."
+y awkward"I did fall in a 20 feet deep hole he made."
+hide tiger20laugh
+show tiger20bored2 #no eyes angry
+a"Oh... right."
+a"You did mention it before."
+a"..."
+a"I'll murder him."
+y awkward"Did I say 'his'?!"
+y"I meant."
+y"A random hole, and he was the one to get me out soooo-"
+y"Hooray Tate!"
+hide tiger20bored2
+show tiger20smug3
+a"I suppose that cat has his uses."
+a"Sometimes."
+hide tiger20smug3
+show tiger20smile2
+a"Hey, watch this."
+"He reaches his hand out in a dimensional pocket, taking out some soda drinks one by one."
+a"Thirsty?"
+y smug"Always."
+"We sit down underneath the tree on the hill."
+"Facing the neverending ocean."
+"Truly beautiful."
+a"So tell me more of your little misadventures."
+y"You asked for it."
+y"here is my entire life story."
+show tiger20smile2
+"I tell Aiden about some of the incidents from my previous schools."
+"And how I got into the academy in the first place."
+a"And then what?"
+"I explain a bit about how my powers are not very reliable, and I need a whole lot of energy and magic to cast spells."
+"Even if I'm mostly talking from what I've learned online, not from experience."
+"He seems very invested in my words, not looking away for a second."
+"I stop talking after a while."
+"After all, I want to know things about him too."
+hide tiger20smile2
+show tiger20simple
+a"About me?"
+a"Hmm, let's see."
+a"You know my position."
+a"My personality."
+un"That one's still a mystery."
+y smug"What about your powers?"
+y"Haven't seen you in action yet"
+a"Right, I should let you know, considering tomorrow we're doing team battles."
+hide tiger20simple
+show tiger20smug3
+a"And obviously we're partners."
+y blush"Partners, of course."
+y"I'd want nothing more."
+un"Smooooth."
+y worried"Wait, but I just told you I might be useless in battle."
+a"Another reason to have you by my side, I won't let anyone touch you."
+a"Besides, the key word is 'might'"
+a"You might be awesome."
+a"So about my powers."
+a"I have an affinity for any illusion magic and light manipulation."
+a"All smoke and mirrors, if you may."
+a"I can go invisible, blind my opponents, cancel their own magic etc."
+a"It doesn't sound like much."
+a"But everyone changes their mind when their magic is unavailable and all their senses are taken from them in the blink of an eye."
+y simple"That sounds scary."
+a"Heh, thanks for acknowledging it, I'll make sure to put on a show for you tomorrow in the arena."
+a"Now let's see, continuing the questionnaire."
+a"you know my father as well."
+y shoked"What?"
+hide tiger20smug3
+show tiger20simple
+y confused"I don't think I had the pleasure."
+a"But you saw him, didn't you?"
+"I'm trying to imagine the last time I saw a handsome tiger, that could resemble the father of this magnificent specimen."
+"But nothing comes up."
+y simple"Actually, I do not think so."
+a"Huh."
+a"I thought Haima gave it away before."
+hide tiger20simple
+show tiger20ec
+a"In fact, I thought you knew even earlier than that."
+a"I'm glad my father was not the reason you decided to spend time with me."
+y confused"I am very confused, why would that matter, and what did Haima say again?"
+hide tiger20ec
+show tiger20smug3
+a"Kiraman."
+a"They called me Kiraman."
+y confused"hmmmm..."
+y shoked"Kiraman, but isn't that?"
+a"The Headmaster's name too?"
+a"That one is the unfortunate soul to have me as a son."
+a"Or at least that's what he says nowadays."
+y"Is he..."
+y"you know."
+hide tiger20smug3
+show tiger20smug
+a"Gay?"
+y bored"Adoptive."
+hide tiger20smug
+show tiger20smug3
+a"Heh."
+a"Yes, obviously."
+a"For both things."
+y"Addresing the elephant in the room."
+y simple"Not to sound disrespectful."
+y"But why is he the new Headmaster?"
+y"Didn't someone else get elected last year after the old Headmaster retired?"
+hide tiger20smug3
+show tiger20simple
+a"All I know is that my father has been complaining about how this academy is functioning for years."
+a"Especially once I got in."
+a"The guy who won the election kind of..."
+a"Disappeared?"
+a"I'm not going to point fingers here."
+a"But whatever strings my father pulled to become Headmaster, he did it successfully."
+a"It's not my business really."
+a"Besides, we haven't been getting along lately."
+a"And by lately I mean the past three years."
+y"Why is that?"
+a"It wasn't my big dream to become a Hunter, unlike most people here."
+a"That's all I'll say."
+a"Enough about that boomer, next topic!"
+y simple"Let's see."
+y smug"What do you like to do for fun?"
+hide tiger20simple
+show tiger20smug3
+a"Fun?"
+a"Who has time for that around here."
+y"Aren't we having fun now?"
+show tiger20smile3 with dissolve
+hide tiger20smug3
+"Aiden looks into the distance for a second and smiles."
+a"Yes."
+a"Yes we are."
+show tiger20smile4 with dissolve
+hide tiger20smile3
+a"I-"
+a"I actually like to play the guitar sometimes."
+a"You might have seen one in my dorm."
+y smug"I couldn't miss it, it was so polished it was blinding me the whole time."
+y"I would love to hear you play sometime."
+if Aiden_points >= 3:
+show tiger20smileblush with dissolve #smileblush
+hide tiger20smile
+a"Heh."
+a"I never had an audience before."
+a"But fine, just this once."
+y happy1"Concert time!"
+scene black with dissolve
+stop music fadeout 2.0
+"He reaches once again into his dimensional pocket, this time it takes him a little longer to find it."
+PS "button"
+"But eventually he gets it out, it's bigger than I remembered."
+PS "button"
+a"Just don't laugh, it's been a while."
+PS "button"
+"I can't laugh when I never even touched one before."
+PS "button"
+"I give him a nod of encouragement."
+PS "button"
+"He nods back with a smile."
+PS "button"
+scene tigersongg with longdissolve
+"Aiden gets in position, places his fingers on the chords, looking somewhat nervous."
+"There is no amplifier or even a belt to strap it on."
+"It would be a raw electric guitar experience."
+PM "loveguitar" volume 0.9
+"And so it begins..."
+"It took me a little by surprise."
+"I was expecting to hear Rock, or even Death Metal."
+"But when he started to carefully caress the strings-"
+"..."
+"a calming, beautiful melody came out."
+"Slightly fast paced."
+"Enforced by the echo of the empty hill."
+"It reminded me of a love song."
+"After a while the sounds began to sound louder, more confident."
+"Aiden appeared to lose himself more and more into the notes."
+"And I, losing myself in memories."
+"My eyes were trying to focus on his masterful fingers."
+"But my mind was desperately trying to escape reality."
+"To get to the place and time this song was taking me."
+"It conveyed the exact feelings I had today."
+"The happiness of starting my new life at the academy."
+"The dread of not knowing if this life will last long."
+"And the weird emotions that started to flutter in my stomach since we got to this hill."
+"It made me realize just how much I have to learn."
+"And what a long journey still awaits me."
+"Aiden's eyes are closed the whole time."
+"He must feel the music running through."
+scene tigersongg2 with longdissolve
+scene CG4
+"Particles of light danced around him."
+"He is channeling magic unconsciously."
+"'light manipulation'."
+"I took a new position on my belly, holding my head with my arms."
+"Looking at him with adoring eyes."
+"Even the wind seemed to stop once the music started."
+"I'm obsessed by how in love Aiden looked while playing."
+"Maybe it's just such deep passion."
+"Or maybe it's because he finally has someone to perform for."
+"But either way, I can feel it is something personal to him."
+"So he has my utmost respect."
+"..."
+"....."
+"Hours passed by, maybe days, or years."
+"I do not care."
+"Me and Aiden are living the moment."
+"Unfortunately, all good moments end at some point."
+scene tigersongg3 with longdissolve
+"And that moment was when Aiden's fingers started to cramp."
+stop music fadeout 7.0
+"Biology ruined our magic moment..."
+a"So?"
+a"How was it?"
+PS"button"
+y cry"You're amazing." #here
+PS"button"
+a"I suppose if you say that through tears, that means I should either believe you, or it was just that bad."
+PS"button"
+y"ha."
+PS"button"
+y"The former."
+PS"button"
+"I get closer to Aiden and dare to hug him."
+PS"button"
+"We are becoming more and more affectionate, so for the first time, Aiden wasn't even surprised, or not TOO surprised at least."
+PS"button"
+"He didn't push me away, or flinch."
+PS"button"
+"But wrapped his arms around me."
+PS"button"
+jump evening
+else:
+hide tiger20smile
+show tiger20saddown
+a"I must apologize, but I haven't practiced in a long while."
+a"I doubt my fingers still hold."
+y simple"It's fine."
+y"I won't force you to do it."
+y"Maybe some other time."
+a"Yeah..."
+"Our lunch was done a long time ago."
+"Now we just chat idly."
+"We have no classes for the rest of the day, so we spend the time together."
+"I just tried to avoid the musical topic."
+"Even though there were a lot of awkward silence moments, we managed to make the time go."
+jump evening
+label evening:
+PM "guitar" fadein 2.0 volume 0.2
+scene hilltreesunset with longdissolve
+"I didn't even notice when the sky caught flame and the grass turned golden."
+"We watch the sunset and gossip for a while longer, while munching on a bag of pistachios."
+"Somehow we started talking about the people we would 'do'."
+"Is that a good idea considering HE is the person I try to do at the moment?"
+un"No."
+"Yes."
+"Well, no."
+"But what am I supposed to do?"
+"Confess?"
+"HA HA."
+show tiger20smug3 with dissolve
+y"Ok."
+show tiger20simple
+y"Haima."
+a"That one bites with no warning."
+y smug"Kinky."
+a"You'd think that, but it's really not."
+hide tiger20simple
+a"Besides, I like living too much to approach them."
+y"What about Merina?"
+a"That would never happen."
+a"Her standards are over the roof."
+a"but if somehow a miracle is peformed, then yes."
+y"Hmmm, Dallan's vice?"
+hide tiger20smug3
+show tiger202
+a"Chelsie?"
+a"Dallan is way too protective over her."
+a"So I'd rather not."
+hide tiger202
+show tiger20smug
+y smug"Tate?"
+a"Ha."
+a"Not in a million years."
+y confused"Really?"
+hide tiger20smug
+show tiger20smug3
+a"I might be exaggerating there, but he's too annoying, so no."
+a"Also, slut alert."
+a"It's another assumption of mine, didn't catch him in the act yet, but someone like him must have a lot of guys in his bed."
+y"Huh..."
+y"Thinking often about Tate's assumed partners?"
+y smug"That sounds just a little bit like jealousy."
+hide tiger20smug3
+show tiger20surprisedblush
+a"Don't be foolish."
+a"There are a million furs better than that idiot."
+y"Oh yeah? name one fast, the top of your head."
+hide tiger20surprisedblush
+show tiger20blush
+a"You."
+y blush"..."
+y"That's-"
+y"Cute."
+a"O-or anyone else really."
+hide tiger20blush
+show tiger20blushside
+a"Whatever."
+a"Which one's next?"
+y"A-alright, Dallan?"
+hide tiger20blushside
+show tiger20bored
+a"Sure."
+y shoked"Really?"
+a"He's alright."
+a"A little dumb for my taste, but he works."
+a"You have to admit he's generically attractive, plus muscular and well defined."
+a"Do NOT tell him I said that."
+y smug"About the dumb part or that you'd 'do' him?"
+a"About both, please."
+y"My lips are sealed."
+y smug"Last one-"
+y"Monty?"
+hide tiger20bored
+show tiger20angry2
+a"UGHHH."
+a"You don't even know who that is, do you?"
+y"Nope, but Haima did mention something."
+a"Can I be honest?"
+y"Of course."
+hide tiger20angry2
+show tiger20bored
+a"I would rather bang anyone previously mentioned, in front of the entire academy, than let Monty come in a 20 meter radius of me."
+y simple"Noted."
+un tease"Hey, that inlcudes you!"
+un"Don't you feel so good to be just a little bit better than what I presume is a sexual predator?"
+"Ignored."
+un"Heh."
+"After our little game was over, and we promised that the results will never spill out, we decided to head back before it gets dark."
+"By the time our lunch time was over, dinner was approaching."
+"This time, Aiden's stomach was the one begging for food."
+scene cafsun with longdissolve #here
+PM "lunch" fadein 3.0 volume 0.2
+y"Sweet, not a lot of people around."
+y smug"Maybe this time we'll actually get to sit down."
+show tiger20smug3 with dissolve
+a"You do need to experience the old, sticky chairs to know what academy life is like."
+"As we get closer, we notice that the line is way smaller than in the afternoon."
+a"Dinner doesn't have a set time around here, so furs come and go from 6 to 9."
+hide tiger20smug3
+show tiger20bored
+t"HEEEEY!"
+t"HEEEEEEEEY!"
+"Aiden groans at the sound of the new voice."
+show tiger20bored at left with move
+show cat20ec with dissolve
+show wolf20dead at right with dissolve
+t"Hey, Cody."
+t"Guess who got out of detention early."
+"This time, Tate looks like usual, while Dallan might fall over any second."
+d"..."
+d"Not-"
+d"Not true."
+d"I just didn't have the means to get him back."
+d"I've been chasing him for an hour."
+d"He found an opened window and jumped."
+hide cat20ec
+show cat20determined
+t"Your attempts of concealing me are futile, old man."
+"I come closer to Dallan and let him lean on my shoulder."
+"He's heavy, but I manage to get him to an empty seat."
+a"That sounds like an extension of his detention to me."
+hide cat20determined
+show cat20ec
+t"Oh Aiden, you are hilarious."
+t"Ever thought of becoming a comedian?"
+hide tiger20bored
+show tiger20iritated at left
+a"It's not a joke."
+t"There you go again!"
+t"Classic."
+"Aiden looked like he was getting ready to punch a cat, so I decide to grab his arm and calm him."
+y awkward"If we're all here, why not start dinner?"
+y"I wonder what the menu is for the evening."
+t"Yeah, let's do it, dinner is usually pretty awesome around here."
+t"Even if there are a bunch of restaurants around, students usually stick to the cafeteria."
+"We catch an empty table beside the window."
+"Me, Aiden and Tate grab some trails and get in line."
+"Dallan has his head on the table."
+d"You go ahead guys, I'll just."
+d"Keep this spot for you."
+y smileworry"Do you want us to bring you anything?"
+d"No, I don't feel like eating."
+d"Or maybe just some water, if it's not too much of a bother."
+d"And maybe a salad."
+d"Oh, actually, they have fresh lobster today, I won't be mad if you brought two of those here."
+y awkward"Ook, coming right-"
+d"And maybe some of that curry Ms. Dunstry makes, with rice."
+d"And obviously today's special, whatever that is."
+d"You don't want to miss on that, ever."
+y"..."
+y simple"Is that all?"
+d"Yeah, I don't want to make you carry too much."
+y pf"It's fine."
+d"In that case could you get a steak too? medium-rare please."
+d"Thanks again, you're the best."
+hide wolf20dead with dissolve
+hide cat20ec with dissolve
+hide tiger20iritated with dissolve
+"He then slams his head on the table and proceeds to lightly snore."
+"I get in line with two trays, I get myself almost everything Dallan described as well, but in way smaller portions."
+"Aiden sees me struggling and tries to help carry one of the trays, but Tate gets to me first and makes all three of our trays levitate behind us."
+"A certain tiger did not like that."
+"We get back to the table."
+"Dallan wakes from his little nap, and imediately starts eating."
+"Today's special was a nice bowl of Pho, very light, perfect to compliment our menu."
+show tiger20bored at left with dissolve
+show cat20 with dissolve
+show wolf20 at right with dissolve
+"As we sit down to eat, I realize I haven't yet told the other two I chose a Shard already."
+y smileworry"By the way, did I tell you that I joined a Shard?"
+hide cat20
+show cat20simple
+show wolf20simple at right
+t"What?!"
+d"You missed that part."
+hide cat20simple
+show cat20angry
+t"WHICH ONE DID YOU CHOOSE!?"
+y awkward"The Slayer's Shard."
+y"I thought it suits me best."
+show cat20bored
+hide cat20angry
+t"pff."
+t"Yeah right, more like you want some tiger coc-"
+PS "wack"
+hide cat20bored with hpunch
+show wolf20ec at right
+"Tate gets karate choped in the head for the second day in a row, but this time, he managed to not pass out."
+"So he just remained quiet, sulking in his seat."
+d"I think it's wonderful that you decided so fast."
+d"Hopefully it works out."
+y happy1"Thanks, I hope so too."
+"Aiden in the meantime, is eating his food silently."
+"I think this is a good time to have a personal talk with each of these three."
+"Or at least the ones I already have a good connection with so far."
+un"In public?"
+un"In front of the other two?"
+"Yep."
+un"I do not think you know the definition of 'personal'"
+un"But go ahead."
+if Tate_points >= 1:
+show cat20 with dissolve
+y simple"So, Tate, how come you know so much about the academy, aren't you a first year like me?"
+show cat20ec
+t"Ah, this is my first year studying here."
+t"But I lived here for three years."
+a"You mean you bothered* everyone in this establishment for three years."
+t"Ignore the striped one."
+t"And sorry, but that's all I'll say for now, you understand, right?"
+y"Yeah, totally, I understand."
+elif Dallan_points >= 1:
+show wolf20 with dissolve
+y"Hey, someone looks better."
+d"Yes, thanks to you."
+d"I just needed some energy, and this meal sure did the trick."
+y"I meant to ask, what's your story?"
+y"Where did you come from and how come you're a leader?"
+hide wolf20 with dissolve
+show wolf20ec
+d"Are you asking about my entire life story, Cody?"
+d"I would gladly share it with you, but maybe in a more private place, when we're alone."
+y awkward"Of course, that makes sense."
+else:
+pass
+show tiger20sweat at left with dissolve
+"Aiden looks a distressed, his legs are shaking beneath the table."
+y worried"Hey, are you ok?"
+a"FINE!"
+y"..."
+d"..."
+t"..."
+a"I mean, yes."
+a"I am ok."
+a"Was there anything else?"
+y"Uhm, well, I just had a question."
+a"Shoot ahead."
+y"I just wanted to know, how come you have so much free time, and still manage to do all your work?"
+"Aiden seems surprised by my question."
+a"Well."
+a"What can I say?"
+a"If you love what you're doing, then time moves slower."
+y"That does not really answer to-"
+a"Let's change the topic."
+show cat20ec with dissolve
+t"Oh come ooon."
+t"Tell us your secret."
+show wolf20 at right with dissolve
+d"I would love to know as well actually, being more productive sounds great."
+hide tiger20sweat
+show tiger20angryright at left
+a"Why don't the two of you mind your own business?!"
+hide cat20ec
+show cat20simple
+hide wolf20
+hide wolf20ec
+show wolf20simple at right
+hide tiger20angryright
+show tiger20angry2 at left
+"He looks at me with the same glare, I can see his eyes soften when meeting mine, then he sighs and picks up his half eaten tray of food."
+hide tiger20angry2
+show tiger20bored at left
+a"See you tomorrow, Cody."
+hide tiger20bored with dissolve
+t"Sheesh, someone got a Nightfallen stuck in his ass."
+d"That was unexpected."
+hide cat20simple
+show cat20smug
+t"So what do you guys think?"
+t"I bet he's secretly a time wizard."
+t"You know, like in Parry Hotter."
+d"Those don't exist."
+d"It doesn't make any sense."
+hide cat20smug
+show cat20bored
+t"That whole book makes no sense."
+t"And neither does that tiger."
+"The sun is no longer visible on the horizon, and stars started to appear."
+"We remain some of the last people in the cafeteria."
+"We talked for a bit about what happened today at practice, and we tried not to mention Aiden too much."
+y simple"I think we should go too, it's getting late."
+t"Yeah, ok, but don't you forget about tomorrow's team battles, got it?"
+hide cat20bored
+t"It's going to be sooooo fun!"
+hide cat20
+hide cat20ec with dissolve
+y happy1"Promise."
+hide cat20smug
+show wolf20simple at center with move
+show wolf20sadsmile
+hide wolf20simple
+d"And, Cody, if you could do me a favour?"
+y"Anything."
+d"Check up on Aiden for me, will you?"
+y"I was planning on it."
+d"Of course you were."
+d"You like him, don't you?"
+y blush"I-"
+y"Maybe."
+show wolf20ec
+d"I see."
+d"I'm just glad you're happy."
+d"Good night, Cody."
+y blush"Bye."
+hide wolf20ec with dissolve
+stop music fadeout 2.0
+scene dorm with longdissolve
+PM "guitar" fadein 2.0 volume 0.4
+"I wander alone through the dark streets."
+"Illuminated here and there by some street lamps."
+"The moon is now out as I enter the dorm's hall."
+y"Let's see, room 72."
+"I get to the 4th floor and look for it."
+y"There it is."
+"I stop in front of the door."
+y"The first look at my new home."
+y determined"I'm ready."
+"I scan my card, I open the door, the room is dark and quiet."
+scene dormroomnight with longdissolve
+"The room was modest, it looked a lot like my old room from home."
+"Just a bit more spacious."
+"There is a door leading to a bathroom with a shower."
+y smug"Sweet, at least I have my own bathroom."
+y"No attached kitchen like Aiden's room, unfortunately."
+"Or guest rooms."
+"Speaking of Aiden's room, I just realized that most of my stuff is still in his dorm."
+y"That's great actually."
+y"Now I have a reason to go and talk with him about what just happened."
+un"Actually, you don't."
+y worried"What?"
+y"What do you mean?"
+un"I have a task for you."
+y bored"It's night time, can't it wait until tomorrow?"
+un"I thought I told you to wait for the night to set then we can start my plan."
+un"You can not be seen."
+un"Or have you already forgotten?"
+y awkward"Oh no no, definitely did not forget."
+y worried"Wait, is it something illegal?"
+un"Is it considered illegal by your laws, if nearly nobody knows the place you'll go to exists?"
+y bored"I don't know, I'm not a lawyer."
+un"Then let's go."
+y"I ain't moving until I get filled in."
+un tease"Oh, I'll fill you alright, ahaha."
+y angry"Scribbles!"
+un bored"Fine."
+un"Do you remember how useless and pathetic you were at practice today?"
+y bored"How can I, you won't let me forget about it."
+un"The facts remain, that whatever the test will be, you will most likely not pass it."
+y"I feel so much better now."
+un"My power is very limited inside your body."
+un"So, to give you a little edge, we will go get a little artifact."
+y simple"What will it do?"
+un"It will help ME help YOU more efficiently."
+un"Growing your powers will take more than two days."
+un"So for now, we have to get you through that stupid test."
+un"So we can then focus on getting me out of my prison."
+y"That sounds..."
+y happy1"Perfect."
+y"So how do we get it without being seen?"
+y simple"And more importantly, in how much trouble will I be if someone finds out?"
+un"Nobody will find out if you're not caught."
+un"And about night guards."
+un"I don't have many ideas, that's up to you."
+y smug"You know?"
+y"I have a friend that uses ilusion magic."
+un tease"Ah, so your lust for tiger dick comes in handy after all."
+y bored"Don't say it like that."
+un bored"Whatever, let's go see him."
+un"Hopefully he won't ask for details."
+scene dormhall with dissolve
+stop music fadeout 2.0
+"I get down two floors, and stop in front of Aiden's room."
+"I can see light through the small door cracks, so I know he's not sleeping."
+PS "knocking"
+"I knock."
+PS "dooropen"
+scene aidenroomblur2 with dissolve
+PM "pianosoft" volume 0.6
+a"Hey."
+show tiger20smug2 with dissolve
+a"glad you showed up."
+"He leaned against the door frame, a smirk on his face."
+"He does not look mad anymore, at least."
+y awkward"Hey, Aiden, sorry to bother you so late, I just-"
+a"Wanna come inside?"
+a"I could use some help with a little problem."
+a"And something tells me."
+show tiger20smug4 with dissolve
+hide tiger20smug2
+"He looks me up and down, licking his lips."
+a"You have just what I need."
+y blush2"Uhmmmmm-"
+un ang"Abort!"
+un"Abort! you can not get seduced, do you hear me!?"
+un"Remember our goal."
+un"Sex is temporary, passing the test brings eternal glory."
+"SEX?!"
+"WHO SAID ANYTHING ABOUT SEX?!"
+"OMG, IS- IS HE REALLY?"
+un worried"No no no, I was just joking, promise."
+un"Focus."
+un"Your luggage."
+"Alright, alright."
+"I try to concentrate, and breathe steadily."
+y"A-actually, I'm very tired, I just remembered I left my stuff in the guest room."
+y"Do you think you could?"
+show tiger20ec with dissolve
+hide tiger20smug4
+a"But of course, anything for you, just a moment."
+scene dormhall with dissolve
+"He closes the door, and I hear another opening."
+"I hear his muffled voice and some shuffling inside."
+"In a minute the door opens again, and Aiden hands me my luggage back."
+scene aidenroomblur2 with dissolve
+show tiger20ec with dissolve
+a"Here we go."
+y"Thank you."
+y"Oh, and also, uhm."
+y"Can I ask a favour?"
+a"Sure thing, but I warn you."
+show tiger20smug4 with dissolve
+a"It will cost you."
+y awkward"I'll try to pay up."
+y"So you think you could make me invisible."
+y"I just don't want anyone to see me walking around at night."
+show tiger20smug2 with dissolve
+hide tiger20smug4
+a"I get it, say no more."
+a"But just between you and me, that kind of reputation can actually get you a lot around here."
+a"So being seen won't hurt you."
+y awkward"I'll..."
+y"keep that in mind?"
+PS "cancel"
+"He snaps his fingers once in my face."
+a"That should do it."
+a"Here."
+"Aiden starts to unbuckle his belt."
+"He takes it out completely, his pants still tight around his waist."
+"What is he-"
+"He holds the shiny, reflective metal part in front of my face, I look into it and see the wall behind me."
+a"It's the closest thing to a mirror I have at hand."
+a"But there you go, you're invisible."
+a"It should last about an hour."
+a"And about that debt, expect it to be collected sometime soon."
+y blush"Understood."
+a"Good boy."
+hide tiger20ec
+hide tiger20smug2 with dissolve
+scene dormhall with fade
+y"..."
+y blush"'Good boy'?"
+y"What the hell got into him?"
+un"No kidding, not even the extra lust from me can make you act like THAT."
+un"Animal."
+un tease"He reminds me of myself."
+y simple"Alright, we have an hour, let's go."
+un bored"Leave your luggage here."
+y confused"Why?"
+un"Because your smartass forgot to make it invisible too, you want people to see a rolling luggage with no one dragging it?"
+un"What's the point of being invisible then?"
+y simple"Good point."
+stop music fadeout 1.0
+y"I'll come back."
+scene campus1night with longdissolve
+PM"pianorelax" volume 0.6
+"I get outside, everything is quiet."
+"Except for the crickets singing."
+un"I will guide you, you just walk, try to avoid people even if you're invisible."
+"Got it."
+"I walk through the night, as silently as I can."
+"On my way I go past two security guards, and thankfully, the invisiblility spell is not letting me down."
+y"This is going pretty well."
+un"Oh, I expect you'll find a way to fuck this up, don't worry."
+y bored"Is that really all the faith you have in me?"
+y"Wow, what a friend you are."
+un"Just keep walking, and if we really get there with no problems, then you might just deserve a reward."
+y smug"That is tempting."
+"My mind kept wandering back to my moment with Aiden."
+"What even happened?"
+"Or what could have happened if I accepted his invite?"
+"Guess we'll never know."
+"Rounding up a corner, I spot Therium, the vice leader of the Summoner's Shard."
+"He's standing there, against the wall, looking at the stars, about 20 feet in front of me."
+show horse smug2 with dissolve
+th"I love nights like these, no clouds in the sky."
+th"The stars and moons are shining bright."
+un"What a freak."
+un"Let him blabber to himself, walk past him and make sure he doesn't hear your footsteps."
+th"It's the perfect time for romantic encounters."
+show horse with dissolve
+hide horse smug2
+th"Wouldn't you agree, Cody?"
+un"God damn it."
+y shoked"Wha-?"
+"He makes a couple of steps towards me as I try to get past."
+hide horse with dissolve
+show horse smugclose with dissolve
+"He goes straight for my jaw, holding my face somewhat gently, but firm enough to feel it."
+"He leans forward, holding my head and making me look into his eyes."
+th"Caught you, little shadow."
+y awkward"H-heeeey~"
+y"Uhm, so, Therium, what brings you around here?"
+th"I should be asking you."
+th"It isn't unusual to be outside at this hour."
+th"But invisible?"
+th"Suspicious."
+th"Weird even, some would say."
+y"I'm just shy and wanted a late night snack."
+hide horse smugclose with dissolve
+show horse smug with dissolve
+th"You don't have to make excuses, because frankly, it is not in my interest to get you in trouble."
+y smileworry"Phew, that's reassuring."
+th"But I do have one condition."
+un simple"If he asks for an organ, just say yes, trust me, I can deal with that."
+y awkward"A-anything."
+y"Uhm."
+y"As long as it's legal?"
+"He touches his gem earring, a faint blue trail errupts from it."
+show horse rose with dissolve
+hide horse smug
+"The next second, a blooming blue rose is summoned between his teeth."
+"He grabs it with two fingers and hands it to me."
+"Then whispered."
+th"Lend me your body, for but an hour."
+un scared"Oh no no, decline!"
+un"He can take out so many parts in an hour."
+un"Legs, arms, heart, everything."
+un"I can't help then."
+"I really doubt that's what he means, Scribbles."
+un ang"Whatever!"
+un"Your body is mine!"
+un"I'm not sharing it either way."
+menu:
+"I missed my chance to have some action tonight already, should I miss it again?"
+"Accept.":
+y blush"I suppose I'll have to accept the condition."
+y"I'll do anything I have to."
+y"Even if it means offering my body."
+"Therium looks taken aback."
+"He gives a light chuckle."
+th"So my attempt succeeded."
+th"I'm flattered."
+th"I didn't expect that."
+th"But I can't do this to you if your heart is not in it."
+th"Besides, being invisible on school grounds is not against the law."
+th"It's just a tad bit unconventional."
+y simple"oh."
+th"Rest assure, I'm not leaving you completely empty handed."
+if Therium_points >= 1:
+$ Therium_points +=1
+scene black with dissolve
+"Therium, crouches and kisses me tenderly on the lips."
+"His lips were hot, and not only in the sexy way."
+"I could feel his tongue slip into my mouth gently."
+"He moves his lips, doing all the work himself."
+"Can you blame me?"
+"This is the first real kiss I ever got."
+"It feels wrong to have it in the middle of the campus, at night, with someone I barely know."
+"Even if I did just agree to basically sleep with him."
+"And being invisible."
+"If someone sees him frenching the air they're going to have a laugh for sure."
+"After a couple of seconds he slowly moves away, leaving a trail of saliva between us that broke away as his head got farther away."
+scene campus1night with longdissolve
+show horse smug with dissolve
+th"You taste great."
+th"Who knows, maybe we'll continue this some other time."
+th"Good luck on your adventure, Cody."
+hide horse smug with fade
+"And he's gone."
+"My legs feel weak, shaky."
+"My face is burning up and my heart is racing."
+"My invisibility still stands, but does it even matter, if anyone can hear my heartbeat from a mile away?"
+else:
+$ Therium_points +=1
+hide horse rose with fade
+"I blink and he's gone."
+"The same as earlier in the cafeteria."
+"Didn't sound like a teleportation spell."
+"I look around and see him turn the corner at high speed."
+y simple"So he's just very quick."
+"I look down in my hand after a second."
+"And see the beautiful blue rose he summoned."
+y blush"interesting guy."
+"The rose starts to slowly fade away, as Therium gets farther away."
+"bright blue particles surround me and tickle my whiskers."
+"The transparent flower makes me feel warm in the chilly night air."
+jump AfterTherium
+"Decline.":
+y simple"I'm sorry, I'm just not that kind of guy."
+y smug"Try again later."
+y"but under normal circumstances."
+"He gives a light chuckle."
+th"I knew you'd say that, and I don't blame you."
+th"It was a long shot."
+y"Sooo?"
+th"Oh, no, don't worry, even if I wanted to tell anyone why would you get in trouble for walking around the campus?"
+th"They might find it weird you're invisible, but it's not against the law or anything."
+th "Then this is where our meeting ends."
+th "Pity, it could've been quite romantic."
+hide horse
+hide horse rose with fade
+label AfterTherium:
+un bored"I'm surprised he saw you."
+un"Or maybe just sensed you."
+un"Anyway, let's get a move on."
+un"We're pretty close."
+"We walk between some more buildings, and even through some bushes."
+"Because walking around them 'wOuLd jUsT wAsTe MoRe tImE'."
+scene campus2nightt with dissolve
+"Finally, we get to a staircase, it is behind the main building."
+"And truly, without the demon's shortcuts, I don't think anyone would ever get here without specifically looking for this place."
+y simple"So, what is this place?"
+un"Nothing yet, you have to say these words in front of the stairs."
+un"'Aperi, deus tuus senex hic est'."
+un"But first, I'll make a dampening bubble around here."
+stop music fadeout 3.0
+"He does just that and I feel a lot of energy leave my body, but the next second, absolutely no sound can hit my ears anymore."
+"Even the crickets stopped, and the wind and the rustling of tree branches."
+"It was an eerie experience."
+un"Now repeat those words."
+"I pride myself in a pretty good memory, so I repeat the words perfectly."
+"As soon as I'm done."
+PS "stonedoor"
+"The stairs start rotating upside down."
+scene stairs with fade
+"The steps that went upwards until now are now making path into a dark pit."
+"Pitch black."
+un"You could work on your pronunciation more."
+y"Really?"
+y"I thought I did good."
+un"Decent."
+y simple"Soooo."
+y"am I going to hell?"
+un"Obviously, everyone is, heaven is just a story to make you mortals feel-"
+un simple"Oh wait, you meant right now?"
+un"No no, just a cave with ancient trinkets and artifacts."
+y bored"Gee thanks for spoiling the end of the season, now I know what happens after death."
+"I take some careful steps down."
+"For once, my weak powers come in handy."
+"I create a little energy ball that shines brightly and start my descent."
+PM "dark" fadein 3.0 volume 0.2
+"The pit is not as deep as I thought, the darkness is just thicker than usual, like dark mist."
+scene cellerr with dissolve
+"We get to a long corridor."
+"the walls are similar to the ones in the academy itself."
+"On both sides of the corridor there are pedestals filled with items."
+y simple"So, what are we looking for?"
+y"And what are all these?"
+un tease"Ah."
+un"My old toys, I'm glad to see they're still kept well, although it looks like some are missing."
+y"So you were rich?"
+un simple"Sure, let's say that."
+"Indeed some of the pedestals were empty."
+un"We are looking for a medallion."
+un"In the shape of a diamond."
+un"This school's emblem in fact."
+scene crystalball with longdissolve
+"I look around, the nearest object to me is a crystal ball the size of a beachball."
+un simple"That's my All Seeing Orb."
+y simple"How does it work?"
+un"You just have to say 'Reveal to me' and the name of the person or object you want to see."
+y shoked"Can I try?"
+un"Don't see why not, if we were to be caught, it wouldn't be bacause of this."
+y simple"Will it work if I don't know their last names?"
+un"As long as there is no other person with the same name, and you specify where they are."
+y"Alright, that works."
+menu See:
+"Reveal to me-"
+"Tate":
+y"Tate, Academy of Lakonia."
+"The ball lights up."
+"In seconds, the image of a cat appears."
+"He's in what I assume is his dorm room."
+"But there are an abnormal amout of pillows."
+"He's covered in pillows, there are pillows on the ground."
+"I'm not sure he has a bed, I think those are all pillows."
+"Quite a lot of stuffed animals too."
+"Most of them looking like common Nightfallen or dragons."
+"The only visible part is his face."
+"Not even that, just the snout."
+un tease"It would be funny if he suffocated to death."
+y bored"That would be anything but funny."
+un"Hey, who knows."
+un"If things went a little different maybe you'd be there, cuddling between those pillows too."
+un bored"And dying together."
+un tease"Isn't that romantic?"
+y blush"Yeah-"
+y simple"I mean, without the dying part."
+un bored"Fine, moodkiller."
+un tease"Wanna spy some more?"
+jump See
+"Dallan":
+y simple"Dallan, Academy of Lakonia."
+"Dallan appears as an image inside the ball."
+y simple"It's late, but he's not sleeping."
+y"In fact."
+y"I believe he's still inside the building, not even in his dorm room."
+y"Dallan looks tired"
+y"The only light shining is the moonlight, not even a candle or a lamp."
+y"He's just bent over some papers, why didn't he do that in the day time?"
+un"Because he had to take care of someone's detention."
+un"Or because he would rather spend the days with you and nights working."
+un"Maybe if things were different."
+un"You could've kept him busy in the night too, heh."
+y blush"Maybe."
+un"Ok, who's next?"
+jump See
+"Therium":
+y simple"Therium, Academy of Lakonia."
+"The orb starts glowing."
+"It shows Therium's face from up close, he's smiling with his eyes closed and hands ove his head."
+"The orb slowly zooms out."
+"It appears he's on a bed, no longer outside, ready to go to sleep."
+"As the image gets further, I realize he's not wearing any clothes, maybe just underwear?"
+y simple"..."
+y blush"Nope, not even underwear."
+"Not only is he naked, but his member is out, semi erect, resting on his stomach."
+"If I were to estimate, I'd say it's about ten inches long at the moment, and probably bigger when it's hard."
+"The smile must be of satisfaction, it seems like he just finished his, uhm."
+"Business..."
+"Looking closer, I notice the white liquid against his white chest and belly fur."
+"Completely covering him."
+un simple"Damn, would you look at that."
+un tease"Just imagine, all that could've been inside you right now, if only you insisted on going with him."
+un"Man, I actually wish to see that."
+un simple"Anyway, continue?"
+jump See
+"Aiden":
+y blush"Is it a good idea to spy on Aiden right now?"
+un"Why would it not be?"
+y"Well, he seemed very..."
+un tease"Horny?"
+un"In the mood?"
+y"Y-yeah, something like that."
+un"That's just another reason to do it!"
+un"See him naked for the first time?"
+un"Well second, actually."
+un"So hell yeah, go for it."
+y"Fine."
+y"Reveal to me, Aiden, Academy of Lakonia."
+"The orb does not respond."
+y simple"Hey, why is it not working?"
+un bored"Hmm, no idea."
+un"You know his last name, don't you?"
+un"Try that."
+y simple"Reveal to me, Aiden Kiraman, Academy of Lakonia."
+"Nothing."
+y angry"Reveal to me, Aiden Kiraman."
+"The orb is quiet."
+y"Did it ever do that when you were using it?"
+un"Yes, but I never had the time to figure out every little problem about it."
+un"Just leave it."
+jump See
+"I'm done":
+y simple"I think we should get going."
+y"That medallion won't find itself."
+un"Smartest thing you've said in a while."
+jump Aftersee
+label Aftersee:
+scene cellerr with dissolve
+"After the crystal ball, I see five rings, arranged in a semi circle on a pedestals."
+un"Those give you elemental powers."
+un"But it's better to not touch them."
+y worried"Aww, but I want more powers."
+un"And how do you explain developing a bunch of elemental affinities overnight?"
+y bored"Fair."
+"The next pedestal had a big cylinder object on it, around four feet long and one wide."
+y simple"It has a lid, what is it?"
+y"Can I open it?"
+un simple"Oh yeah, you'll like this one actually."
+un"It's an incense powerbuff, makes you permanently stronger by smelling it once."
+y shoked"Oh wow, how much power we talking about?"
+"I get the lid off, and I can already tell it is a smell based item, based on, well- the smell."
+un"A decent amount."
+un"Go on, bury your face in there."
+y smug"Don't mind if I do."
+un"Oh, trust me, I don't mind."
+"I close my eyes and inhale deeply, the walls of the cylinder are cushioned so my muzzle can fit all the way and feel comfortable."
+stop music fadeout 3.0
+un"Go on, take a deeeep breath."
+"The inside smells somewhat musty, it has a weird aroma, intoxicating even."
+"Hmmm, acidic...?"
+"Cushioned - walls."
+"Soft, cylinder, hole..."
+"'Toys'..."
+PM "late" volume 0.3
+"I get the thing off my face quickly and slam it in the ground."
+y angry"You fucking dick!"
+un tease"HAHAHHAHAHA ahha."
+un"I can not believe you did it."
+y"Was that what I think it was."
+un"My old fleshlight?"
+un"Yup."
+un"You should feel honored, it was the best in my collection."
+un"Besides, I can feel your erection, remember?"
+un"I know you liked it."
+y blush2"It does not mean I liked it."
+un"Heh, sure."
+y bored"If you feel everything I experience, doesn't that mean you also smelled your own used fleshlight?"
+un bored"..."
+y smug"Well?"
+un ang"Fuck off."
+y"Oh wow, so used to the smell of your own cum you don't even realize you're smelling it, huh?"
+y laugh"Why do you have that anyway?"
+y"Have problems getting bitches?"
+un ang"WHAT?"
+un"Of course not."
+un"I had all the bitches back in the day."
+y"Of course grandpa."
+y"That fleshlight stank of virgin."
+un sad"Find the damn medallion already."
+stop music fadeout 2.0
+"The demon keeps silent, but I can feel his angry mumbles."
+PM "pianosoft" volume 0.4
+"I walk further in, ignoring most other items."
+"Don't want to be tricked into using some more of his old toys..."
+show medallion2 with dissolve
+"I finally see the medallion, hanged in a corner."
+"A diamond shaped, golden crest."
+"It had a chain before as far as I can see."
+"But it looks broken now."
+y simple"Hey, is this it?"
+un simple"Yes!"
+un"Get it and let's go."
+"It breaks my heart to leave all of these OP items, but I really don't want to get in trouble."
+"For owning ancient, forbidden relics."
+"As soon as we get out, the path we came through starts closing."
+"At least we won't have to worry about that now."
+scene dorm with longdissolve
+PM "pianorelax" volume 0.3
+"I go back to the dorm."
+"Nothing out of the ordinary happened on the way here."
+"Except that my invisibility expired as soon as I got inside."
+"I didn't realize an hour passed already."
+"But it did not matter."
+y"I'd say that was a success."
+scene dormhall with dissolve
+"I walk up the stairs to my floor, I round the corner and-"
+"I see Aiden closing my door."
+"He flinches as he sees me."
+show tiger20surprised with dissolve
+a"Cody!"
+a"Good, uhm."
+a"Good evening?"
+un bored"You forgot to lock the door doofus."
+a"What are you doing so late ouside?"
+y simple"I was just getting some fresh air."
+y"were you looking for me?"
+hide tiger20surprised
+show tiger20awkward
+a"Yeah."
+a"yes, I was, I noticed your door was unlocked and nobody was responding so I decided to let myself in."
+a"I hope that's not too much of a problem."
+a"I was just worried."
+y happy1"Not at all, I'm glad you care."
+"Awwww, he cares so much."
+un"You'd let a murderer lure you into a van if he complimented you once."
+"Depending on the compliment."
+hide tiger20awkward
+show tiger20bored
+y"So what did you need me for?"
+a"Right, I have to tell you that part now too."
+a"We-"
+show tiger202
+a"Er, I-"
+hide tiger202
+show tiger20awkward
+hide tiger20bored
+a"I obviously came to bring your luggage, that you left outside my door."
+y awkward"Ohhh, I completely forgot."
+y"I was sooo tired, you know?"
+y"I must've forgotten it there."
+"We stand there with awkward expressions facing each other."
+y simple"So where is it?"
+a"..."
+a"I don't have it on me, because-"
+a"I wasn't sure why you left it so I didn't want to fondle with it."
+a"So I came to ask."
+a"Do you want me to bring it?"
+y happy1"That would be awesome, thanks."
+a"Right, I'll get to it, see you in a bit."
+hide tiger20awkward with dissolve
+y simple"Good, he didn't press me further."
+un ang"BECAUSE HE HAS SOMETHING WORSE HE'S HIDING!!!"
+un"I swear, you mortals are as stupid as rocks."
+y bored"I do not care, too tired."
+stop music fadeout 2.0
+
+y"I wanna try my new bed."
+scene dormroomnight with dissolve
+PM "nightsounds" volume 0.4
+y bored"I'll just leave the door unlocked for Aiden, hopefully no thief or murderer decides to get in."
+y"At least the room looks well taken care of, but the bed sheets are kind of wrinkled."
+y"Whatever, can't be surrounded by hot guys AND have smooth sheets."
+y"That's too much."
+"I jump face first into the bed, arms spread."
+y"Finally."
+y bored"Hmm, what's this?"
+"My hands pick something from the bed."
+"My mind instantly went to an insect, which almost made me jump from the bed."
+show rosepetal with longdissolve
+"But it was not."
+"It was a red flower petal."
+y confused"Why is this here?"
+y"Did the room have flowers in it?"
+un"The petals are fresh and there are no flowers in the room at the moment, so I'd say no."
+y bored"Whatever."
+"I throw the petal away."
+y"That's a mystery for future me, day time me."
+"I close my eyes and go to sleep."
+"One minute passes, I turn to my side."
+"Another minute goes by, I take off my socks."
+"Another one, and I turn my pillow on the cold side."
+"And anoth-"
+un"Ok, what the hell are you doing?"
+un"You kept whining about how tired you were, so fall asleep already."
+y sad"I'm just..."
+y"Too nervous."
+y"And I have questions."
+un"*Sigh*"
+un"Ok, I'll listen for a while."
+un"What are we working with?"
+y simple"Well, first off, about this medallion, what does it do exactly?"
+un"It absorbs energy and magic from anything or anyone the wearer touches."
+un"That way, all you have to do to win in a fight is touch people."
+un"The perfect strategy for a pervert like you."
+y angry"Hey!"
+y bored"that's fair actually."
+un"So finally you'll be useful."
+un"I will spend some of that energy to help you as well."
+un"If I feel like it."
+y"Thanks."
+y"That is... reassuring?"
+un simple"Anything else?"
+y simple"Yeah."
+y"Uhm."
+y"Do you think I'm hot?"
+un bored"What?"
+y"Like, am I attractive?"
+un"Where did that come from?"
+y"It's just that after the mixed reactions I kept getting today and yesterday."
+y"I was wondering what an impartial person might say."
+un"I do believe you're considered conventionally attractive, yes."
+y"Considered by whom?"
+un"By this era's standards?"
+un"As far as my knowledge goes from the media I consumed so far,
+attractive people are more privileged."
+un"The fact that you even survived
+a day in this place with your skills says a lot."
+y bored"You're good at insulting me without making me feel insulted."
+un tease"You're welcome."
+y simple"What were the 'attractive ones' in your times?"
+un"I was in the top of the chart, of course."
+un"But we'd fuck anything that moves, not many standards were reached."
+un"So, to be fair, your kind did a good job on that aspect at least."
+y smileworry"On behalf of all mortals."
+y"Thank you, it makes me feel better."
+un simple"Heh, alright kid."
+un bored"And if we're on that topic, do you think-"
+un simple"Kid?"
+y asleep"*Snooooore*"
+un bored"At least he fell asleep."
+un"I guess I'll go watch some more of that TV he has in his brain."
+un"I wonder if those two are still 'on a break'."
+un"Honestly, the male is obviously in the right."
+un ang"They WERE ON A BREAK."
+un"How is that even an argument."
+scene latertn with longdissolve
+"Later that night."
+scene dormhall with longdissolve
+show tiger20angry with longdissolve
+PM "pianoserious" fadein 4.0 volume 0.3
+a"I can not believe you'd pull something like that on me."
+a"And people say I'm the irrational one."
+un2"Nobody says that, they just think you have anger issues."
+un2"Which is true, technically."
+un2"and relaaax dude, everything would've played out fine, if you didn't intervene, of course."
+un2"man, and to think I almost got that ass..."
+a"You didn't 'almost' get shit."
+
+a"You almost ruined your image."
+a"Plus, didn't I tell you I made him INVISIBLE for an hour?"
+a"How did you even expect to see him?"
+un2"I have an imagination, don't I?"
+un2"And invisible holes are still prefectly fine."
+a"Idiot..."
+hide tiger20angry
+show tiger20bored
+un2"That's your opinion"
+a"*sigh*"
+a"You dumb horndog."
+a"Did you at least get your clothes before we exited the room?"
+hide tiger20bored
+show tiger20simple
+un2"I'm not wearing any."
+a"So..."
+a"You came all the way here naked?"
+un2"Pretty much."
+hide tiger20simple
+show tiger20bored
+a"it's just a matter of time until he realizes, if he didn't already."
+a"Damn it, and I'm not even sure I managed to pick up all of your stupid rose petals."
+un2"Yeah yeah, whatever."
+un2"It was bound to happen sooner or later."
+un2"now for the real question, why in the name of the Devil, did you not use the invisibility spell on yourself
+like me?"
+un2"Ohhh, don't tell me, you WANTED to get caught."
+hide tiger20bored
+show tiger20blush
+un2"I get it."
+a"You know me better than I know myself, so you know that's not true."
+un2"Just let me have some fun, if I couldn't do that with our new friend."
+hide tiger20blush
+show tiger20angry
+a"Your words keep making me angrier, you know?"
+un2"Oops, we don't want that to happen."
+un2"You know what, let's just go reset, before we do something we might regret."
+a"Smartest thing you said tonight."
+un2"But seriously, why did you not go invisible?"
+a"You're lucky I can't see you, or your face would be mashed potatoes."
+un2"*Gulp*"
+hide tiger20angry
+show tiger20simple
+a"I'll go get the luggage."
+hide tiger20angryright
+hide tiger20angry
+hide tiger20simple with dissolve
+a"So..."
+a"Six hours is the limit, let's keep that in mind."
+a"It's more than I expected."
+a"I think it's time to just tell him..."
+stop music fadeout 3.0
+scene black with longdissolve
+scene thursdayy with longdissolve
+PS "alarm" volume 0.6
+"I wake up in the morning before my alarm clock."
+scene dormroom with dissolve
+"Somehow I feel well rested even on five hours of sleep."
+stop sound
+y"I wonder if Aiden is up yet, I should go see how he's doing."
+PM "steadybeat2" fadein 3.0 volume 0.5
+y bored "Or maybe I should make HIM come to me."
+y"Hmmm, what do you think Scribbles?"
+un"Don't care, never did."
+y happy1"You're right, If I want to get our relationship to the next level, I should not wait around."
+un simple"Oooooor, we could do something ACTUALLY useful, like test out how your fighting style is coming along."
+un"With the new buffs."
+un bored"Maybe this time, you won't take a ball in the gut while running at a dummy."
+un ang"You know?"
+un"do the stuff you came here to do!"
+y smug"Pfff, that's all in the past, now my main goal is to find love."
+stop music
+y scary"And you will NOT make me lose my chance, understood?"
+un scared"P-perfectly."
+PM "steadybeat2" fadein 2.0 volume 0.6
+un worried"wow."
+un"I actually felt fear for a second."
+y smug"Let's go now, I have a date with a tiger."
+y"And by that I mean a casual meeting, but you know how it is."
+"I didn't bother taking my clothes off last night, so I don't have to worry about getting dressed."
+"I'm about to go fight, so no reason to take a shower either."
+"All I need is some breakfast aaand-"
+y happy1"Oh hey, Aiden brought my luggage, I was just thinking about it."
+"I take some deodorant out, just because I don't shower does not mean I have to smell like a musty animal."
+"On top of the luggage is a note."
+"'Cody, I left this note in case you didn't check your phone, I must apologize for last night, I'll be waiting for you right outside the building."
+y shoked"Shoot!"
+y"I forgot I even have this thing."
+"I check my notifications, thankfully the only one there is Aiden's message, the same as on paper."
+y pf"Hmmm."
+y"I am not lying when I say I don't remember for sure what he wants to apologize for."
+un simple"We caught him closing your door when we got back, he was being a creep."
+un"And suspicious."
+y"Now, why would he do that?"
+un bored"You refused his invitation to fuck yesterday, he probably wanted to try again."
+y"But chickened out? It makes no sense."
+y"But if it is true."
+y simple"that means..."
+un"That YOU should be the one to apologize? agreed."
+y bored"Don't gaslight me."
+y"It was NOT my fault for saying no."
+y simple"But for our sake, I will apologize nonetheless."
+y"What should I even say?"
+y"'Sorry, the demon inside me cockblocked you?"
+un tease"Sure, let's go with that."
+y bored"No."
+scene dorm with dissolve
+"We walk in the main lobby, I decided to just speak my mind to Aiden, no brain, just heart."
+"The door is open, the sky is still pink and slight wind through my fur makes me chilly."
+"I look around for some orange, striped fur."
+show tiger20 with dissolve
+"But it seems it found me."
+"He was just casually playing with a dagger by throwing it up and down before spotting me."
+a"Cody, I'm glad you came."
+y smug"Not like I had a choice, this is the only way out."
+a"Actually, there are two back exits and a teleporting exit."
+hide tiger20
+show tiger20simple
+y simple"Oh, didn't know that."
+a"So..."
+a"Should I pretend I didn't see you yet or-"
+y awkward"Oh no no, even if I knew I would still want to meet you."
+a"That's good to know."
+hide tiger20simple
+show tiger20saddown
+a"So first off, as I mentioned in the note, I wanted to apologize."
+a"I've been acting like a jerk since we've met."
+a"The truth is-"
+y"I'm going to stop you right there."
+y"There is nothing to apologize for."
+hide tiger20saddown
+show tiger20sadsmile
+a"I'm relieved to hear it, but I believe you deserve an explanation still."
+y"You're wrong, everyone has their secrets, I sure have mine."
+hide tiger20sadsmile
+show tiger20simple
+a"I agree, but I really think you should know that I-"
+y determined"No, Aiden, I respect your privacy too much."
+y"And frankly, I feel like I'm the one who should apologize."
+hide tiger20simple
+show tiger20surprised
+a"Why?"
+y shoked"Because I so rudely refused your invites."
+hide tiger20surprised
+show tiger20blushside
+y"Multiple times."
+a"Oh, that?"
+a"don't worry about it, I was, umm, a little drunk."
+a"M-multiple times..."
+hide tiger20blushside
+show tiger202
+a"But you should hear me out anyway."
+y happy1"No need, I know everything I need to know."
+hide tiger202
+show tiger20
+a"It's literally my big secret that nobody-"
+y"I said it's fine, we should just go."
+hide tiger20
+show tiger20simple
+a"Are you sure you don't want to kno-"
+y determined"Shush!"
+y"Less talking, more walking."
+y"To the cafeteria!"
+hide tiger20simple
+show tiger20bored
+a"If you say so..."
+a"At least I can say I tried."
+scene haimaofficee with longdissolve
+show haimabored with longdissolve
+ha"Why do I have this sudden feeling to kill an idiot?"
+ha"Hmm."
+ha"Where is Monty when you need him?"
+hide haimabored with longdissolve
+scene cafeteriaday with longdissolve
+PM "lunch" fadein 2.0 volume 0.5
+"This will be my first breakfast in the cafeteria, I wonder what they'll serve."
+"Maybe I can have my usual chocolate cereal."
+"Aiden really wanted to apologize and explain himself."
+"But it's my fault he was in that situation in the first place."
+"How stupid can I be to 'forget my stuff in front of his door'."
+"Good thing he didn't question me."
+"I had to let him talk as little as possible."
+"There are a decent number of people here, not as many as yesterday for lunch, but more than at dinner."
+"We get in line, and two tired faces show up behind us."
+show tiger20simple at left with dissolve
+show wolf20dead at right with longdissolve
+show cat20dead with longdissolve
+y simple"Good morning, Tate."
+y"Good morning, Dallan."
+"They both give me a very apathetic, exhausted good morning."
+a"Someone looks like crap today."
+d"Yeah..."
+y simple"What happened?"
+t"I was just minding my own business in my pillow fort, when I get ambushed by a wild bear."
+d"It was me, not a bear."
+t"How could I tell the difference in the middle of the night?"
+d"I had to get to him before he runs off."
+d"Or he wouldn't come to detention."
+d"But I scared him..."
+a"Aaand?"
+t"I flew out the window, obviously."
+t"I always have a broom at hand."
+d"I grabbed the broom's end, but the weight was too much."
+t"If only you had less dinner."
+show wolf20angry at right with dissolve
+hide wolf20dead with dissolve
+d"That's not the reason, you midget."
+hide wolf20angry
+show wolf20surprised at right
+d"Oh no, I'm turning into Aiden."
+hide wolf20surprised
+show wolf20sad at right
+d"Tate, I'm so sorry!"
+a"You're turning into everyone that knows this cat for more than a couple of days, not me specifically."
+show cat20tired with dissolve
+hide cat20dead with dissolve
+t"Anyway, we crashed in the forest."
+d"A small Nightfallen got a hold of Tate."
+a"Did it penetrate?"
+y blush2"Aiden!"
+a"What?"
+a"it's a legit question."
+show wolf20tired at right
+d"No, I stopped it, but more came, and we had to run."
+show cat20sad2
+t"But got lost."
+t"And the stupid Nightfallen drained almost all my magic, I couldn't teleport away or fly again."
+d"Thankfully we texted Merina and Chelsie and they tracked us down."
+hide wolf20tired
+show wolf20awkward at right
+d"Good thing she used me to test her new tracking chip invention."
+d"Apparently, we weren't even that far from the main gate."
+hide cat20bored
+show cat20angry
+t"Dude, don't tell them THAT."
+d"Oh."
+d"Sorry..."
+y bored"You know, Dallan has to suffer just so you don't get into more trouble, Tate."
+y"You should at least try to cooperate."
+y"I know detention must be boring, but trust me, you're not losing much around here."
+hide tiger20simple
+show tiger20smug3 at left
+a"I'd beg to differ."
+y pf"Not helping."
+hide cat20angry
+show cat20sad
+t"But."
+t"..."
+t"I just want to spend time with you..."
+un"Why?"
+y smileworry"I want too, but look, we spend time right now, then at practice later, and at every meal, it's fine."
+hide cat20sad
+show cat20bored
+t"I guess."
+t"But as your first and best friend, I deserve more attention still."
+t"Don't forget that for the future."
+y"Promise, I won't."
+d"*sigh*"
+d"Thanks, Cody, maybe I won't be half dead by practice next time."
+hide cat20sad2
+hide wolf20sad
+hide cat20tired
+hide tiger20smug3 with dissolve
+hide wolf20awkward with dissolve
+hide cat20bored with dissolve
+"We sit down to eat."
+"Although they didn't have the brand of cereal I was used to, it did not matter."
+"As Dallan and Aiden kept insisting I need protein and energy, not sugar."
+"They were not wrong, but definitely annoying."
+"Let a man eat his sugar damn it!"
+"Aiden offered to pay for me again."
+"And I'm not the type to refuse free food."
+"We discuss the practice battles some more, mostly for my sake."
+"Considering I know nothing about it."
+"At least I know I'll have a partner for sure."
+"Aiden was quite clear on that."
+"High school all over again?"
+"Nope!"
+"Not the only one without a pair this time!"
+"And my pair is also hot!"
+"The rules are simple, get a buddy to beat up the other pair."
+"No lethal magic or weapons are allowed."
+"And that's about it."
+"Even the Shard leaders are allowed to participate."
+"I am not as stressed out as I thought I would be."
+"If you told me a week ago I had to fight anyone with my almost nonexisting abilities."
+"I would've left the country."
+"But I suppose having these three as my friends helps with the anxiety."
+un simple"Four."
+"Awwww"
+"You're right, four."
+show cat20 with dissolve
+t"By the way, wanna hear about the time I ACTUALLY got caught by a Nightfallen?"
+a"We're eating damn it!"
+a"Keep your slut stories for later."
+hide cat20
+show cat20smug
+t"Oh, alright, I get it, don't worry."
+t"I'll tell you in private tiger."
+"He winks."
+"Aiden looks at Dallan."
+a"Permission for punching?"
+hide cat20smug
+show cat20worried
+t"Objection!"
+d"Sustained."
+d"Sorry, Aiden, I don't think he can take a punch after our adventure."
+a"I'll write it up for later then."
+t"*gulp*"
+"I'd offer my protection, but I doubt I can stop a punch from Aiden."
+"So all I can do is feel bad for him in silence."
+hide cat20worried with dissolve
+scene arena with longdissolve
+PM "steadybeat2" fadein 2.0 volume 0.6
+"We spent over an hour at the table."
+"People were starting to be upset with us, not very discreetly either."
+"So we decided to get going."
+"Furs already started to flood the Arena."
+"A lot of them are asking around, going from person to person."
+"I'm assuming a lot of them still have no partners."
+"ha."
+"Suckers."
+show cat20 with dissolve
+show wolf20 at right with dissolve
+show tiger20 at left with dissolve
+d"And we're here, at the last event before the test."
+show cat20simple
+t"I still can't believe that new Headmaster makes us do a test at the beginning of the year."
+t"I hope it will at least be fun."
+y simple"It's a bad time to be a first year."
+show wolf20awkward at right
+d"It's bad to be any year or position."
+a"Hey, aren't you supposed to go prepare for the announcement?"
+hide wolf20awkward
+d"Naah, Merina said she'll take care of it, considering the shape I was in this morning."
+hide cat20simple
+d"Speaking of the fight, did you two find anyone to pair up with, we didn't have the time."
+hide tiger20
+show tiger20smug at left
+a"Obviously."
+"He turns to Tate."
+a"Get ready kitten, we're going first, I wanna get out of here as fast as possible."
+show cat20smug
+t"HA!"
+t"Like I'd ever pair up with you."
+t"Don't make me laugh, I have standards."
+stop music fadeout 3.0
+"Aiden gets closer to him, grinning."
+show cat20simple with dissolve
+hide cat20smug
+"The cat loses his smugness as he approaches."
+PS "dramatic" volume 0.6
+scene tigerxcat with longdissolve
+scene CG2
+a"Oh no no no."
+a"You got it all wrong."
+"He cups Tate's chin and looks into his eyes."
+a"I meant get ready to be destroyed."
+a"Because you're going to be facing me."
+a"and I don't intend to be gentle."
+t"ermm, h-hey, remember t-the rules..."
+a"If I remember the rules?"
+a"Why of course."
+a"it says 'non-lethal'."
+"He whispers in his ear."
+a"So I hope you have a good partner to protect you."
+t"I do!"
+t"I have... uhm."
+t"Dallan!"
+t"I have Dallan!"
+t"Dallan will protect me!"
+d"Ermm."
+d"I don't really want to be involved."
+d"But I don't have a partner either."
+d"So I suppose I'll do it."
+a"It doesn't matter who it is."
+a"I'll get to you, one way or another."
+scene arena with longdissolve
+show cat20worried at right with dissolve
+show tiger20smug2 at left with dissolve
+show wolf20simple with dissolve
+stop sound fadeout 2.0
+PM "casual" volume 0.5
+a"Good luck."
+a"You'll need it."
+a"Let's go, Cody, we need to talk tactics."
+y"Right behind you"
+hide wolf20simple with dissolve
+t"H-hey Cody, you won't let him maul your best friend, right?"
+y smileworry"I don't think I can control him much."
+t"Ha ha, of course, uhm."
+t"See ya later then."
+hide cat20worried with dissolve
+show tiger20smug2 with dissolve
+"Poor guy, I really feel bad."
+"I hope Aiden will go easy on him."
+"He takes my hand and we retreat into a less crowded place."
+show tiger20smug2 at center with move
+y awkward"Are we going to fight Tate and Dallan?"
+a"Yep."
+y"Are you going to focus on Tate?"
+a"Aha."
+y"Does that mean..."
+y"I'll have to fight Dallan?"
+a"Pretty much."
+hide tiger20smug2
+show tiger20smug3
+a"It's not as bad as it seems."
+a"Dallan doesn't have much to hurt you with."
+a"He's mostly defence based."
+a"You won't hit him hard, but he won't either."
+y"Good to know."
+y simple"So, what is our strategy?"
+a"I'll take out that cat in the first two minutes, as long as he remains unprotected."
+y"And I'll keep Dallan from interfering."
+a"Exactly."
+a"Then I'll rush to help you deal with Dallan."
+a"Unfortunately I doubt we'll win against him."
+a"But we can try."
+y"He sounds like a monster."
+a"More or less."
+a"I can take away someone's magic."
+a"But Dallan is completely immune to magic altogether."
+a"And he is physically stronger than both of us combined, so there are not many chances for us."
+un"I hope you're ready."
+un"But remember, I'll only help you discreetly, amplifying the abilities you already have."
+un"Or at least I'll make it look that way."
+un"It's up to you to do the actual work."
+y simple"Understood."
+scene black with dissolve
+"Aiden had to go do some vice stuff Haima requested."
+scene arena with longdissolve
+"So I was left alone, but I decided to take it as an opportunity to know other people."
+"One thing I noticed at this academy, is that most of the furs are actually very nice."
+"Compared to a public high school, I daresay it's because we are all adults here."
+"And not 15 year olds."
+"But we remained horny all the same."
+"As more than half the people I tried to approach for small talk took it as an invitation to bang."
+"I mean, they all accepted, but that was not my intention in the first place."
+"So we could say that the task failed succesfully."
+"I did get to strike a nice conversation about videogames from a black panther named Coal."
+"He did not look like the nerdy kind, so it was surprising, he even played DnD."
+"He invited me to play sometime."
+"I always wanted to, so I said yes, as long as we pass the test."
+"I gave him my number and- uhm."
+"Did I just get a date accidentally?"
+"No no, playing games is not a date, we're friends now, that's all."
+"A strong looking bunny girl named Rose was excited to talk with me after telling her I'm going to fight first."
+"Against the Defender's Shard leader of all people, HER Leader."
+"Now that I think about it, she is one of the scouted people the Headmaster presented on the first day?"
+"As I said, having social interactions was a breeze here, it was a good plan to pass the time."
+"After more than an hour I already made at least 6 new friends, or acquaintances."
+"And four hook-ups 'if I change my mind'."
+"But none of them had stripes or a snarky, mysterious personality, so no thanks."
+"Finally, Aiden comes back, right in time."
+"Merina appears, and just like Dallan the other day, announces the start of the practice double battles."
+show tiger20smug2 with dissolve
+a"Ready, partner?"
+y determined"Let's give them hell!"
+a"That's the spirit."
+PM"fight" fadein 5.0 volume 0.6
+"The crowd is now way bigger than when we arrived, the arena is full again."
+"Aiden and me jump down, and see our friends on the other side doing the same."
+scene black with longdissolve
+scene arenavs1 with longdissolve
+m"On our left we have, Cody, a first year and member of the Slayer's Shard."
+m"Accompanied by the Shard's Vice Leader, Aiden."
+PS"cheering" volume 0.5
+"The crowd started to cheer louder."
+"I want to think those are for me, but they're for the actual important person beside me."
+m"And on my right we have none other than the Defender's Shard Leader, Dallan."
+PS"cheering" volume 0.9
+"If the crowd was loud before, now it is going nuts."
+m"And Tate, a first year from the Sorcery Shard."
+PS"cheering" volume 0.9
+"Somehow, almost as many people were cheering for Tate as they were for Dallan."
+"He must be more popular than I gave him credit for."
+m"The rules are simple."
+m"Get your opponents to forfeit, leave the arena or pass out."
+m"No lethal weapons or magic is allowed."
+m"Each fight lasts a maximum of 10 minutes."
+m"After that, the team with the most people still standing wins."
+m"Or if the same number of people are up, it's a draw!"
+m"And as a side announcement before we begin."
+m"Today's practice will be overlooked by Headmaster Argus."
+"Aiden's face sours a tad."
+"And indeed, beside Merina appears a big lion figure, waving at the crowd."
+"Which was caught between curious murmurs and cheers."
+"He sits down next to Merina."
+"Me and Aiden nod to each other agreeing to ignore the most important man in the arena right now, and focus on the fight."
+PS "bell"
+"Without much of a warning, the starting bell rang."
+scene arenavs1 with dissolve
+"Aiden instantly rushes Tate"
+"It takes me a second catch up with the sudden action, but I give Aiden a speed boost."
+"I see Dallan move his eyes towards Tate, and I can not let him protect him."
+"So I start running as well."
+"I get between him and Tate."
+d"So, you're going to be my opponent?"
+y smug"That's right, why? Scared much?"
+d"I mean this with love, Cody, but I am more scared of a spider than of what a first year can do to me."
+y determined"Don't underestimate spiders."
+y"Or..."
+y"First years."
+d"Can we make an agreement at least?"
+y"What would that be?"
+d"Whoever gets the other one down, wins, and the latter must surrender."
+y"Are you saying you don't want to hurt me?"
+"He just gives me a bright smile."
+y"Alright, I agree."
+"In the meantime, Tate is probably having the scariest day of his life."
+"After Aiden starting running, Tate started to charge an attack similar to the one he used on the dummy."
+scene arenavsinvis with longdissolve
+"Unfortunately for him, Aiden proceeded to go invisible."
+"His footsteps were still visible in the sand covered floor, but the cat was panicking too much to notice them."
+PS "cancel" volume 0.9
+"He tries to teleport away, but an anti teleportation spell was cast upon him, obviously."
+d"WHY DID YOU NOT BRING YOUR BROOM?!"
+t"I FORGOT HE CAN DO THAT."
+d"Cody, please, let me go for one minute."
+y determined"Ha, not a chance."
+"Tate starts to fire spells wildly around hoping to get a hit."
+"But it was too late, the tiger was already behind him, tapping his shoulder."
+"The cat's wide eyes met with his for a second before getting punched straight in the face."
+"His small, lithe body leaves the ground and flies at least 10 feet."
+"Smashing into the sand."
+"Tate falls on the ground and Aiden quickly immobilized him by gettin on top of him and holding his hand behind his back."
+scene tigeroncat with longdissolve
+scene CG3
+"He holds Tate's legs using his own thighs."
+a"I told you I'd get that punch later."
+a"Now I'll go easy on ya, and let you give up."
+t"No!"
+a"No?"
+a"You realize I can-"
+t"You can what?"
+t"Snap my bones?"
+t"rip my claws off?"
+t"With your daddy watching, I have no reason to fear you, plus, your spell is running out in less than one minute and I'll be on the other side of the arena."
+a"Big words for someone so vulnerable."
+a"But you're right, I won't hurt your body."
+a"But I will hurt your ego."
+t"W-what does that mean?"
+a"20 more seconds."
+a"Let's see those undies before you teleport away."
+scene tigeroncat2 with longdissolve
+"Aiden lets go of the cat's head and grabs his pants with both hands, pulling them down."
+"Everyone's eyes were on them, including me and Dallan."
+"We stop fighting and look at them both in shock."
+"There was a little problem, Aiden did not keep in mind."
+"He looks at Tate's bottom."
+stop music fadeout 2.0
+scene tigeroncat3 with longdissolve
+PS "button"
+a"..."
+PS "button"
+a"Tate?"
+PS "button"
+t"..."
+PS "button"
+t"Yes?..."
+PS "button"
+a"Why the fuck..."
+PS "button"
+a"are you not wearing underwear?"
+PS "button"
+t"..."
+PS "button"
+t"I didn't get to put on any when Dallan jumped me in the morning."
+PS "button"
+"The tiger stood up and let him go now embarrassed, the poor feline didn't even make an attempt to get his face off the ground."
+PS "button"
+a"Times up..."
+PS "button"
+t"I know..."
+PS "button"
+a"20 seconds passed..."
+PS "button"
+t"a-ha"
+a"You can teleport away now..."
+PS "button"
+t"Yeah..."
+PS "button"
+a"So why aren't you?"
+PS "button"
+scene tigeroncat4 with longdissolve
+"Aiden takes a closer look at his face"
+PS "button"
+PS "cheering" volume 0.8
+a"ARE YOU FUCKING SMILING?!"
+PM"late" volume 0.5
+t"What can I say, people aren't complaining, huehue."
+"Indeed, the crowd got over the shock fast, scattered whistles and cheers swaddled the arena as Tate moved his tail from side to side."
+a"GROSS!"
+a"GIVE UP ALREADY!"
+PS "cheering" volume 0.8
+t"You gotta fuck me for it big guy."
+t"As you said, I am sooo vulnerable right now, exposed like that."
+t"Oh, what a shame it would be to get-"
+a"I give up."
+t"Oh, are you forfeiting?"
+a"No, something better."
+"Aiden picks Tate up by the collar, throwing him with all his might."
+"That being outside the arena's walls."
+"He took that opportunity to teleport away, but he was a bit too late, leaving the arena before doing so, granting Aiden half the victory."
+PM "fight" volume 0.4

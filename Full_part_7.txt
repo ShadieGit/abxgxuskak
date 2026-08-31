@@ -1,0 +1,2000 @@
+ch "Alright, if you insist, I'll go see what Dallan's up to and let the three of you go at it."
+ch "He he."
+ch "But like, not in a sexy way."
+show chelsiesmug
+ch "Like, don't fuck is what I mean."
+y bored"We get it Chelsie."
+ch "It would be pretty inappropriate to have a threesome here, or God forbid an org-"
+hide rosesimple
+show rosebored at right
+r "Girl, get out of here already."
+show chelsieec
+ch "I'm just messing with ya'll, heh, as my mom always said."
+ch "'Mess with the rich kids and steal their shoes', haha."
+show chelsiesadsmile
+ch "ha…"
+show chelsiebored
+ch "She's a bad person."
+scene arena2
+show chelsieec
+show rosesimple at right
+show coalsimple at left
+ch "Anyway, cya."
+hide chelsieec with moveoutleft
+hide rosesimple
+hide coalsimple
+show rosesmug at right
+show coalsmug at left
+show rosesmug at right2 with move
+show coalsmug at left2 with move
+r "Hi again, sorry about her."
+y ec"Oh don't worry, this is only my second day here but I'm already used to her energy."
+show roseec at right2
+r "Good to hear, it seems she didn't lie about knowing you at least."
+r "So, as she was about to say, probably."
+r "We are two of the recommended students, so to speak."
+show coalsadsmile at left2
+co "Even if that term is a little awkward to use."
+co "Embarrassing even."
+show rosesadsmile at right2
+r "Yeah, not to act like we're better than anyone else."
+y "It appears that being recommended does put a target on our backs."
+r "Exactly!"
+co "Agreed."
+r "My name is Rose, by the way."
+co "And I'm Coal."
+y ec"Nice to meet you, I'm-"
+hide rosesadsmile
+show rosesmug at right2
+r "Cody"
+hide coalsadsmile
+show coalsmug at left2
+co "Yes, we've heard of you."
+co "Or at least remembered you."
+r "I had to run around looking for the Defender's leader, Dallan."
+r "And your name kept popping up when I asked where he was."
+y awkward"Oh, I'm sorry for stealing him away."
+r "Nah, don't even worry about it."
+r "If you feel bad about it we could hang out sometime, maybe after the mysterious test."
+y s"Sounds good."
+y "Does that mean you are going to join the Defender's Shard?"
+hide rosesmug
+show roseec at right2
+r "A-ha."
+r "That's the main reason I wanted to meet you as soon as possible."
+r "As recommended students, we might want to stick together."
+r "At least until the dust settles."
+r "Other people tend to look at us like we're some kind of deities."
+"They don't look at ME that way…"
+un "That's because you stand out as much as a daisy in a garden of roses."
+un "A very pathetic daisy."
+un "Colorless and surrounded by thorns."
+r "Which means that having two in the same Shard attracts some attention."
+co "Thankfully I'm balancing the scale at least a little bit."
+co "I joined the Sorcery Shard."
+y worried"Oh no, you didn't get scammed, did you?"
+show coalsadsmile at left2
+co "What?"
+co "No no, it was actually a little difficult to enter, as I don't actually have any magic of my own."
+y "You passed the audition without magic?"
+hide roseec
+show rosesmug at right2
+r "See?"
+r "Told ya."
+r "Attracts attention."
+hide coalsadsmile
+show coalsmug at left2
+co "If life taught me anything, it's that friends with common goals and backgrounds are hard to come by sometimes."
+"Scribbles, real quick, what do you think of these two?"
+un bored"They seem normal, what else you want me to say?"
+"Do they have any kind of ill intent?"
+"Or dangerous powers?"
+un suspicious"Hmm, the bunny woman looks like she could smash your head between her thighs."
+"Helpful…"
+un "And the guy seems to radiate some kind of aura from his hips."
+un "Although he says he has no magic."
+un "It's probably something about the device he carries."
+un bored"I'd say you're ok with befriending them."
+r "We registered to be the first people in today's practice."
+r "I guess it's the perfect day to see each other in action."
+show coalsmug at left2
+co "But if the rumors are true, we should all be quite powerful, heh?"
+co "Can't wait to see everyone's awesome powers!"
+r "Ah, apologies, my friends are waiting for me."
+r "We all seem to have found our own friend groups already, but that doesn't mean we have to be strangers to one another."
+co "Yeah!"
+r "Give us a call whenever!"
+y "Will do!"
+scene black with dissolve
+"We exchange phone numbers."
+"And wave each other goodbye, as I watch them disappear in the crowd"
+scene arena2 with dissolve
+"Soon, two familiar faces approach me."
+show tiger20bored at left with moveinleft
+show cat20bored at center with moveinright
+y ec"Hey!"
+y "How was the rest of detention?"
+show tiger202 at left
+"They meet eyes and look away."
+hide tiger202
+t "It was fine."
+t "I mean it sucked."
+a "Don't ever leave me alone with this weirdo again."
+t "I'm not too satisfied with you either."
+show tiger20iritated at left
+a "You little-"
+hide tiger20iritated
+show wolf20 at right with moveinright
+"His words are cut short by Dallan's arrival back."
+show wolf20ec at right
+d "Merina agreed to take over!"
+hide wolf20ec
+d "Ah, Aiden, Tate."
+d "Detention over, I see."
+show tiger20simple at left
+show cat20simple
+a "Yeah."
+a "Sooo, we're going to have to go back there after this, right?"
+t "And tomorrow as well?"
+d "Yes, that was the deal."
+a "Cool."
+show tiger20iritated at left
+a "I-I mean, fucking hell."
+hide tiger20iritated
+show cat20
+t "Hey, did you tell her to put me first?"
+d "Unfortunately there were two people already signed first, but you'll be the third."
+hide cat20
+show cat20smug
+t "Meh, whatever, third is still good."
+t "And you told her the name to call me by?"
+show wolf20awkward at right
+d "Uhmm, yes?"
+hide cat20smug
+show cat20ec
+t "Amazing, you're the best!"
+"As we talk, more and more furs come into the arena, and soon, it fills up."
+y simple"So, is this an official event or?"
+d"No no, it's really just what the name says, practice, there is no reward or punishment."
+a"Except that more than half the academy will watch what you can do."
+d"No pressure."
+y simple"That sounds like pressure."
+show wolf20 at right
+t"So, when are we starting?"
+d"As soon as Merina is ready."
+show cat20sad2
+t"In the meantime."
+t "Come oooon, Cody!"
+t"What can you do?"
+hide tiger20confused
+show tiger20smug3 at left
+d"I am quite curious too."
+a "Same."
+un bored"Aaand me as well."
+un tease"I mean, I already know, that's why I chose you as my host, but I wanna know from the source."
+"I thought I was chosen out of convenience."
+un"That too."
+un"Guess we were both lucky to have found each other."
+un"What a lovely romance story, don't you think?"
+un ang"Now spill it."
+y simple"Let's see."
+hide cat20sad2
+show cat20
+y"I can boost my speed and strength as well as other people's."
+t"Support abilities, pretty cool."
+y"And I can control energy, in some extent."
+scene arena2
+show cat20simple
+show tiger20surprised at left
+show wolf20surprised at right
+"All three look at me stunned."
+"Some furs around us heard me and turned to look."
+un tease"Ohh yeeeh, that's my mortal"
+un"You hear that?"
+un ang"MY HOST IS SUPERIOR TO YOU ALL"
+un tease"MUHAHAHAHAHAHAHAHAHA"
+d"That-"
+d"Is very impressive, Cody"
+d"It is rare-"
+d"Actually, I never heard of someone who can do that"
+d"At least not in my lifetime."
+a "I did, but I never met one in person."
+hide cat20simple
+show cat20angry
+t"My God."
+t"and I was stuck with lousy teleportation, flying, elemental magic and mind reading?"
+un worried"oh oh."
+t"So unfair."
+y awkward"Uhm, mind reading?"
+hide tiger20surprised
+show tiger20bored at left
+a"Don't listen to him, he's lying about the last two, but it's true he's good at teleporting and I suppose flying."
+un"Phew, that got me good"
+un"Hopefully there are no mortals here that wield mind reading."
+un"It's not supposed to manifest in mortals, but who knows what changed while I was stuck in my prison."
+y"You have a lot of talents Tate."
+hide cat20bored
+show cat20
+a"His ONLY talents."
+hide cat20
+show cat20smug
+t"Not true, I am very flexible as well."
+"He gives me a wink and Aiden groans."
+t"As for flying I can only do it on a broom, but that's the only way I would fly even if I didn't have to, makes me feel like a witch."
+show wolf20 at right
+t"I can make people float as well."
+y happy1"Consider me impressed."
+"Tate looks proud of himself."
+show wolf20simple at right with dissolve
+show tiger20simple at left with dissolve
+show cat20simple with dissolve
+PM "fight" fadein 2.0 volume 0.2
+"Merina starts the announcement, we listen to her explain the rules, the same ones as my friends did, but with more details."
+m"STARTING OFF THE PRACTICE SESSION WILL BE OUR FIRST YEAR, FROM THE DEFENDER'S SHARDS, ROSE!"
+"We watch the big rabbit woman step in, facing her dummy."
+"The thing is at least ten feet tall and overall the most terrifying thing I've seen, when I think about having to fight it."
+"She takes out an axe and charges at it."
+"Within seconds the dummy is chopped to pieces."
+"It didn't even have time to use any weapons against her."
+"The second one was Coal, and just like Rose, he obliderated the dummy."
+"Altough he used magic?"
+"Or a laser cannon, shot from the device he has on his hip."
+"That melted the snake completely."
+"The crowd was cheering for both of them the whole twenty seconds it took for both of them to finish, and my friends over here as well."
+m"NEXT OFF, A FAMILIAR FACE AROUND HERE, FROM THE SORCERER'S SHARD, TATE!"
+show cat20angry
+t"Damn it Dallan, that's not the name!"
+show cat20determined
+t"No matter!"
+t"I am so ready!"
+y ec"Good luck!"
+"Tate jumps into the pit, everyone quiets down, as the dummy that was just carried in slowly rotates to face him."
+scene black with longdissolve
+stop music fadeout 2.0
+"The design looks like a snake, with most of its body wreathed around itself, which gave it a strong base, and plate armour all around for protection."
+"From its body, cannons, wooden blades and saws move."
+"Tate concentrates for a second and then."
+PS "lightning" #here
+PM "electricity" fadein 1.0 volume 0.3
+scene catarenaa with longdissolve
+scene CGc1
+"The goofy cat becomes badass and conjures a huge lightning ball in his hand."
+"Or at least I think that's what it is."
+"Sparks flying everywhere, the blues and whites and purples dancing around him."
+"A magical circle around his hand, just breathtaking."
+"The dummy has its barrel fixated on him, and shoots out what looks like dodge ball, but at inhumane speeds."
+"At that moment, he fires the ball into the dummy, disintegrating the ball on its way."
+"His magic touches the dummy and..."
+stop music fadeout 2.0
+"It just disappears without a sound or trace."
+"No explosion, no fire or lightning or smoke, nothing."
+"That was a very quick fight."
+"Nobody really understands what happened to his opponent."
+"Or if they should cheer or not."
+"We have one more moment of silence."
+"All this time, Tate has his head glancing upwards, shielding his eyes from the sun."
+"People take notice and do the same one by one."
+"And there it is."
+PS "explossion" #here
+scene catarenaa with hpunch
+"..."
+"The dummy crashes in the middle of the arena, creating a dust cloud that envelopes the whole place."
+"The explosion loud enough to be confused with a small bomb."
+"We wait for the dust to settle, and see the mangled, non-functioning dummy in the sand."
+PS "cheering" #here
+"before the people in their seats start cheering, and I was the loudest of them all."
+"Aiden was giving a slow clap as well."
+m"WHAT AN INCREDIBLE FIRST IMPRESSION!"
+m"A GREAT EXAMPLE OF OFFENSIVE SUPPORT MAGIC."
+m"NOW LET'S SEE WHAT THE OTHER FIRST YEARS HAVE TO OFFER!"
+scene arena2 with dissolve
+show cat20ec with dissolve
+PM "steadybeat2"
+t"So what did you think?"
+y happy1"You were incredible!"
+y"Can't believe you took it out in one hit!"
+y smug"And what a hit it was."
+y"I did not expect it to fall from the sky like that."
+t"Heh, thanks."
+t"I did say I will try to take people by surprise when we first met, didn't I?"
+t"The element of surprise!"
+hide cat20ec
+show cat20smug
+t"But I bet you'll send it to the moon."
+hide cat20smug
+show cat20
+t"Ooo, or crush it so much you create a black hole."
+y awkward"I- don't have that much control over my abilities yet."
+show tiger20smile2 at left with moveinleft
+show wolf20smug at right with moveinright
+d"Obviously, that kind of power takes time."
+a"But still, try to not make too much of a mess there."
+d"As long as you can abstain from completely melting the metal armour it should be fine."
+"Oh no, they're overestimating me."
+"I predict this will go horribly wrong."
+"Merina keeps calling first year names, none of them were as flashy as Tate, and some of them struggled quite a lot with the snake dummy."
+"Which gave me some confidence, but not a lot."
+"Finally, Merina calls my name."
+scene arena with fade
+hide tiger20bored with dissolve
+hide tiger20smile2
+hide cat20 with dissolve
+stop music fadeout 4.0
+"I get some good lucks from the guys and jump down into the pit, just like Tate but less graciously."
+"My heart is racing, I have no idea if my plan will work or not."
+"The arena is once again getting quiet, but not for long."
+"I come face to face with a new dummy."
+PM "fight" fadein 1.0 volume 0.2
+show dummy with longdissolve
+"This one switches to the cannon as soon as it senses me."
+"I extend my arm."
+"Maybe I can do something similar to Tate?"
+"Except without the teleportation part."
+PS "lightning" volume 0.4
+"I focus all of my energy in my palm, facing the dummy."
+"A ball of wild energy, the size of a tennis ball forms."
+y determined"Yes!"
+y"First part done."
+y"Now-"
+"I make sure it is aimed directly at the dummy, it would be a shame if I missed."
+"Then, I shoot my spell and hope for the best."
+"The snake shoots its dodgeball cannon as well."
+"Both balls go past each other, nearly touching."
+"Being this far away, I dodge it with ease."
+"So all I have to do now, is wait for the impact."
+stop music fadeout 4.0
+"The energy ball starts to lose its momentum, slowly falling down."
+"Until it touches the ground and disappears, right in front of the dummy."
+y pf"..."
+crowd"..."
+un"..."
+un"....."
+PS"wack2"
+un ang"WHAT THE HELL WAS THAT?!"
+PS"wack"
+y cry2"I DON'T KNOW!"
+PS"wack2"
+un"WHAT DO YOU MEAN YOU DON'T KNOW? THAT WAS PATHETIC!"
+PS"wack"
+y"STOP YELLING AND HELP ME, EVERYONE IS WATCHING!"
+PS"button"
+un bored"Ughhh."
+PM "fight" fadein 2.0 volume 0.5
+un"Alright, but you have almost no more magical energy left, because of one stupid, weak spell."
+y worried"So can you help me or not?"
+un simple"Look, if you can get close to it, VERY close, almost touch it in fact, I can try something."
+un"Just extend your arm against the dummy, and brace for impact, it will hurt."
+y"Alright, anything works at this point."
+"I can NOT disappoint Dallan."
+"Or the others."
+"I still have a bit of magical energy left, so I use it to cast a speed boost on myself."
+"I start running towards the dummy at high speed and I can hear the crowd starting to buzz excited again."
+"The dummy takes out a second cannon and shoots them both at me."
+"Unfortunately, high speed does not come with high reflexes."
+"So I managed to dodge one of the balls."
+PS"wack"
+"but the other hits me right in the stomach."
+PS "oof" volume 0.9
+"The ball bounced away, but it hurts like hell, it takes a lot of will power to keep my lunch in."
+un ang"Come ooon, you can do it."
+"I shake off the pain and run again, with more determination."
+"As I get close, the dummy switches from ranged to melee weapons."
+"Starting to spin and move from side to side."
+"I run a circle around it trying to find an opened window, aaand-"
+"There!"
+"I extend my arm almost touching it."
+un simple"Good job, I'll take it from here."
+show dummy with hpunch
+"Suddenly, a shockwave comes bursting through my arm and into the dummy, the force made its base raise from the ground but not enough to topple it over."
+"The metal armour it had shattered and the force made a dent in the wood, but I bet that isn't enough to confirm a kill."
+"So I raise my other hand."
+y angry"AGAIN!"
+un"If you say so."
+show dummy with hpunch
+"The second shockwave finished the job beautifully, toppling it over making the dummy nonfunctional."
+stop music fadeout 1.0
+hide dummy with longdissolve
+crowd"..."
+PS "cheering" volume 0.9
+"My arms are numb and hurt a lot."
+"but at least they're not broken."
+un bored"Can not believe you needed me to defeat a dummy."
+y bored"In my defense, I never said I was powerful."
+un"..."
+scene arena2 with fade
+"I go back to Aiden, Tate and Dallan."
+"With the sounds of the crowd cheering, even if I didn't deserve it."
+PM "steadybeat2"
+show cat20ec with dissolve
+show tiger20smug3 at left with dissolve
+show wolf20ec at right
+t"I can not believe you didn't even use your spells for this."
+t"Well, except for that distraction ball."
+a"Of course, why use such powerful spells on a simple dummy."
+un tease"Ha, they really think you made that thing fall with raw strength."
+un"Mortals, their stupidity knows no bounds."
+y awkward"I appreciate the praise, but I really didn't-"
+d"You did so good, Cody"
+d"Your strength rivals mine, I'm pretty sure."
+hide cat20ec
+show cat20bored
+t "You didn't congratulate me that hard..."
+d"Hmm?"
+d"Oh, yeah, yeah you were pretty good too."
+y sad"But I..."
+d "Can't believe you didn't even use any energy powers to defeat it!"
+y simple"If I can just-"
+t "Why bother?"
+y "Guys..."
+hide wolf20surprised
+show wolf20ec at right
+a"You're right, that dummy was so easy it deserved a handicap."
+stop music
+PS "wack"
+y angry"EVERYONE LISTEN UP!"
+show cat20simple with dissolve
+show wolf20simple at right with dissolve
+show tiger20simple at left with dissolve
+hide tiger20smug3
+hide wolf20ec
+PM "pianoserious" fadein 2.0 volume 0.6
+y sad"I'm sorry, but the truth is, I really can't control my spells."
+y"The little ball you saw, that's all I can do, unless luck is really on my side that day."
+y"I know everyone expected me to be some kind of superhuman, because I was 'selected'"
+y"Or whatever it's called."
+y"But I'm really not."
+y"It was not my intention to lead you on like this."
+y"It didn't occur to me people would think so highly of me just because of that."
+y"So I understand if you want to just walk away."
+stop music fadeout 1.0
+show cat20simple with dissolve
+show tiger20saddown at left with dissolve
+show wolf20sad at right with dissolve
+"They keep quiet for a minute, looking at each other."
+"I was waiting for looks of disaproval, or laughter."
+"But those never came."
+hide tiger20saddown
+show tiger202 at left with dissolve
+PM"steadybeat2" fadein 0.2 volume 0.6
+a"I think I'm talking for all of us when I say, we don't care how powerful you are."
+a"We shouldn't have jumped to wrong conclusions without knowing you better."
+hide cat20simple
+show cat20 with dissolve
+hide wolf20sad
+show wolf20awkward at right with dissolve
+show tiger20 at left with dissolve
+d"Aiden is right, your powers have nothing to do with why we like you."
+d"Besides, we can help you grow, this is an academy after all."
+d"You're here to improve, not show off."
+d"The main fact remains, you still did decent in practice today."
+hide tiger202
+hide tiger20
+show tiger20ec at left
+a"He's right, if that was your worst, then I'm scared to see you at your best."
+hide cat20simple
+show cat20ec
+t"I for one didn't even know the selected people were 'supposed' to be powerful."
+t"I thought you all won a contest or something."
+t"So let's go to lunch and celebrate our victories!"
+y blush"I..."
+y"I don't know what to say... just."
+y"I'm glad you think that way."
+y"Some lunch sounds good."
+y simple"But Dallan, what about the practice?"
+hide wolf20awkward
+show wolf20 at right
+d"Don't worry about it."
+d"I left Chelsie in charge of the rest of announcements, my vice, so I'm free as well."
+hide wolf20 with dissolve
+hide tiger20ec with dissolve
+show cat20simple with dissolve
+hide cat20ec
+hide cat20
+stop music fadeout 2.0
+"We can all hear Chelsie's excited voice echoing."
+PM "jam" volume 0.1
+ch"Let's give it up to our newest victi- I-I mean!"
+ch"Our newest first year!"
+ch"Will he survive the latest flamethrower addition to the dummy?"
+ch"Find out after this short commercial!"
+ch"*cough cough*"
+ch"HEY KIDS!"
+ch"DID YOU EVER GET INAPPROPRIATELY TOUCHED BY A NIGHTFALLEN?"
+ch"OH BOY DO I HAVE JUST THE THING FOR YOU!"
+stop music fadeout 3.0
+ch"For only 93.99 you can-"
+PM "casual" volume 0.3
+"Her voice trails off as we get farther away towards the exit."
+y simple"Huh, even without internet you can't escape ads."
+show wolf20awkward at right
+d"Don't mind her, she promotes her inventions as much as she can."
+d"You'll get used to it"
+d"And will probably end up buying something at some point."
+scene campus1day with dissolve
+"We walk out of the arena and into the streets."
+show wolf20 at right with moveinright
+show cat20ec with moveinleft
+show tiger20smug3 at left with moveinleft
+T "I don't know about you guys, but I'm starving!"
+T "Where do we go to eat?"
+show tiger20simple at left
+A "Aren't you forgetting something?"
+show cat20simple
+t "Oooohh right, I have detention."
+a "Sorry, we gotta go."
+scene campus1day
+show wolf20simple at right
+show cat20awkward
+show tiger20iritated at left
+t "Damn that bet we made."
+t "Isn't that right Aiden?"
+a "Idiot…"
+hide cat20awkward
+hide cat20simple
+show cat20sad2
+show tiger20iritated at center with move
+"He holds him by the ear and drags him along."
+hide tiger20iritated with moveoutleft
+hide cat20sad2 with moveoutleft
+"Ows and ouches can be heard until they are completely out of sight."
+y simple"Tate didn't seem that bothered by the detention."
+show wolf20simple at center with move
+d "More so than when I was watching him."
+D "You don't think he just doesn't like me, do you?"
+y determined"Hey hey, look at me."
+y "Everybody likes you and they have no reason not to."
+d "Ok?"
+y "Now let's get you a snack."
+y "Then we can do something else, that does not require work."
+show wolf20surprised
+d "Gym."
+y confused"Gym?"
+show wolf20
+d "Yes!"
+d "Let's go to the gym!"
+show wolf20ec
+d "Oh, I haven't been there in weeks."
+d "There was no time!"
+d "I had to do my routine in my office."
+y smug"Then good thing I'm not letting you work."
+y "Let's go to lunch."
+show wolf20sadsmile
+"Dallan stands pacing in place, whining with his ears back."
+y simple"Dallan?"
+d "Actually, I think I would prefer to skip on the lunch."
+y surprised"What?!"
+y "You?"
+y "Skip on food?"
+d "I just reaaally want to see how the gym's holding up."
+y smileworry"I'm sure it will still be there in half an hour."
+d "You might be right…"
+y "If you really want to, we can grab some food to go and eat on the way?"
+show wolf20stars
+d "Yes!"
+d "Great idea!"
+d "Lead the way."
+y smug"I don't know where it is."
+scene campus1day
+show wolf20awkward
+d "Oh, right, sorry."
+d "I think it's this way, follow me."
+hide wolf20awkward with moveoutleft
+stop music fadeout 3.0
+un "He 'thinks'?"
+"Cut him some slack, he said he hasn't been there in weeks."
+un "Not a reason to forget where your usual gym is in this small town."
+un "I'm suspecting you'll get murdered in the forest or abandoned building."
+scene black with dissolve
+PM "littlehappy2" fadein 2.0 volume 0.9
+"I am willing to take that risk, if the alternative is spending some quality time with Dallan."
+scene park2 with longdissolve
+y simple"Today has been a walking day."
+show wolf20eat with moveinright
+d "Isn't that good?"
+d "We probably burned most of the calories from all that food."
+y smug"He says, while munching on three paninis stacked on top of each other"
+show wolf20ec
+d "Ha."
+d "That's what the gym will be for."
+y "Is it far?"
+d "It's on the other side of the town."
+y "Oh no, will we even get there until evening?"
+d "The town is not that big, we should be there in about twenty minutes by foot."
+y simple"I'm not used to that."
+y s"But being able to walk from one side of town to the other in less than an hour sounds lovely."
+d "Yesterday we talked for a bit about my preferred routine."
+d "You mentioned you go to the gym too."
+d "Can I ask what your favorite type is?"
+y smug"Big and dumb…"
+show wolf20simple
+d "Excuse me?"
+y awkward"I-I said endurance and flexibility."
+show wolf20ec2
+d "Ah, I remember you were quite fast at practice."
+show wolf20smug
+d "And flexible too?"
+d "Noted."
+d "We should go for a bike ride sometime."
+y ec"We totally should!"
+y "Tomorrow?"
+hide wolf20smug
+show wolf20simple
+d "But what about my work?"
+d "I was thinking maybe after the test?"
+y smug"I will literally not allow you to work anymore, until after the test."
+y scary"And if anybody has a problem with that they can solve it with me personally."
+hide wolf20simple
+show wolf20awkward
+d "Wow, scary."
+d "Alright then, mister menacing aura."
+d "I'll do whatever you suggest from now on."
+scene black with dissolve
+stop music fadeout 3.0
+un tease"Oooo, 'whatever' he says?"
+"Whatever~"
+un "I'm glad you're starting to think more like me."
+un "It suits you."
+scene gym1 with longdissolve
+PM "jazz5" fadein 3.0 volume 0.6
+"We arrive shortly at the gym."
+y s"It really was a short walk."
+y "I can't believe we got here so fast."
+"Honestly, I'm not too excited to be here and actually do stuff."
+"Exercise?"
+"Bleh."
+"I'd rather look at a certain individual do squats."
+show wolf20ec2 with moveinright
+"And that certain someone looks ecstatic to be here."
+"Dallan's tail is wagging and his grin is enormous."
+d "First of all, we need to change, obviously."
+d "We're not going to work out in the school uniforms."
+y s"Yeah, obviously, that's exactly why I brought my change of clothing."
+y bored"Wait, no I didn't, that's in my luggage."
+y ec"Oh well."
+y "I guess I'll just watch you sweat and flex those bulging muscles for a couple of hours."
+hide wolf20ec2
+show wolf20ec
+d "Don't be silly, the gym provides clean workout clothes to all its members."
+y "But I'm not a member."
+d "I'm signing you up right now."
+y "But I don't have any money, and I don't want to leech off of you."
+d "The subscription is free for all students."
+y "But I-"
+d "Haha, Cody, if I didn't know you any better, I'd think you don't want to work out."
+y "Whaaaaat?"
+y "Nooooo…"
+y awkward"I totally want to have my body ache all over tomorrow morning."
+d "That's the spirit!"
+d "Your subscription card will be ready soon, let's get you those clothes."
+y bored"yaaay."
+scene gym2 with dissolve
+"We walk in the back led by a big otter, almost as big as Dallan, named Emanuel."
+"Apparently they were gym bros, but Emanuel has a family now and Dallan is super busy these days, so they don't have time to do it together."
+"And by 'it' I mean work out, of course."
+"At least I hope that's what they were referring to."
+"In fact, as soon as he chose my size and gave me the clothes, he had to go home for the day."
+show wolf20ec with moveinright
+d "Looks like it's just us for a while."
+d "Let's go change."
+hide wolf20ec with moveoutleft
+y blush"Together?"
+y awkward"What am I saying, duh."
+y "Common changing room."
+"Thankfully Dallan was already on his way so my nonsense mumbling was kept to myself."
+"As far as I noticed, Dallan has incredible senses."
+"It would be very risky to peek while he's changing."
+"Don't get me wrong, I would totally take that risk."
+"I have no shame when it comes to men."
+"But he is looking directly at me as we both change."
+"His eyes are not on me a hundred percent of the time."
+"But he is facing me, and meeting my eyes from time to time."
+"While we pull our pants down, while we take off our shirts, while we fold out clothes, he's just there, facing me."
+"He's so casual about it that after the first minute or so, I wasn't even feeling embarrassed."
+"We are now both in shorts and shirts."
+"Dallan seems even happier than when we got here."
+"But neither of us will talk about his unusual changing room etiquette."
+scene black with dissolve
+"I suppose I won't bring it up then."
+un "Boooo."
+un "Get off the stage."
+scene gym1 with longdissolve
+show wolf202 with moveinright
+"Dallan's new casual look makes him seem more approchable, but not any less hot."
+"With those shorts tight on his thighs and the shirt that leaves a small part of his belly uncovered."
+y simple"There aren't many people in here."
+d "It's afternoon in the middle of the week, while an important practice session is taking place in the arena."
+d "So I would not be surprised."
+d "And that just means we have more room to make you strong."
+y "Me?"
+y "Specifically?"
+d "As the mysterious test approaches, nobody knows what it will consist of exactly."
+show wolf202sadsmile
+d "And… I hope I'm not offending you, but you're…"
+d "Small."
+d "We need to change that."
+stop music fadeout 2.0
+y smug"But I like my noodle arms."
+show wolf202smilemad
+d "No excuses."
+d "Today, you're doing the same routine as me."
+PM "montage3" volume 0.7
+d "Play the music."
+y surprised"What?"
+y "Where is this montage music coming from?"
+un scared"He's using your only quirky talent against you!"
+show wolf202
+d "We'll start easy, one hundred push ups!"
+"EASY?!"
+"That's impossible for me!"
+"I feel like it's time for a little cheating."
+menu:
+"Should I do it?"
+"Use speed and strength enchantments for the whole workout duration.":
+$ Dallan_points +=-1
+"I came here to simp over a big, sexy wolf, not die of exhaustion."
+"So I'm going to do it."
+"Maybe he'll be impressed enough to fall in love with me."
+jump workout2
+"Try to survive on my own.":
+$ Dallan_points +=1
+"No…"
+"It wouldn't be right."
+"Dallan said this is for my own good, to practice for the test."
+"So cheating would only hurt me in the end."
+jump workout
+label workout:
+scene gym1
+show wolf202smilemad
+hide wolf202smilemad with zoomout
+"Dallan jumps on the floor and starts to count his push ups."
+d "one."
+d "two."
+d "three."
+d "Come on Cody, let's see that stomach hit the floor."
+"I don't want to disappoint him, so I start to count as well."
+"My efforts are three times slower and by the twentieth one I start to wobble."
+un suspicious"Maybe if you imagine him on top of you it would be more motivating."
+"Might as well give it a try."
+"Transforming the push ups into a bedroom scene with Dallan proved ineffective."
+"As all I want is to relax under his weight and let him do his work, not push back up with all my might."
+"So I collapse at the fifty-fifth push up."
+show wolf202 with zoomin
+d "You did great, champ!"
+y hurt2"But I didn't even finish."
+d "I'm not expecting you to keep up with the routine I've been doing for years."
+d "Doing half as much makes me proud!"
+show wolf202smilemad
+d "Next on the list!"
+d "You said you liked cardio."
+d "So get on the treadmill!"
+d "Five miles."
+d "Twenty minutes."
+d "GO GO GO"
+hide wolf202
+hide wolf202smilemad with moveoutright
+y "Yes sir!"
+"Unfortunately I fall flat after one mile, which took ten minutes to complete."
+show wolf202 with moveinleft
+d "Great performance!"
+d "Next."
+d "Hand to hand combat."
+hide wolf202 with moveoutright
+"Oh boy…"
+"We spar, run, lift and stretch for hours."
+"The few people that were with us are now gone."
+"Because nobody likes to punish themselves as much as we two."
+stop music fadeout 4.0
+"Finally, the montage is ending...I feel like dying."
+d "You did great!"
+PM "littlehappy" fadein 3.0 volume 0.9
+show wolf202sadsmile with moveinleft
+d "I'm glad you put in so much effort."
+d "I know it must've been hard."
+d "But you were honest, and hardworking so you deserve a treat."
+hide wolf202sadsmile with moveoutright
+"Please tell me the treat is a kiss at least."
+show wolf202 with moveinright
+d "Here."
+"He hands me an energy drink."
+d "It's a special drink, infused with magic."
+d "It won't put you right back up on your feet, but you will feel better soon."
+d "Also…"
+d "I know you have the ability to enchant your strength and speed."
+d "And the fact that it's clear you didn't use those makes me even prouder!"
+jump afterworkout
+label workout2:
+scene gym1
+show wolf202
+hide wolf202 wiht zoomout
+"Dallan jumps on the floor and starts to count his push ups."
+d "one."
+d "two."
+d "three."
+d "Come on Cody, let's see that stomach hit the floor."
+"I don't want to disappoint him, so I start to count as well."
+"Surprisingly, because of my enchantments I can keep up with him and we finish at the same time."
+y "Very subtle 'noodle arms'."
+"Shut up..."
+d "Wow, can't believe you kept up so well."
+y awkward"I'm… a natural?"
+show wolf202smug with zoomin
+d "If that's the case, let's move on to the next one."
+d "If neither of us needs a break."
+d "Let's do it!"
+d "You said you liked cardio."
+d "So get on the treadmill!"
+d "Five miles."
+d "Twenty minutes."
+d "GO GO GO!"
+hide wolf202smug with moveoutright
+y "Yes sir!"
+"By the twenty minute mark I get up to seven miles."
+un squint"You do realize the average mortal runs a mile in about ten minutes, right?"
+show wolf202bored with moveinleft
+d "Wow."
+d "Just… wow."
+d "Moving on."
+d "Hand to hand combat."
+d "I suppose I don't have to hold back for the rest of the workout."
+hide wolf202bored with moveoutright
+"We spar, run, lift and stretch for hours."
+"The few people that were with us are now gone."
+"Because nobody likes to punish themselves as much as we two."
+un "I wouldn't call what you did 'punish'."
+show wolf202smug with moveinright
+stop music fadeout 2.0
+d "You did good."
+PM "littlehappy" fadein 3.0 volume 0.8
+d "Great even."
+d "But you know…"
+d "You really didn't have to try to impress me."
+y "Guess you figured it out…"
+hide wolf202smug
+show wolf202bored
+d "I'm not that dumb, Cody."
+d "But as long as you didn't stick to your lie, I suppose it's not a big deal."
+hide wolf202bored
+show wolf202
+d "You still ended up sweating at least."
+d "So I can't be TOO mad."
+y smileworry"Sorry again."
+y "Promise it won't happen again."
+d "I trust it won't."
+jump afterworkout
+label afterworkout:
+scene gym1
+show wolf202
+d "How does hitting the showers sound?"
+y ec"I could certainly go for some cold water in my fur."
+d "I should also probably let you know."
+d "Tomorrow we'll have team battles."
+show wolf202ec
+d "And obviously we'll make a great team, so you're with me!"
+y smileworry"Me?"
+y "Make a great team?"
+y "I don't have anything to offer."
+hide wolf202ec
+d "Nothing to offer?"
+d "You did great at practice for someone that 'has nothing to offer'."
+d "Plus, this time, I can protect you while you get up close to your opponent."
+show wolf202smilemad
+d "And destroy them!"
+y smug"Heh, I can try."
+y simple"That reminds me."
+y confused"What are your powers?"
+y "I never asked."
+show wolf202smug
+d "I specialize in extreme defense and raw strength."
+d "I can make light shields and constructs appear anywhere."
+d "As long as there is a light source around."
+"He demonstrates by throwing a weight at a window, but stopping it with a shield before it hits it."
+"Then another shield on the floor so the weight doesn't damage the floor when falling."
+y surprised"Woah!"
+y "Now it all makes sense."
+d "The shields can be broken."
+d "It's difficult to do so, but possible."
+d "My barrier, however, is indestructible."
+y "Barrier?"
+d "It's a special ability, I can create it around one person and it lasts for a day."
+d "I can choose another target the next day."
+d "Nothing gets through it."
+y "You are very powerful, no wonder you're a Shard leader, or THE Shard leader."
+y "Considering how highly everyone thinks of you."
+d "Did I mention magic does not work on me?"
+y surprised"I am just more and more impressed the more you talk."
+d "Sorry for blabbering so much, I'm just very proud about my powers."
+d "They really help me a lot."
+d "At least I got blessed in that regard."
+d "If not much else."
+y "I'd say your body is a blessing."
+"Why did I say that?"
+y "I wish I was half as strong as you."
+"That's better."
+d "Continue to do what we did today, and I predict you'll catch up to me in no time!"
+y bored"That's not going to happen, nooo thanks."
+d "Ha."
+d "As you wish."
+d "I'll get us some shower towels, you can go ahead in there without me."
+stop music fadeout 3.0
+y s"Roger that."
+scene gym1
+show wolf202smug
+hide wolf202smug with moveoutright
+"I was kinda hoping to change together again, but I'm not that lucky."
+scene gym2 with longdissolve
+"I get in the shower, I would've preffered if each stall had a sturdy door, but instead, all that protects me from outside forces is a thin and short shower curtain."
+PM "shower2" volume 0.1
+un simple"Nice, we're alone."
+un "We need to think of a way to make you stronger."
+un "Because I don't know if I mentioned this before."
+un suspicious"But you are pathetic and scrawny."
+"Not for long, if I do what Dallan told me."
+un bored"Mortal body mass will only help you in trivial circumstances."
+un "If you want to be strong enough to summon me, you need REAL power."
+un squint"I learned about this phenomenon, where a mortal's brain will function better while covered in hot water, just like now."
+un simple"It is the ideal place to have profound thoughts."
+"You learned what a 'shower thought' is?"
+un simple"Precisely."
+un "I heard showers are the perfect time for that."
+un "An uninspired but accurate name."
+un squint"I think it has something to do with your peculiar technologies."
+"It's not as simple as that."
+"But yeah, what else should you do while cleaning your body?"
+"Other than think."
+"Which makes deep thoughts come to the surface usually."
+un squint"Then let's think."
+un "With two minds under the water, the 'shower thoughts' shall be extra profound."
+"hmmmm…"
+un "mmmm…"
+un eyeroll"Maybe with the perfect sacrifice, magic could be transmuted…"
+un "What are you thinking about?"
+"oh, you know."
+un surprised"Wha-"
+un suspicious"What is that?"
+un "Is that an arm?"
+un "Are you thinking of a sacrifice too?"
+un surprised"Wait."
+un bored"No."
+un "That's a dick."
+un ang"ARE YOU THINKING OF DICK RIGHT NOW?!"
+"Can't help it…"
+"It's almost like someone's lustful side effects got to me."
+un "DON'T YOU DARE BLAME IT ON ME."
+un "I'M OUT HERE TRYING TO THINK OF WAYS TO MAKE YOU LESS OF A WUSS."
+un "TO GIVE YOU GODLY AMOUNTS OF POWERS TO SUMMON AN EVEN MORE POWERFUL ENTITY."
+un "AND YOUR MIND GOES STRAIGHT TO COCK?"
+un "I SWEAR I WILL-"
+stop music
+PS "scratch2" volume 0.4
+st "Hey there."
+un suspicious"huh?"
+"The new voice calmed Scribbles down at least."
+"But who the hell starts a conversation with a stranger in the shower?"
+un "Great."
+un "You're getting raped. "
+un "Call it punishment for being horny in the most inappropriate of times."
+"Don't be so dramatic."
+PM "forgetmenot" fadein 4.0 volume 0.1
+"I turn around."
+show bean with easeinleft
+"A small red panda, with dark circles underneath his eyes and a relaxed expression is now in front of me."
+"He's wearing oversized layered clothes that look like they were the first and only things he could find in a rush."
+un bored"Judging clothes now, mister 'dress shirt, pants and tie'?"
+y nakedsimple"Can I... help you?"
+"As I mentioned, there is only a thin shower curtain, about a meter and a half tall between us."
+show beantalk
+st "Yeah, I got a question, dude."
+hide beantalk
+y "Uhmm, I don't have any money?"
+show beantalk
+st "What?"
+st "Naah dude, I don't need money."
+st "I'm kinda loaded actually."
+st "Got my own place and everything."
+st "Would have a car too if they allowed those."
+b "Name's Bean by the way."
+hide beantalk
+y "Bean?"
+y "Like B-E-A-N?"
+show beantalk
+b "Wait let me check."
+show beansquint
+b "B…"
+b "E……"
+b "E-"
+b "No."
+b "A…"
+b "E.."
+b "N…"
+hide beansquint
+b "Whatever."
+b "It's Bean."
+b "You got it right."
+B "Friends call me Beanie."
+b "Benzo."
+b "Mister Beansticle."
+show beansquint
+B "Wait, no."
+b "Not that one."
+b "Nobody calls me Mister Beansticle."
+show beanhappy
+B "It would be weird if anyone called me that, haha, right?"
+y "Why, because it sounds a bit like 'testicle'?"
+scene gym2
+show beansurprised
+b "What?"
+b "No dude."
+hide beansurprised
+show beantalk
+b "You only call super old people 'Mister'."
+b "Like the Headmaster of the academy."
+show beansquint
+b "I heard he's like."
+b "Over 25."
+hide beansquint
+b "Isn't that craaazy?"
+y nakedbored"I'm pretty sure it's way more than that."
+scene gym2
+show beansurprised
+b "Whaaat?"
+b "You think he's like, over 30?"
+y nakedpf"yyyyes…"
+hide beansurprised
+show beantalk
+b "I don't know if I believe you, man."
+b "Sounds extreme."
+y nakedpf"You got me, haha, me and my little jokes, canyougoawaynow?"
+hide beantalk
+show beandisapointed
+b "Huh, why?"
+y "I'm… taking a shower?"
+b "And?"
+y nakedbored"I'm naked…"
+hide beandisapointed
+show beansur1
+b "Woah!"
+b "You shower naked?"
+hide beansur1
+show beansur
+b "Let me see."
+y nakedangry"What the-"
+y "GO AWAY!"
+"He looks over the curtain, good thing I have a big enough tail to cover myself."
+"Even if the water flattened it."
+b "You don't have to cover up, I'm not shy."
+y nakedbored"Speaks the one that's fully clothed."
+hide beansur
+hide beansur1
+show beantalk
+b "Haha, yeah, so true, dude."
+b "I AM clothed and speaking."
+un tease"haaa, he got your ass."
+hide beantalk
+show beanclose
+b "Oh, man, look at that."
+"He leans in and point at my thigh."
+b "I always wanted spots on my body."
+b "Or like stripes."
+y nakedbored"You have stripes."
+hide beanclose
+show beansurprised
+b "Huh?"
+b "Wha-"
+b "Where?"
+y nakedpf"The tail."
+hide beansurprised
+show bean
+b "Oh boy!"
+b "Look at these!"
+hide bean
+show beanhappy
+b "Hahaaaa."
+hide beanhappy
+show beandisapointed
+b "Hmmm."
+b "Stripes are boring."
+b "Can you take these off, and like, give me like, you know, those hurricane like patterns some people have and-"
+y nakedconfused"Wait wait."
+y "'Give you'?"
+hide beandisapointed
+show beantalk
+b "Yeah, like you just made my stripes appear."
+hide beantalk
+show bean
+y nakedsimple"I didn't..."
+y nakedpf"I don't think I can do that…"
+hide bean
+show beantalk
+b "Oh, no worries, I'll take some more fur in the cheeks if you don't mind."
+b "It would look good when I put on some muscle."
+hide beantalk
+show bean
+"I'm gonna have a melt down."
+"What is he even saying?"
+"Am I dreaming?"
+"Did I die?"
+"Is this Hell?"
+"Why am I being punished?"
+"I'm still naked in the shower talking to a stranger."
+hide bean
+show beantalk
+b "I think long fur is good if you keep it clean."
+b "The ladies like it when-"
+y nakedangry"DAMNATION!"
+y "Please just ask your darn question and leave!"
+hide beantalk
+show beansurprised
+b "Oi!"
+hide beansurprised
+show beanhappy
+b "Right."
+b "The question."
+show beansquint
+b "The thing."
+b "Ughh, where did I-"
+show beansquint with hpunch
+b "This pocket.."
+b "No…"
+show beansquint with hpunch
+b "In here?"
+"This is one of the rare times when a growl escaps my muzzle."
+hide beansquint
+show beanhappy
+b "Aha!"
+b "Found it, here."
+stop music
+PS "scratch2"
+y nakedsimple"A note?"
+scene gym2
+show bean
+show beantalk
+b "Yeah."
+hide beantalk
+y nakedbored"A NOTE?"
+show beantalk
+b "Yeah."
+hide beantalk
+y nakedpf"You just gave me a piece of paper."
+show beantalk
+b "Yeah, that's a note."
+hide beantalk
+show beansquint
+b "I think."
+y nakedangry"You said..."
+PM "tulip" volume 0.4
+y "YOU HAVE A FUCKING QUESTION!"
+scene gym2
+show beanclose3
+"I no longer care that I'm naked, I let go of my tail and grab Bean by the neck and shake him vigorously."
+show beanclose2
+un suspicious"Oi oi, calm down!"
+un "If you are arrested for murder you can't complete our deal!"
+b "The-"
+b "Ques-"
+b "tion-"
+b "Is-"
+b "On-"
+b "The-"
+b "Note-"
+b "Du-"
+b "ude-"
+scene gym2 with dissolve
+show beandizzy
+"I stop and let go of Bean."
+b "Now I'm dizzy."
+show beandizzy2
+b "It actually feels pretty good."
+show beandizzy3
+b "hmm, really good."
+b "You wanna come by my place some time and do this again?"
+y nakedbored"Sorry, I let my anger show for a second."
+y "It doesn't usually happen."
+scene gym2
+show beantalk
+b "Why were you angry?"
+b "Is it because you're wet?"
+b "I heard cats hate water."
+b "Didn't think it turns them homicidal."
+"To my better judgement, I ignore my new friend, and unfold the paper."
+PS "paper"
+show unknownnote
+"It reads:"
+"Hey there cutie, winky face"
+"I couldn't help but notice you work out with so much passion."
+"That body of yours barely needs any more work, another winky face."
+"Meet me in the back for a quick fuck."
+"Promise I'm worth your time, a third winky face."
+"A doodle of a penis is drawn on the side."
+"and... signed?"
+"Signed who?"
+un heart"He has such a way with words."
+un "Personally I'm charmed."
+"This smells like a prank."
+"Especially because of all the grammar mistakes."
+y nakedpf"Bean?"
+hide unknownnote with moveoutleft
+y "Did you write this?"
+b "Why?"
+b "What does it say?"
+y "It's an invitation to…"
+y "A date."
+b "Naah man."
+b "I like girls."
+b "Maybe if you wore a wig or something."
+b "You do have the hips."
+un eyeroll"Are you actually thinking about it?"
+"do you think it's legit?"
+un bored"Why not?"
+un "A lot of creeps were looking at you while you were laying, struggling on the floor."
+y nakedpf"Who gave you this note?"
+b "I don't know his name."
+y "What species was he, at least?"
+scene gym2
+show beansurprised
+b "Woah dude, I don't see species."
+y nakedbored"Fuck me…"
+hide beansurprised
+show beandisapointed
+b "Stop trying to court me, man."
+b "It's not gonna work."
+y "When did he give you this?"
+b "Like an hour ago."
+b "I was told to wait until you're alone."
+hide beandisapointed
+show beansimple3
+show beansimple3 at right with move
+show wolf20naked at left2 with moveinleft
+d "Hey Cody, I brought towels."
+show wolf20nakedsimple at left2
+d "Uhm, who is your completely clothed friend looking over the curtain?"
+show beantalk2 at right
+b "Hi."
+b "I'm Bean."
+d "Nice to meet you, Bean."
+d "And what are you, Bean, doing here exactly?"
+b "I forgot."
+d "oh."
+"There are now two guys looking at my naked body."
+"but at least Dallan has a towel on."
+"And it's only fair that I also stare at him while he's here."
+d "Is he bothering you, Cody?"
+y nakedbored"I guess not..."
+hide beantalk2
+hide beansimple3
+show beantalk2sad at right
+b "I'd say more like 'enlighten' than 'bother'."
+b "He still sees species, can you believe it?"
+show wolf20nakedsurprised at left2
+d "You judge others by species, Cody?"
+d "That's not very nice."
+b "That's what I'm saying, see, dude?"
+y nakedangry"I'M NOT!"
+y "I don't judge anyone!"
+y nakedsimple"I promise!"
+"Damn it Bean, you're making me look bad."
+"As we talk about this woke subject, with water still pouring on my back, I realize I'm still holding the note."
+menu:
+"The question stands, do I go have some action in the back or stay here with these two?"
+"Accept":
+scene gym2
+show wolf20naked at left2
+show bean at right
+"Fuck it, I'm not spending a moment longer having this conversation."
+"I turn off the water."
+y nakedbored"Dallan, hand me a towel please."
+d "Here you go."
+"I dry myself up and put it around my waist."
+y "I think I'll wait for you outside, Dallan."
+y "Nice meeting you."
+y nakedpf"'Bean'"
+d "Alright, see ya when I'm done."
+d "So, tell me more about your world view, Bean."
+show beantalk2 at right
+stop music fadeout 3.0
+b "It all started when they dropped me in the soup bowl at a frat party."
+scene gym1 with longdissolve
+"I'm out."
+PM "littlehappy2" fadein 2.0 volume 0.8
+"Mysterious man wanting to fuck me, here I come."
+un "Can't believe you have the guts to do this."
+"Yeah, well, I have my needs."
+"And if the opportunity is here, why not take it?"
+"Besides, it will be super quick."
+"I didn't even bother to put on clothes."
+"I'm just going to drop this towel and let whoever wants a piece of me, have it."
+un tease"Oooh, kinky."
+un "These plans are more and more to my liking."
+un bored"It would be even better if you weren't such a bottom."
+stop music fadeout 2.0
+scene alley with fade
+"I go outside, I feel the evening chill even if the sun is still up."
+PM "wind" fadein 3.0 volume 0.3
+"Might be because my fur is not completely dry and I'm almost naked."
+"The back of the gym was not really a sight to be in woe by."
+"A big slope of dirt and grass blocked the view from one direction."
+"The gym itself from the other, and some empty dumpsters along with old and broken gym equipment from the sides."
+"Basically, this is the perfect place for a quicky, but not the most romantic one."
+"I'm here to vent my frustrations and get rid of this lust I accumulated."
+y nakedsimple"Hello?"
+y "I got your note, so I'm here!"
+"no response."
+un simple"What if it really was a joke?"
+un "What if the note wasn't even for you?"
+un "What if you took too long and the guy got bored and left?"
+un "What if-"
+"I get it!"
+"I have anxiety, I don't need another voice listing all the insecurities I have."
+"I lean on the wall, adjusting my towel."
+y nakedbored"I'll just stay here and enjoy the fresh air, if nobody comes."
+stop music fadeout 3.0
+un suspicious"The fresh air by the dumpster?"
+un "Ok."
+y "It is what it is."
+PM "sadepic" volume 0.6
+PS "jump"
+st "I'm glad you decided to show up."
+"A new, sinister, raspy voice makes my heart skip a bit."
+"Both from happiness and nervous chills."
+"I turn my head towards the voice and…"
+"Nobody is there."
+y nakedsimple"Uhm."
+y "Yeah."
+y "I'm here."
+y "And you are?"
+y "..."
+y "Helloooo?"
+PS "surprise"
+show unknown20close
+y nakedscared4"JESUS CHRIST!"
+scene black with vpunch
+"I stumble and fall back."
+"My towel is miraculously still standing strong, but I better not spread my legs, for obvious reasons."
+scene alley with dissolve
+show unknown20
+"Someone… or something?"
+"Is in front of me."
+"My first thought is that it's somebody with a mask on, anonymous sex is not unheard of."
+"But there doesn't seem to be a muzzle underneath the mask, it stays almost flat on the face, uniformly."
+"A black void hole being the center of attention."
+"It's body was normal at first glance, but the more I stared the more I realized how wrong the proportions really were."
+"With the bloody claws, wild mane and the ambiguous species."
+y nakedawkward"A-are you here to have sex, perhaps?"
+show unknown202 with dissolve
+hide unknown20
+"His claws suddenly grow in size, until they touch the ground, resembling sharp swords."
+y "I'll take that as a no."
+"He winds up his new claws ready to strike."
+"Is this really how I die?"
+"I didn't even get to tell my crush I like him..."
+"I manage to scramble up to my feet and dodge the first blow."
+"But my way is blocked by all the crap mentioned earlier."
+y nakedhurt2"Fucking hell."
+y nakedhurt2"It's a great place to fuck in privacy but also to die without witnesses."
+y "But let me tell you something."
+y "I am NOT dying naked!"
+un tease"This is actually so funny."
+y nakedangry"DON'T LAUGH, HELP ME!"
+un bored"Fine fine…"
+un "I'll kill him for you."
+un "Nobody is around anyway."
+un tease"Let's see... desintegration?"
+un "Decapitation?"
+un "Ooo, maybe death by a thousand cuts?"
+un "You have to check if he can scream first."
+y "We're kind of running out of time, Scribbles!"
+un bored"Fine fine, a nuke it is."
+PS "doorkick"
+hide unknown202
+show unknown20
+show unknown20 at left with move
+show wolf20nakedangry at right
+"Before either Scribbles or the thing manage to kill each other, the back door swings open and an angry Dallan in underwear shows up to the rescue."
+show beansimple3 at right2 with moveinright
+"And Bean is right behind him, of course."
+b "You've yeed your last haw, partner."
+d "Couldn't have said it better myself, Bean."
+"My savior arrived!"
+"I'm almost crying tears of happiness."
+un squint"You weren't in any real danger anyway, you have me!"
+"But you don't have a smoking hot body that's almost naked."
+un bored"Touche."
+PS "thunder" volume 0.2
+hide unknown20
+show unknownbox at left
+"A box of magic light appears around the monster."
+d "Stand back Cody, I'll crush this Nightfallen but it will be a bit messy."
+y nakedsurprised"A Nightfallen?!"
+un squint"You couldn't tell?"
+un "You really need training."
+"The Nightfallen tries to cut his way out, but the cage is too strong, as it slowly becomes smaller and smaller."
+b "Yeah, Dallan!"
+b "You got this!"
+stop music fadeout 4.0
+unk "Wait, Dallan?"
+unk "Stop stop stop!"
+unk "I give up!"
+unk "Uncle, uncle!"
+show wolf20nakedsurprised at right
+"To our surprise, it started talking."
+hide beansimple3
+show beanfrown at right2
+show beanfrown at center with move
+d "You're sentient?"
+b "Your pleas for mercy are futile, beast!"
+PM "jazz1" fadein 3.0 volume 0.6
+d "Actually, they are very effective."
+d "I'm not going to kill someone with a will of their own."
+hide beanfrown
+show beandisapointed
+b "oh."
+"The atmosphere suddenly became way lighter, Dallan's mere presence is enough to know FOR SURE that I will be okay."
+hide unknownbox
+show unknown20sweat at left
+show beandisapointed at right2 with move
+"Dallan lets him go."
+unk "Phew, thank goodness, I thought I was a goner."
+unk "I was never told about the cruel, unforgiving one called Bean."
+unk "I was only warned about the one called 'Dallan', the powerful, but naive and merciful."
+hide unknown20sweat
+show unknown20bored at left
+unk "Thank you for not killing me."
+unk "Bye."
+hide wolf20nakedsurprised
+show wolf20nakedangry at right
+hide unknown20bored with moveoutleft
+y nakedangry"Hey!"
+d "Stop right there."
+show unknown20bored at left with moveinleft
+unk "Yes?"
+d "Explain yourself."
+d "How did you get past the barrier?"
+d "And what is your business here?"
+y nakedangry"And why did you try to kill me?"
+"Even saying this, I can't help but notice how goofy the Nightfallen's mannerisms are when he's not in a homicidal mode."
+"He seems... like a real person, a very weird person."
+hide beandisapointed
+show beansimple3 at right2
+show beansimple3 at center with move
+b "I'm just here for the ride."
+show wolf20nakedsimple at right
+d "Bean, I think you should go."
+d "We got this."
+show beantalk
+b "Nah man, I feel like a superhero."
+b "I wanna be part of this."
+d "Suit yourself."
+hide wolf20nakedsimple
+d "Now."
+d "You, Nightfallen."
+d "Answer my questions."
+hide unknown20simple
+show unknown20suspicious at left
+unk "First of all, I have a name."
+unk "It's Unknown."
+show wolf20nakedsimple at right
+d "Unknown?"
+show unknown20simple at left
+y nakedpf"Is that your actual name, or are you saying nobody knows your name?"
+unk "…"
+hide unknown20simple
+show unknown20suspicious at left
+unk "I…"
+unk "I'm gonna have to ask my master about it."
+show wolf20nakedsurprised at right
+d "There! That!"
+d "Who is your master?"
+hide unknown20suspicious
+show unknown20bored at left
+unk "I work alone."
+y "You just said you have a master."
+unk "Fine, I do."
+unk "But my master does not concern you."
+show wolf20nakedsimple at right
+d "Let's move on."
+show beanfrown
+hide unknown20bored
+show unknown20sweat at left
+b "I could slap him with my tail to make him talk, it's pretty heavy, especially after soaking in all that steam."
+unk "I was prepared for torture all my life."
+unk "But I've never heard of this 'tail' method."
+y "Are you sweating?"
+unk "N-no, this is… courage juice."
+unk "Do your worst, bloodthirsty, crimson demon."
+hide beanfrown
+hide beantalk
+show beansimple3
+d "That won't be necessary, Bean."
+d "We shouldn't use violence."
+"Unknown visibly relaxes."
+show unknown20simple at left
+show wolf20nakedbored at right
+d "Now, how did you get here?"
+d "I'm assuming if you have a master you must be a summon?"
+show unknown20bored at left
+unk "No, my master brought me here."
+unk "But my body is still mine."
+unk "Master brought me through the barrier."
+d "And your purpose was to kill Cody?"
+unk "No."
+y nakedbored"If I didn't dodge your claws, I would've been dead."
+y "So that's not exactly true."
+hide unknown20bored
+show unknown20simple at left
+unk "I'm not lying!"
+unk "I was ordered to have sex with you, then kidnap you."
+show unknown20suspicious at left
+unk "But I got confused."
+unk "And a little nervous."
+y nakedpf"So your alternative to sex is murder?"
+show unknown20bored at left
+unk "Isn't that what you do to all failed dates?"
+d "A murderous Nightfallen is punished by death."
+hide unknown20bored
+hide unknown20suspicious
+unk "Oh."
+unk "I didn't know that."
+unk "I'm learning so much."
+show unknown20suspicious at left
+unk "Master never bothered to teach me."
+unk "Or name me, apparently."
+show beantalk2
+b "I usually eat ice cream by myself and cry when my date doesn't show up."
+unk "What is this 'I scream' you're talking about?"
+unk "Sounds…cool."
+b "It's very cool, frozen even."
+scene alley
+show wolf20nakedsimple at right
+show beansurprised
+show unknown20boreddown at left
+b "You never had ice cream before?"
+b "We should go sometime."
+b "There's this place-"
+y nakedbored"Bean, please stop flirting with the enemy."
+hide beansurprised
+show beantalk
+b "I'm just being friendly."
+b "Everyone deserves to taste ice cream."
+d "He's right."
+y nakedpf"Who's side are you on?"
+hide unknown20boreddown
+hide unknown20suspicious
+show unknown20boredblush at left
+unk "The almighty furry red man is showing mercy, please don't interrupt him."
+show wolf20nakedbored at right
+d "Let's rewind."
+d "You were supposed to 'have sex' with Cody?"
+d "He didn't consent, does that mean you would have forced him into it?"
+hide unknown20simpleblush
+show unknown20simple at left
+unk "No no, but he did consent."
+unk "That's why he's here, he accepted my note."
+show beantalk
+b "I can vouch for that."
+y nakedangry"Shutthefuckupbean."
+show wolf20nakedsurprised at right
+d "Note?"
+d "Cody?"
+d "Is that true?"
+y nakedawkward"Weeeeeeeeell…."
+y "perhaps."
+hide wolf20nakedsurprised
+show wolf20nakedsimple at right
+d "…"
+d "You might want to reconsider your priorities."
+d "What do we do with him?"
+show unknown20happy at left
+unk "I feel like me and this 'Cody', formed enough of a bond that I'm not nervous anymore."
+unk "If you'd be so kind as to leave, we two will restart our sex session."
+y nakedbored"No chance."
+hide unknown20happy
+show unknown20simple at left
+unk "WHAT?!"
+unk "You can't just leave a Nightfallen in need."
+d "Tough luck then."
+unk "So what am I supposed to do?"
+unk "I failed the mug and murder attempt."
+y nakedsimple"Sex and kidnap."
+hide unknown20simple
+show unknown20suspicious at left
+unk "Same things."
+unk "AND I'm going back to my master, not only empty handed, but with a raging boner…"
+unk "This is a death sentence."
+y nakedsimple"You could tell us who your master is and we will protect you."
+hide wolf20surprised
+show wolf20nakedsimple at right
+d "That's not how it works, Cody."
+d "We can't protect a Nightfallen."
+d "If his master exposes him, he's as good as dead."
+show beantalk
+b "Dude, I have an idea."
+show unknown20simple at left
+unk "I'm all ears, your highness."
+b "There's this thing in our town, where cars are not allowed."
+hide beantalk
+show beansurprised
+b "Which is bonkers my dude, seriously."
+b "I mean we have a zero percent car accident rate, but they're taking our fun for it."
+hide beansurprised
+show beantalk
+b "But if you got one, with your Nightfallen powers, and drove around."
+b "I bet you could get a lot of guys like these two to sleep with you."
+hide unknown20simple
+show unknown20suspicious at left
+unk "I…"
+unk "Don't know what a car is."
+unk "Or the action of 'drove'."
+show unknown20boreddown at left
+unk "But I like your funny ideas, red, cruel man."
+unk "I've decided."
+unk "You shall suffice."
+unk "Come with me, little one, I know a good place to do it."
+show beantalk2
+b "Sick, I won."
+b "I'd love to hang out with you, you seem like a great guy."
+b "What kind of place we talking about, and do what exactly?"
+show unknown20happy at left
+unk "Oh you'll love it, I got toys, and costumes."
+b "Toys, like video games?"
+b "And cosplay costumes?"
+show unknown20boreddown at left
+unk "Uhhhmm, yes."
+b "Sounds cool, I'm totally in."
+y nakedsimple"N-no, hang on."
+y "Bean, he just wants to have sex with you, it's all a ploy..."
+hide beantalk2
+hide beantalk
+show beandisapointed
+b "Oh, nah man, sorry, I like women."
+show unknown20suspicious at left
+unk "hmmm."
+hide beandisapointed
+show beansimple3
+unk "What if you do it with a chick I know and I watch?"
+hide beansimple3
+show beantalk2
+b "That's more like it, is she hot?"
+unk "She melts mortals' eyes for a living."
+b "Awesooome."
+show unknown20boreddown at left
+unk "Then come, small, fuzzy, red thing."
+b "Call me Beanie."
+show unknown20boredblushright at left
+unk "Understood, Lord Beanie."
+scene alley
+show wolf20nakedsimple at right
+show beantalk2
+show unknown20boredblushright at left
+hide beantalk2 with moveoutleft
+b "Oh!"
+b "We HAVE to get ice cream on the way."
+hide unknown20boredblushright with moveoutleft
+unk "Sounds delightful."
+"The two walk away talking in a very natural way."
+"Like long lost friends."
+scene black with dissolve
+"We walk back inside, a little flabbergasted."
+scene gym2 with dissolve
+show wolf20nakedsimple with easeinleft
+d "We just turned those two into best buddies, didn't we?"
+y nakedsimple"Yep."
+y "But is it wise to let a Nightfallen go?"
+d "The law says we are not allowed to kill Nightfallen that are capable of coherent speech."
+d "So we had no choice."
+y "He seemed kind of nice."
+y nakedbored"After he decided not to kill me."
+y "We aren't telling anyone about this, right?"
+d "Maaaybe just Aiden, he's trustworthy enough."
+d "And there is no way we're keeping this from Tate."
+y "Understandable."
+hide wolf20nakedsimple
+show wolf20nakedec
+d "And let's hope Bean doesn't spill the beans."
+"Dallan looks at me with a smirk."
+"All I can do is groan at his awful joke."
+"But someone else found it hysterical."
+un tease"BWAHAHAHAH!"
+un "'THE BEANS', HAHAHA."
+un "that was a good one."
+un "I kinda like him."
+scene gym1 with longdissolve
+"Finally, Dallan gets to take that shower and I get to put my pants back on."
+"When we're done and ready, we start walking back to the academy."
+scene sunset1 with longdissolve
+"The evening sun setting slowly."
+y "The workout we did and this near death experience left me kind of fatigued."
+y pf"Not to mention the tiring conversation I had with Bean…"
+d "I liked Bean, he had some kind of charm to him."
+y bored"Duh, if he managed to befriend a Nightfallen."
+d "I think it's time you get familiar with the academy's cafeteria as well."
+d "I for one am starving."
+y "The adrenaline faded, so now I feel my hunger as well."
+y "I'd kill for a chicken sandwich."
+d "I'd break a rule for ten sandwiches."
+y surprised"Wow, that's serious, then we must hurry."
+jump afterunknown
+"Decline":
+scene gym2
+show beantalk2 at right
+show wolf20naked at left2
+"I look at the big dork in his underwear, just casually having a conversation with the weirdest little guy I've ever met."
+"I don't want to risk losing him for a couple of minutes of fun."
+un simple"And who knows, might not even end up being fun…"
+un "Sex is not always what you expect it to be."
+"You're right…"
+"I'm happy with my decision."
+PS "paper2"
+"I rip the paper, which at this point got soft and moist from the running water."
+show wolf20nakedsimple at left2
+d "Huh?"
+d "What was that paper?"
+y naked"It's nothing."
+d "If you say so."
+y "Can you pass me one of the towels?"
+hide wolf20nakedsimple
+d "Here."
+y "Thanks."
+"I stop the water."
+"Dry myself up and place the towel around my waist."
+y "I'm done, I'll just wait for you then we can go."
+d "Oh, right, I got to shower too, I'll be quick."
+hide beantalk2
+show beantalk at right
+b "Don't worry sexy wolf man, I'll keep him company."
+d "Thank you for the sacrifice?"
+"'Sacrifice'?"
+d "My name is Dallan by the way."
+d "Should've said that before."
+b "It's ok, I'll call you 'man' or 'dude' most of the time anyway."
+hide wolf20naked with moveoutright
+stop music fadeout 2.0
+"A minute after Dallan leaves the room, and before I can put some clothes on."
+PM "sadepic" volume 0.2
+PS "doorkick" volume 0.9
+scene gym2
+show beansurprised at right with hpunch
+"We hear a loud, startling sound, making even Bean go into a defensive position."
+hide beansurprised with moveoutright
+"And we see the back door fly from its hinges."
+show unknown20 with moveinleft
+"A big, dark figure stands now in front of us, only meters away."
+un squint"Is that…"
+un "A Nightfallen?"
+y nakedsurprised"What?"
+y "What is a Nightfallen doing here?"
+b "A Nightfallen?"
+b "Woah, I've never seen one up close before?"
+b "Is it true that they like, rape you and stuff?"
+y nakedsimple"Kind of."
+b "Bet you wish you showered with your clothes on right about now, huh?"
+y "Kind of…"
+"The Nightfallen fixates its gaze, or whatever I should call the dark abyss in its mask, on me."
+show unknown202
+"Its already massive claws transform into long, sharp swords, reaching and scratching the ground."
+hide unknown202
+hide unknown20
+PS "surprise"
+show unknown20close with vpunch
+"Then it sprints towards me."
+"I manage to dodge out of the way by rolling."
+hide unknown20close
+show unknown202
+"My world is dizzy from that move, but it seemed like it worked."
+"It is now only feet away from Bean, but thankfully it ignores him."
+show beansimple3 at right with moveinright
+un bored"It really wants you for some reason."
+un "So I suppose I'm gonna have to kill it if it attacks again."
+"I'd be most thankful."
+scene gym2
+show unknown202
+hide beansimple3
+show beantalk3 at right
+show beantalk3 at right2 with move
+b "Woah, so soft."
+y nakedangry"BEAN!"
+y "WHAT ARE YOU DOING?!"
+y "GET AWAY."
+"Bean is casually poking the Nighfallen from behind."
+b "But his fur is so nice and clean."
+b "I thought he'd like, be made of stone or knives or something."
+b "He's just like a real person."
+b "Are you sure it's not just a guy with a mask on?"
+y "Yes!"
+y "Pretty sure!"
+hide beantalk3
+show beantalk4 at right2 zorder 2
+hide unknown202
+show unknown203 zorder 1 with dissolve
+"Bean even grabs his tail, the Nightfallen shivers and blushes, but doesn't attack him."
+"In fact, his claws retract back to normal."
+y nakedangry"Just look at him!"
+y "His proportions are all wrong!"
+y "His arms are way too big, and he didn't do a leg day in his life, clearly."
+y "Not to mention the missing face."
+y "And the obvious hybrid traits."
+y "It's a freak of nature."
+"The Nightfallen gets red from anger."
+show unknown20angryblush
+unk "YOU'RE NOT SUCH A CATCH YOURSELF!"
+hide beantalk4
+show beansurprised at right
+"The Nightfallen spoke, but more importantly, it looks ready to attack again, with more kill intent than before."
+ "thunder" volume 0.6
+"Thankfully, it didn't come to that."
+hide unknown203
+hide unknown20angryblush
+show unknownbox zorder 2
+"It gets trapped in a magic light box."
+"At the end of the room stands Dallan, still in his towel, with a serious expression on his face."
+"My savior arrived."
+"I'm almost crying tears of happiness."
+un bored"You weren't in any real danger anyway, you have me!"
+show wolf20nakedangry at left with moveinleft
+"But you don't have a smoking hot body that's almost naked."
+un "Touche."
+d "Stand back Cody, I'll crush this Nightfallenbut, it will be a bit messy."
+"The Nightfallen tries to cut his way out, but the cage is too strong, as it slowly becomes smaller and smaller."
+b "Noo, Dallan, man!"
+b "Don't kill him."
+stop music fadeout 3.0
+unk "Wait, Dallan?"
+unk "Stop stop stop!"
+unk "I give up!"
+unk "Uncle, uncle!"
+PM "jazz1" fadein 3.0 volume 0.6
+"Now it's the second time it's spoken."
+show wolf20nakedsurprised at left
+hide beansurprised
+show beandisapointed at right
+d "You're sentient?"
+y "Your pleads for mercy are futile, beast!"
+d "Actually, they are very effective."
+d "I'm not going to kill someone with a will of their own."
+y nakedsimple"oh."
+"The atmosphere in here suddenly became way lighter, like Dallan's mere presence is enough to make me know FOR SURE I will be okay no matter what."
+hide unknownbox
+show unknown20sweat
+"Dallan lets him go."
+unk "Phew, thank goodness, I thought I was a goner."
+hide unknown20sweat
+show unknown20suspicious
+unk "I was never told about the cruel, unforgiving Cody."
+unk "I was warned about the one called 'Dallan'."
+unk "Cody was supposed to be just a wuss."
+unk "A real spineless twink, I was told."
+y nakedbored"I'm gonna need to have a word with whoever told you that information..."
+un bored "Why, you wanna thank them for the accuracy?"
+"As we talk, I can't help but notice how goofy the Nightfallen's mannerisms are when he's not in a homicidal mode."
+"He seems... like a real person, a very weird person."
+scene gym2
+show unknown20happy
+show beansimple3 at right
+show wolf20nakedsimple at left
+unk "Thanks for not killing me."
+unk "Bye."
+hide unknown20happy with moveoutleft
+y nakedangry"Hey!"
+show wolf20nakedangry at left
+d "Stop right there."
+show unknown20bored at center with easeinleft
+d "Explain yourself!"
+d "How did you get past the barrier?"
+d "And what is your business here?"
+y nakedangry"And why did you try to kill me?"
+b "I'm just here for protection and social justice."
+show wolf20nakedsimple at left
+d "Bean, I think you should go."
+d "We got this."
+b "Nah man, I feel like a superhero."
+b "I wanna be part of this."
+b "Plus, I'm not letting you kill him."
+b "No matter the species, remember?"
+b "It wouldn't be very cool of you."
+show unknown20boreddown
+unk "Thank you, red furry creature, your mercy soothes me."
+d "Suit yourself."
+d "Now."
+show unknown20bored
+d "You, Nightfallen."
+d "Answer my questions."
+unk "First of all, I have a name."
+unk "It's Unknown."
+d "Unknown?"
+y nakedpf"Is that your actual name, or are you saying nobody knows your name?"
+show unknown20suspicious
+unk "…"
+unk "I..."
+unk "I'm gonna have to ask my master about it."
+d "There! That!"
+d "Who is your master?"
+show unknown20bored
+unk "I work alone."
+y nakedbored"You just said you have a master."
+unk "Fine, I do."
+unk "But my master does not concern you."
+y nakedsmug"We should tickle his toes until he speaks."
+show unknown20sweat
+unk "I was prepared for torture since birth."
+unk "Although I am unfamiliar with this 'tickle' method."
+y "Are you sweating?"
+unk "N-no, this is, uhh, courage juice."
+hide beansimple3
+show beandisapointed at right
+show beandisapointed at center with move
+b "You're not touching any toes while I'm around."
+d "We are not torturing anybody."
+unk "Phew."
+unk "My life is yours, saint crimson vegetable."
+show beandisapointed at right with move
+hide beandisapointed
+show beansimple3 at right
+b "Nice."
+b "With that it makes four."
+hide unknown20sweat
+show unknown20bored
+d "Let's move on."
+d "How did you get here?"
+d "I'm assuming if you have a master you must be a summon?"
+unk "No, my master brought me here."
+unk "But my body is still mine."
+unk "Master brought me through the barrier."
+d "And your purpose was to kill Cody?"
+unk "No."
+y nakedbored"If I didn't dodge your claws, I would've been dead."
+y "So that's not exactly true."
+hide unknown20bored
+show unknown20angry
+unk "I'm not lying!"
+unk "I was ordered to have sex with you, then kidnap you."
+hide unknown20angry
+show unknown20suspicious
+unk "But I got confused."
+unk "And a little nervous."
+y nakedblush2"S-sex?"
+d "By barging inside a gym that might or might not be full of people?"
+unk "Well I left him a nice note to meet me in the back, in private."
+show unknown20angry
+unk "BUT HE HAD THE AUDACITY TO RIP IT APART AND IGNORE IT."
+unk "It took me hours to write."
+show unknown20bored
+unk "So naturally, I went into murder mode."
+unk "Isn't that what you do to all failed dates?"
+d "A murderous Nightfallen is punished by death."
+show unknown20simple
+unk "Oh."
+unk "I didn't know that."
+show unknown20suspicious
+unk "I'm learning so much."
+unk "Master never bothered to teach me."
+unk "Or name me, for that matter."
+b "I usually eat ice cream by myself and cry when my date doesn't show up."
+scene gym2
+show beantalk2 at right
+show unknown20boreddown
+show wolf20nakedsimple at left
+unk "As expected of the merciful emerald eyed God."
+unk "What is this 'I scream' you're talking about?"
+show unknown20boredblushright
+unk "Sounds… cool."
+unk "And effective."
+b "It's very cool, frozen even."
+b "You never had ice cream before?"
+b "We should go sometime."
+b "There's this place-"
+y nakedbored"Bean, please stop flirting with the enemy."
+b "I'm just being friendly."
+b "Everyone deserves to taste ice cream."
+d "He's right."
+y nakedpf"Who's side are you on?"
+d "Let's rewind."
+d "Cody, did you deny his request?"
+y nakedsimple"Obviously, I'm not going to do it with a stranger just like that."
+show wolf20naked at left
+d "I'm proud of you."
+d "You made the right choice, even if it technically put you in danger."
+show beansimple3 at right
+b "I agree."
+b "Random sex is not safe sex."
+y nakedsimple"What do we do with him now?"
+show unknown20bored
+hide wolf20naked
+show wolf20nakedsimple at left

@@ -1,0 +1,2000 @@
+"His hypothetical promise of safety is enough to calm my nerves, slowly, as we ascend."
+scene chibitate22 with dissolve
+"My negative emotions dial down together with my fear of heights, replaced by excitement, happiness and a bit of adrenaline pulsing through my veins."
+"My claws also retract, leaving only my fingertips pressed against his belly."
+"He visibly relaxes as well, thankful for the pain relief, and starts to purr softly and calmly."
+y sadsmile"Sorry for the claws."
+t "Meh, not my first rodeo."
+y "This... this is actually really nice."
+t "It's a great way to cool down on a warm day."
+"He's going at a slow pace for me, although I know for a fact he would step hard on the gas if it were only him on this broom."
+t "Hey, look over there."
+"He points to my left, where the academy's rooftops rise on the hill, a park serving as its main campus, melting into the open streets full of residential houses and smaller buildings of the town."
+"The sun, still up in the sky, is barely obscured by the top of the grand building."
+"The shadow play is impressive."
+y surprised"That's beautiful."
+t "Perfect for flying, since the sun doesn't get all up in your face."
+y s"Can you fly like this on any broom, or is this one special?"
+t "I can use almost any object, even a chair, as long as I pump enough magic into it."
+t "But I like brooms because they look cool in the air."
+t "Is that a plane, a bird, a witch?"
+t "No!"
+t "It's Phantom!"
+y confused"Phantom?"
+y "Is that a new nickname?"
+t "Yeah, you know, I fly, and teleport, and my magic has this blue hue to it."
+y bored"Please drop it."
+t "Is it that bad?"
+y "Almost as bad as 'Tartarus'."
+t "Maan, I thought I had it this time, back to brainstorming then."
+y simple"Speaking of teleporting."
+y "Uhm, not to imply I'm not enjoying the ride, but wouldn't teleporting there be faster?"
+t "I can only teleport a couple of times a day, and I already did about four times, plus taking someone with me takes a lot of magic."
+y smug"I can get used to this."
+y simple"I'm still not great with heights though."
+t "We're almost there."
+t "The secret is to clutch the broom with your thighs, not butt."
+t "This way it's more comfortable, and you work out those thigh muscles."
+y smug"Big thighs save lives, after all."
+t "Waaay too many people would agree with you."
+"We enjoy the slow ride in silence, I've never been on a plane, helicopter, air balloon or anything like that, so Tate lets me focus on the view."
+"After some time, I start studying the peculiar cat's movements instead."
+"He watches every bird that goes by with the corner of his eye."
+"He keeps his ears extra sturdy, as if trying not to let the wind take his hoodie off, even if he never had it on in the first place."
+"His head naturally seems to be attracted by different spots in the forest underneath us, like the lake, a flower rich hill that looks very warm and cozy, would love to lay in there someday, and the train tracks he mentioned earlier."
+"It's only been a couple of hours since we first met in the forest, but I already have mixed thoughts about how to describe his personality. Up here, he looks peaceful and calm, but still curious."
+"While on the ground, I find it hard to not pull him by the ears at times."
+"Needless to say, I'm looking forward to spending time with him, and getting to know him better."
+t "Ladies and gentlemen, if you look right below you to your left, you'll notice our final destination for the day."
+t "Keep your seat belts fastened and your phones off, so we can land this thing without crashing."
+y simple"We can crash?"
+t "Sir! What are you doing in the captain's cabin?!"
+y "You mean pilot?"
+t "Oh, now you're teaching me about my own profession?"
+y bored"Sorry, geez, I'll get back to my seat."
+t "Thank you."
+t "And for your information, no, we can't crash, I'm a master at flying, watch."
+T "Although, hold tight."
+"I learned not to take words like that for granted, so I hold on for dear life, with both my thighs and claws."
+"And good thing I did, since Tate decided to do a loop in the air, just above the treetops."
+y surprised"Woah!"
+un cry"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHH!" with hpunch
+"My own surprise was cut short by Scribble's absolute terror filled scream."
+un "AND VERY REASONABLY SO!"
+un "TELL HIM NOT TO DO THAT AGAIN!"
+y ec"Hey, that was fun, let's go again!"
+t "I knew I liked you for a reason."
+un "NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO!" with hpunch
+stop music fadeout 2.0
+scene black with dissolve
+"We do two more loops before Tate finishes our descent."
+"I had nothing to eat since morning, so I'm not afraid of getting sick."
+"My feet touch the ground, and I take my first actual look around, seeing that we landed in a clearing in the middle of the forest."
+scene forest2 with longdissolve
+show catfly with dissolve
+PM "happy3"
+t "What did you think?"
+y smug"You sure know your way around a big piece of hard wood."
+t "Ha! Wood really is my specialty."
+"He sits sideways on the broom, floating in front of me."
+"Scribbles, you ok?"
+un cry"N-no, I think I'm sick."
+"How? I'm completely fine."
+un "I don't fucking know!"
+un "Ughh, I'll get you back for this."
+"I feel a bit bad for doing him dirty like that, but at least my 'pilot' had fun."
+t "So, here we are."
+t "I landed a bit farther away from our actual destination so I can give you some general directions."
+y confused"General directions?"
+t "If you take the path right behind me, you'll get to the main road, which you can take to get back to the academy, if you go forward, you'll get to an abandoned train wagon, it's waterproof."
+y simple"Cool?"
+y "Uhm, why do I need to know that?"
+t "Just in case I mess up the coordinates when I come back."
+y "Come back?"
+t "It will take just a second."
+PL "teleport"
+show cat20teleport
+hide catfly
+hide cat20teleport with dissolve
+y angry"Hey!"
+un tease"Haaa!"
+un "He left you for dead."
+un "What a dumbass, following a stranger to the middle of the forest."
+un "This is it, this is my revenge."
+"You didn't do anything to contribute to this!"
+un "Call it fate, darling."
+"Shut up... I still have my phone for emergencies, but he said he'll be back."
+"Although... what do I do till then?"
+"What does one do alone in the woods waiting for a friend that might or might not come back for them?"
+menu:
+"Hmm... I could..."
+"Take a look around.":
+$ Tate_points +=1
+y simple"I don't want to leave, obviously, he said he'll be back in a minute."
+y "But I don't want to just sit here doing nothing."
+un simple"Then let's take a look around."
+un "I remember the scents of the forest, and memories are starting to flow."
+"I choose a random direction, one that doesn't lead to the main road or the train tracks and walk that way, getting some branches out of my face."
+PL "chirp" volume 0.3
+"I am only a couple of steps away from the clearing, but something steals my attention."
+y "Scribbles, did you hear that?"
+un "Sounds like cries, very pitiful cries for help."
+"Just ahead, at the bottom of a tall tree, stood a small, featherless chick."
+"Pitiful indeed, as Scribbles mentioned, but not unworthy of kindness."
+y worried"It must've fallen from its nest, I think I heard some more cries from above."
+un curious"Are you gonna climb the tree?"
+y bored"No, I'm gonna toss it back up like a tennis ball."
+un simple"For real?"
+y pf"No... obviously I'm climbing up."
+un "Do you think it's ok to touch it?"
+y simple"It's either that, or it dies on the ground, so I'll take my chances."
+y sadsmile"It's ok little baby, I got you."
+"I take a paper bag from my backpack, put the chick inside, place the bag between my teeth and get to climbing."
+scene forest4 with dissolve
+"I forgot I'm not that great at climbing, and the tree had no low branches, so it was extra hard."
+un bored"A feline that can't climb trees?"
+"We're not all expert climbers..."
+"With a bit of struggle and a broken claw later, I get to my destination, and gently place the baby in its nest, along its two siblings."
+un "Are you satisfied with your Samaritan deed?"
+y ec"Yep."
+un "Let's see you get down now."
+y "..."
+y "....."
+un "..."
+y bored"Fuck."
+un bored"Yeah."
+y simple"Can you help?"
+un "I could cut down the branch you're on."
+y bored"Then forget it."
+t "Cody?!"
+t "Heloooo?!"
+y determined"Ha, never punished, suck it, Scribbles!"
+y worried"OVER HERE!"
+"A worried cat appears from between the rustling bushes."
+"His eyes change to confused amusement when he sees me clutching a tree branch with all my limbs."
+t "Now how did you get all the way there?"
+y "I was saving a baby bird that fell from its nest..."
+t "Awww, that's so sweet."
+t "Let me help you."
+scene black with dissolve
+"He flies up above my head, I grab the end of his broom and he begins to slowly descend."
+scene forest2 with dissolve
+show cat20simple with moveinright
+t "Was it alright?"
+y s"Yeah, it was just a little scared."
+hide cat20simple
+show cat21sadsmile
+"Tate looks relieved, and satisfied as well."
+t "I was a little worried you went back home or something when I didn't see you here, didn't think your heart suddenly grew feet and ran to a bird's rescue."
+y confused"Do I give off heartless vibes?"
+hide cat21sadsmile
+show cat21smile
+t "Nah, far from it."
+t "You might just be the second most wholesome person I've met, beside Dallan, nobody can be kinder than him."
+t "He'd give you a kidney if you ask him nicely."
+t "I tried and it almost worked, if I didn't tell him I don't actually want it."
+y simple"That's... worrying."
+t "Aaanyway, you didn't happen to bump into any nasty Nightfallen around here, right?"
+y surprised"No, don't think I- Wait."
+y angry"I forgot, this forest is filled with those guys, and you just left me alone like that?"
+hide cat21smile
+show cat21smug
+t "Relax Cinderella, I was only gone for a minute or two, plus, I haven't seen any Nightfallen in this part of the forest for a while now."
+y pf"Your reasons don't make me feel better."
+t "Let's get a move on before the sun starts to set."
+jump traintrack
+"Take a seat and wait for Tate to come back.":
+scene forest2
+y simple"I guess I'll just wait for him, how long can that take?"
+un "Famous last words."
+"I take out my phone, happy that I have signal, even if it's faint."
+"I was hoping for some fun notifications to interact with, but there was nothing other than a game update."
+y "I should delete that game..."
+un simple"How does this work?"
+y "What?"
+un "This device you're holding, how does it work?"
+un squint"It's called a 'phone' as far as I remember."
+y "Yeah, well..."
+y "I'm not sure how it works."
+y "I just know it uses satellite signals to connect to the internet and stuff."
+un simple"I don't know half the words you just used."
+y bored"I can't explain it any better, we can just call it fun magic."
+un curious"How do you not know how a device your own kind made functions?"
+y "I didn't make this, I just bought it, it's much more intricate than whatever YOUR kind had."
+un bored"Doubt it."
+un "Your kind is inferior in every way."
+PL "teleport"
+show cat20teleport with dissolve
+show cat20ec with dissolve
+hide cat20teleport with dissolve
+"Our argument is cut short by a flash of blue light."
+"Which surprisingly, didn't scare me as much as I thought it would."
+t "Hey!"
+y ec"Hey!"
+t "I did it!"
+y "You did it!"
+y s"Uhm, what did you do?"
+t "I came back exactly where I left off."
+hide cat20ec
+show cat21smile
+t "I'm glad you're still here."
+t "I was kind of worried you might've started to head home."
+t "Or wander off to never be seen again."
+y "That would be pretty stupid of me."
+t "I don't know how smart you are exactly, I mean, you did get scammed into signing into the Sorcery Shard."
+y pf"I was just naive, not stupid, and I didn't thanks to Dallan."
+y simple"Unless... the whole signature gathering was just a ploy to make me sign..."
+hide cat21smile
+show cat21smug
+y surprised"*gasp* Was it?"
+y "No...there's no...no way...right?"
+t "I'll never tell."
+y worried"God..."
+t "A genius villain or fate, whatever interfered in your life clearly wanted you around me."
+t "With that being said, you didn't meet any Nightfallen either, hopefully?"
+y simple"Don't think so."
+y angry"Hold up, I forgot, there are Nightfallen around!"
+y "And you just left me here alone?!"
+t "Oh stop fussing, I wasn't gone long enough for any of them to take your clothes off AND cum inside you."
+y bored"Geez, very considerate of you."
+t "Let's just go, before the sun goes down."
+jump traintrack
+"Take the main road back to the academy.":
+$ betray +=1
+scene forest2
+y sad"I guess there's a reason he told me how to get back..."
+un bored"Yeeep..."
+y simple"Well, time to go..."
+un "Yeeep..."
+y "Are we far from the academy?"
+un "I'd say about a mile, maybe a bit less."
+y "It's not that bad, I should be back in twenty minutes or less."
+scene forest3 with dissolve
+"I start advancing through the bushes and low tree branches until I find the road the cat mentioned, and begin my walk back to the academy."
+y sad"I don't even know how to feel..."
+y "I feel worse now than when my date stood me up two years ago."
+un tease"Look at the bright side!"
+y simple"..."
+y "And what would that be?"
+un bored"Welp, if you can't find one, then I for sure can't."
+un "Sucks to suck."
+y bored"*tsk*"
+"I walk for another minute in silence, trying not to sulk too much, after all, I still have Dallan, Aiden and perhaps Merina and Ollie to hang out with."
+"Maybe those guys won't leave me in the middle of the woods alone."
+"Maybe that is the bright side."
+un curious"Hey, do you hear that?"
+y simple"Hmm?"
+"Frantic rustle of leaves can be heard getting louder and louder."
+"Then a crash."
+show cat20dead with vpunch
+t "Ouch..."
+y surprised"Tate!"
+y "You came!"
+y simple"Are you alright?"
+t "Yeah I'm fine."
+t "I told myself I wouldn't do such abrupt landings anymore."
+y worried"You don't seem too good, maybe-"
+hide cat20dead
+show cat21mad2
+t "No! Don't change the subject."
+y simple"What was the original subject?"
+t "I told you to stay there, and I'd be back in a minute, and you actually decided to walk back?"
+t "Just like that?"
+t "Why did you agree to come with me in the first place?"
+t "And to think I actually got the coordinates JUST right this time..."
+y angry"Hey, don't put this one on me, you left me in a completely wild and unfamiliar territory and dipped!"
+y "I didn't know if you'd be back or not, so I decided to not look like a fool and head back."
+t "TWO minutes was all I needed."
+t "Have a bit of faith in me, damn it."
+t "At least start heading off after five."
+hide cat21mad2
+show cat21bored
+t "But fine, I suppose I could've been more clear."
+t "I just thought you'd be smarter..."
+y bored"What was that?"
+t "Let's agree to disagree."
+hide cat21bored
+show cat20angry
+y "Agreed."
+show cat20angry at right with move
+t "Now are you coming or not?"
+y angry"I'd love to..."
+t "Then hop on the broom!"
+hide cat20angry with moveoutright
+t "We're going a little faster this time, since you wasted some precious time."
+y sad"Sorry..."
+t "Yeah yeah..."
+t "...You scared me, you know?"
+y simple"Why?"
+t "As you said, this is a new territory AND it crawls with Nightfallen."
+y "I completely forgot about that part..."
+t "Luckily there aren't many around in this part of the forest these days."
+t "Still, I'd hate myself if I let anything happened to you."
+t "I knoooow, you're a 'special little guy', a recommended student, but still..."
+scene black with dissolve
+"We fly back to our original spot in silence the rest of the way."
+"It really was stupid of me to walk away like that."
+"What was I thinking?"
+"I sure hope this wasn't like a...life altering decision or anything."
+jump traintrack
+label traintrack:
+scene forestt with dissolve
+"We walk side by side out of the clearing, our tails brushing against each other almost as much as our pelts and clothes touch the thick bushes all around."
+"Somehow I didn't notice until now, but apparently, when he teleported back from his totally secret spot, he made a quick stop by the cafeteria."
+"He hands me some kind of cheese filled pastry he brought in a small kitchen cloth, which I gladly accept, since I didn't eat anything since morning."
+y s"This reminds me."
+"I reach into my backpack and fish out two ham sandwiches my mom prepared for my lunch, and hand one to Tate."
+"We munch ravenously on the gluten rich meal while walking further, a happy tune escaping Tate's throat at times."
+t "Did your mom cut this ham straight off an Angel's thigh, because it's heavenly!"
+y "She likes to marinate individual slices since she doesn't think the store does a good enough job with the seasoning."
+t "Brilliant."
+"The small plastic wrap from the sandwiches gets picked up by the wind as I was trying to throw it back in the backpack, getting stuck in a bush."
+"Tate quickly sprints towards it, grabs it, as well as an old candy wrap that was lying on the grass floor nearby, and comes back."
+"It's safe to say he doesn't appreciate litter."
+"We share a water bottle as well, and once we're done, I decide to press for information."
+y simple"Hey, Tate?"
+t "Sup?"
+y "Why did you leave all of a sudden earlier anyway?"
+stop music fadeout 3.0
+t "Here we are, my favorite spot!"
+scene tatetrain3 with longdissolve
+t "Or one of them at least."
+PM "pianorelax" fadein 3.0
+y confused"The train tracks?"
+y "Ok?... but why did you leave m-"
+"He puts his finger up against my lips, hard enough that I can feel the pressure on my teeth."
+t "Shhhh."
+t "Tell me, dear Cody."
+t "Do you live with your mother, still?"
+y simple"Is it that obvious?"
+t "Fatherless as well?"
+y "Accurate again."
+t "How many sexual partners did your mother have in the past year?"
+y blushmad"What the fuck?"
+y "How should I know?"
+y "A-and more importantly, why would I ever tell you that?"
+t "See?"
+t "There are things you don't want to tell me for personal reasons, and I won't make you."
+y bored"Ah."
+y "I understand now..."
+y simple"But I think it's unfair to compare that to why you left me alone in the forest for a while."
+y pf"I mean, how would you like it if I asked about your dad's riding rounds with your mom?"
+show cat21smug with dissolve
+t "Wouldn't bother me."
+"His smirk is kind of bothering me."
+y "Alright then, how many?"
+t "Zero."
+y simple"..."
+y bored"They're separated as well, got it."
+y pf"Well, in that case, how many dates did either of them go to in the last two years?"
+t "Zero."
+"His smugness is still there."
+y angry"H-how many times did any of them kiss you on those fluffy cheeks of yours?"
+t "Zero."
+y simple"Damn, strict parents."
+y "Birthdays?"
+t "Zero."
+y worried"Hugs?"
+t "Zero."
+y simple"Wow, your parents must really hate y-"
+un squint"Holy shit, he doesn't have parents, you fucking dumbass!"
+y "Oooooh..."
+y "You're an orphan..."
+t "Finally."
+y "I'm so-"
+hide cat21smug
+show cat21bored
+t "Oh but hold your pity, it's been a loooong while now, it doesn't affect me."
+t "I've decided a long time ago I won't sulk, depressed, disconsolate, sorrowful, dejected or miserable all day."
+t "I hate sad people."
+hide cat21bored
+show cat20smile
+t "There's always something to smile about, like these!"
+hide cat20ec with moveoutleft
+scene tatetrain with longdissolve
+scene CGc2
+"He hops on one of the shining, red, steel beams and tries to hold his balance with his arms."
+"His tail is moving uncontrollably, coiling and swinging making him lose the balance his limbs try so hard to keep."
+"So I give him a helping hand which he happily accepts."
+t "Or this."
+"He squeezes my hand a little tighter, making me blush."
+y blush"I was wondering throughout the day why you know so much about the academy."
+y "And a lot of people know you well despite being a first year like me."
+y "I'm guessing you've been living here for at least a couple of years now."
+t "Wow, it's your turn with our shared brain cell, it seems."
+t "You're right."
+t "The academy building was my playground for as long as I can remember."
+y simple"The building itself?"
+y "It doesn't seem like the best place for a child to be around."
+y "Aren't there sex classes and what not, constantly being taught here?"
+t "There are, but don't worry your little head."
+t "Those meanies made sure I didn't participate, look inside, hear about it or spontaneously teleport inside any classrooms."
+t "The windows were one sided, Aiden placed anti teleportation fields around classrooms, Dallan would lock the doors, and if I did come close, Merina and Chelsie would just push me down the hallway on icy floors."
+t "Kudos to them for taking such precautions, but sixteen-year-old me was REALLY pissed off."
+y "I'm surprised the old Headmaster didn't do anything about it."
+t "Hey hey hey, he was the BEST gosh darn Headmaster this place has ever had, unlike that coward excuse of a lion."
+y "He got under your skin that much, huh?"
+t "You could say that."
+y "Were you the only kid that decided to hang around the academy?"
+t "Kids aren't allowed even close to the main building."
+y "So why you?"
+t "I was... an exception."
+t "The Headmaster, the previous one, mister Sebil, is technically my father, adoptive, obviously."
+t "They never had children, and I never liked staying alone at home or with the babysitter, so I hung around the academy."
+t "I got to meet Dallan, Chelsie, Merina and everyone else."
+t "And with Aiden I have a more special relationship."
+y confused"More special?"
+t "He's adopted too, but we're complete polar opposites."
+t "He likes to think he hates me, but I know the truth."
+t "We were both adopted when we were six, and his dads forced him to get along with me once they found out about me."
+t "Obviously he's older."
+t "That's all I'll say about him."
+t "If you want more information, you should probably ask him sometime."
+"For now, I'm a bit more interested in the guy that's holding my hand, and chuckling every time our eyes meet."
+"The railroad has no end in sight as we keep walking downhill."
+"Beautiful blue butterflies flutter around now and again, as the sun's rays lose more degrees in angle by the minute, and their now golden fiery touch graze our intertwined hands."
+"The rays are probably touching more than that, but I don't care about anything else, as there's nothing more important at the moment, than knowing I contribute to giving this cat a genuine smile on his face."
+"His tail has been quiet and relaxed for some time now, used gracefully for balance, so my hand becomes useless in his, but as long as he doesn't ask for his hand back, why would I give up on it?"
+y simple"Can I ask you something?"
+t "As long as it's not about my hypothetical parents' love life."
+y s"Heh, it's not."
+y "How come this is your favorite place around?"
+y "Not to say the view is not beautiful or worthwhile, but why this part of the forest?"
+t "For starters, the train that passes once a month or so is scary enough that it keeps Nightfallen away."
+t "That means I can camp in peace!"
+t "Do you like camping, Cody?"
+y smug"Why wouldn't I like to sleep in unpredictable weather, get sucked dry by insects and not have any technology around for my basic needs?"
+t "Pff, okay, city boy."
+t "You're missing out."
+y s"Do you camp often?"
+t "Almost everyday."
+y surprised"Really?"
+y simple"Do you not... have a-"
+t "You are really pessimistic, you know that?"
+t "I do have a home, and SHOCKING! I share it with my adoptive parents."
+t "But I prefer the wild."
+t "I'm gonna have to take you to my super cool tent some time."
+y ec"I'd be lying if I said I don't want to see it."
+"The rails split in two at one point, and I follow the one Tate chooses."
+"Not much further along, we find a derailed locomotive and a wagon, old, rust starting to eat it away, and plants surround it."
+"Surprisingly, one of the lights is still somehow functional."
+y simple"That must be disturbing to the few trains that pass through here."
+t "Having to watch the corpse of one of their kind just chilling here?"
+y "Yep."
+stop music fadeout 3.0
+scene junkyard with longdissolve
+"Behind some more greenery, a small junkyard catches my eye, which is apparently our final destination."
+PM "happy20" volume 0.3
+show cat20smile with moveinleft
+t "So, what's your whole deal?"
+y simple"What do you mean?"
+t "Your powers and stuff."
+t "You must be pretty powerful if you were recommended."
+y "Oh, that."
+y "I can manipulate energy to some extent."
+hide cat20smile
+show cat20
+t "That is SO cool!"
+t "Energy manipulation? I've heard stories about you guys!"
+y simple"Stories?"
+hide cat20
+show cat20smile
+t "Yeah, fairytales mostly, since there weren't many people with that kind of magic in some time."
+t "One of the few topics outside of academy history I've been told stories about."
+t "Like this one prince, who brought his kingdom a huuuge energy crystal by slaying a dragon."
+t "He used his magic to weaken the beast, then further to spread the crystal's energy to everyone, bringing people light."
+t "Are you also a magical prince with the power to slay dragons?"
+y "I doubt I'm THAT powerful."
+t "Demons?"
+un bored"Don't you dare answer that one."
+"I shrug."
+hide cat20smile
+show cat20simple
+t "A savage Nightfallen?"
+y awkward"M-maybe?"
+t "A... slime?"
+y "...yes..."
+hide cat20simple
+show cat21bored
+t "You don't seem too sure."
+hide cat21bored
+show cat20smile
+t "Well, no matter, as long as you have some magic, maybe you can help me out with my little training?"
+y awkward"What kind of training? I'll help with any training!"
+"Anything to stop being questioned..."
+t "I'm trying to use my magic to teleport things around without touching them."
+y s"That seems pretty useful."
+y "What do you want me to do?"
+t "First off, if I collapse from exhaustion I'll need you to carry me on your back aaaall the way back."
+y bored"Not gonna happen."
+hide cat20smile
+show cat20smug
+t "Heh, I know, noodle arms, I'm joking."
+hide cat20smug
+show cat20smugclose
+"He comes closer and starts poking my hands, biceps, armpits and ending with the belly."
+"The most vulnerable part... foul play."
+y ec"haha, stop it, stop, T-Tate p-please."
+y angry"I SAID STOP!"
+hide cat20smugclose
+show cat20smile
+t "Damn, you're really soft."
+y simple"Thanks?"
+t "But seriously, the thing is, I already have the ability to teleport things at a distance if I hit them with a spell."
+hide cat20smile
+show cat21smug
+t "Like this."
+show stick1 at left with moveinleft
+"He throws a stick up in the air and points his finger at it."
+show stick2 at left with dissolve
+hide stick1
+t "Bang."
+"A small ball of light, the size of a marble hits the stick and it disappears-"
+hide stick2 with dissolve
+show stick2 at right with dissolve
+show stick1 at right
+hide stick2 with dissolve
+"Reappearing a couple of feet away."
+y surprised"Woah! That is a super creative usage of your power."
+hide stick1 with moveoutright
+t "Glad you can see my overwhelming talent."
+hide cat21smug
+show cat20
+t "But I want to do it purely with my MIND!"
+t "I'm not sure what to do exactly to achieve that, and seeing how you're a recommended student-"
+"Not this bs again..."
+t "I thought you could give me some tips."
+hide cat20
+show cat20determined
+t "That is your role today."
+t "Be my tip guy."
+y awkward"Uhmmm."
+t "Come ooon, give it to me."
+un tease"You heard the guy, give him your tip."
+"I don't know any, how could I?"
+"Please tell me you can help me."
+un curious"You don't know ANY tips?"
+un "Your whole thing revolves around mind magic."
+un ang"The only reason you weren't influenced by MY mind control spell, is because of your supposedly superior mind magic!"
+"I didn't ask for an argument, just tell me if you can help or not, I don't want to disappoint him!"
+un bored"*sigh*"
+un "I'm not well versed in transportation spells, but one of the first steps in casting spells with your mind is strong emotions."
+un "At least for beginners."
+un "It would also help to see how much he ACTUALLY knows first."
+y s"Alright, but before that, can you show me how far you've gotten with your efforts until now?"
+t "Certainly, watch this!"
+stop music fadeout 2.0
+show leaves1 at left2 with moveinleft
+PL "button"
+"He picks up some leaves from the ground, takes a deep breath, then throws them in the air."
+show cat20leaf1 with dissolve
+hide cat20determined
+PL "button"
+"As the small, slightly withered leaves descend slowly, he places his fingers on his temples, and directs his bulging eyes towards the falling leaves."
+hide leaves1 with dissolve
+show leaves2 at left2 with dissolve
+hide cat20leaf1
+show cat20leaf2
+PL "button"
+"We both follow them with our gaze..."
+hide leaves2 with dissolve
+show leaves3 at left2 with dissolve
+hide cat20leaf2
+show cat20leaf3
+PL "button"
+t "..."
+hide leaves3 with dissolve
+show leaves4 at left2 with dissolve
+PL "button"
+y simple"..."
+hide leaves4 with dissolve
+PL "button"
+t "....."
+y bored"So nothing?"
+PL "button"
+hide cat20leaf3
+show cat20tired
+t "Nothing."
+PL "button"
+hide cat20tired
+show cat20
+t "So far!"
+PM "happy20" fadein 3.0 volume 0.4
+t "But that's why I need your help."
+y simple"Do you even know if mind casting is possible for teleportation?"
+t "Yes, mister Sebil tried to teach me sometime ago, but he gave up fast saying I still need a couple of years of training..."
+t "'Maybe when you're a senior'."
+t "Yeah, sure, like I'm going to wait that long."
+hide cat20
+show cat20determined
+t "Now give me some wisdom, recommended boy!"
+y s"Alright, here is the first share of wisdom."
+y "Strong emotions are a good catalyst for mind spells."
+hide cat20determined
+show cat20smile
+t "So, I should think of something that evokes strong emotions, huh?"
+y "That's basically it."
+t "Hmm, let me try."
+hide cat20smile
+show cat20leaf2
+show leaves2 at left with dissolve
+"He does the same thing with the leaves, and the exact same gestures."
+hide leaves2 with dissolve
+hide cat20leaf2
+show cat20laugh
+"Except that this time, when the leaves fall, he erupts into laughter."
+y simple"What's so funny?"
+y "What were you thinking about?"
+t "AHahaha, s-sorry, hAha."
+t "I was just imagining you naked."
+y blush2"What's so funny about that?"
+hide cat20laugh
+show cat21smug
+t "Oh, you know..."
+y blushmad"Stop saying I know stuff, I literally don't!"
+t "Aww, you're blushing, you're so cute."
+y "..."
+y bored"You're lucky compliments work well on me."
+hide cat21smug
+show cat21simple
+t "Your tip didn't work, by the way."
+y angry"Well you're not supposed to think of something funny!"
+y simple"I was referring more to anger, sadness, depression, stuff like that."
+t "Hmmm..."
+t "I don't really have things to be unhappy about."
+hide cat21simple
+show cat20smug1
+t "Especially now, since you're here."
+"I continue to stay red faced while he winks at me."
+"Do you have any other means to help, perhaps?"
+"Scribbles?"
+un bored"Emotional attachment might help, if he tries to teleport something small, with personal value, he might be able to do it."
+y simple"Do you have any small, light object that you care about?"
+hide cat20smug1
+show cat20smile
+t "A lot of things, why?"
+y"Use one of them instead of the leaves, objects with emotional value might be easier to touch with your mind alone."
+t "That makes sense."
+hide cat20smile
+show cat21simple
+t "Well, let's see..."
+"He searches through his pockets, which hold more things than I expected."
+t "I have Merina's hair pin, she gave it to me in my long hair phase."
+y simple"I'd love to see a photo of that."
+t "Aiden's mini dagger's sheath he 'lost' last year."
+y "Hope he doesn't find out you have it."
+t "Dallan's recommendation letter for me."
+y "You just carry that one around?"
+t "Sometimes, because why not?"
+hide cat21simple
+show cat21smile zorder 1
+t "Oh, and this."
+show daisy1 zorder 2 with dissolve
+"He takes out one last item, from an inside pocket in his cropped jacket, a plastic daisy, uncannily perfect, which is exactly what gives away the fact that it's fake."
+t "This was... a gift."
+t "I'll try it with this."
+hide cat21smile
+show cat21sadsmile zorder 1
+show daisy1 zorder 2
+"He ponders throwing it in the air like the leaves, but stops."
+t "Can you..."
+t "Hold this, for a moment."
+hide daisy1 with dissolve
+y simple"Alright."
+hide cat21sadsmile
+show cat21close
+"Once again, he takes a deep breath, this time holding it in for longer, with his eyes closed and a serious expression on."
+"He concentrates on the daisy in my palms, and it begins to glow a faint light blue shade, rising less than an inch in the air."
+show daisy2 with dissolve
+show daisy1 with dissolve
+hide daisy2 with dissolve
+"Before disappearing completely, and reappearing in his hands, that are now cupped close to his chest."
+hide cat21close
+show cat21simple
+y ec"You did it!"
+"It takes a moment for him to realize, but once his eyes lock with the daisy again, he grins."
+hide daisy1 with dissolve
+hide cat21simple
+show cat20ec
+t "I did it!"
+y ec"High five!"
+show cat20ec with hpunch
+"We do a double hand smack as we giggle to the victory."
+t "Mind magic Mind magic Mind magic!"
+y ec"Mind magic Mind magic Mind magic!"
+hide cat20ec
+show cat21smile
+t "It's probably going to be useless for now, but I'm glad I at least know I can do it."
+t "Might come in clutch at some point."
+hide cat21smile
+show cat21smile1
+t "Thanks for the tips!"
+t "I knew you'd know what to do."
+y s"You're welcome, and hey, it might be useless now, but give it some practice, and maybe you'll be able to teleport other people with your mind!"
+hide cat21smile1
+show cat21smug
+t "Are you sure you'd want that?"
+t "Then my power would be limitless."
+y smug"As long as it makes you happy."
+hide cat21smug with dissolve
+"We sit down on the grass, by the train tracks, as Tate continues to practice teleporting the daisy, the pin, the letter and the dagger sheath from one of my hands to the other, since he's not allowed to touch any of them if we want this to work."
+"Every time he does, a laugh crosses his face, a frown or even a tear."
+"I suppose Scribbles' emotion tip worked way better than anticipated."
+"Although I do wonder what he thinks about every time."
+"Minutes pass as we play around and talk about each other's powers."
+"Unfortunately my phone charging ability was not as impressive to him as it would've been for almost anyone else, since he doesn't have a phone, and never did."
+"Then, his face starts to sour, unexpectedly."
+show cat21sad with dissolve
+"A bored, melancholic gaze in his eyes."
+t "..."
+t "Sorry I dragged you all the way over here."
+y confused"Huh?"
+y "Why?"
+y "Where is this coming from?"
+t "I don't know..."
+t "Dallan and Aiden were right, I should've played the tour guide more today, since I know so much about the academy from stories and experience, instead of dragging you in the middle of nowhere."
+t "To do whatever we're doing right now."
+t "It's the least I could do after you helped me so much."
+"This really took me by surprise."
+"I didn't expect this sincerity coming from him."
+"He seems genuinely sorry, even if he really shouldn't be."
+un bored"You are very easy to fool, manipulate and gaslight."
+un eyeroll"By anyone but me, apparently."
+un bored"Just you wait until I get my extremely hot body back."
+y sadsmile"I don't think you should've changed anything."
+y "I had fun today, and I learned stuff."
+hide cat21sad
+show cat21simple
+t "You did?"
+t "Like what?"
+y smug"I know what a Narnian carpenter did in 1994."
+hide cat21simple
+show cat21smile
+t "Heh, at least I'm not the only one cursed with that useless information now."
+y"I know where I can go if I want to enjoy nature without the worry of Nightfallen creeping in every corner."
+y "Doubt many people beside you know about that."
+hide cat21smile
+show cat21smile1
+t "That's true..."
+t "And I suppose that the test the Headmaster wants us to complete must include some forest ventures, if I know him well enough."
+y ec"So then it's good that I get familiar with it!"
+y smug"Plus, who said I care about all these technicalities."
+y "I much rather work on unlocking new amazing abilities, like you did today."
+y ec"Or soar the skies on a broom."
+hide cat21smile1
+show cat21sadsmile
+t "Can I trust that you're not just saying this?"
+t "Do you mean it?"
+t "I won't be mad if you don't."
+t "I much prefer honesty and loyalty over white lies, even if they might hurt sometimes."
+menu:
+"Do I actually rather have fun and fool around instead of learning about the academy, or am I just trying to make him feel better?"
+"I absolutely mean it. (Truth)":
+y ec"I swear I mean everything."
+y smug"I really hope I didn't cement myself as a boring nerd in your eyes, because I expect you to take me on more adventures in the future."
+show cat20ec with dissolve
+hide cat21sadsmile with dissolve
+"If the sun were to disappear right now from the horizon, I wouldn't know, since it has just risen on Tate's face."
+un squint"That's so cheeeeesy, bleh."
+t "Oh trust me, I have things planned out already, just the two of us!"
+y surprised"Already?"
+hide cat20ec
+show cat21smile1
+y "We met today."
+t "You get to know a person best in the first, like, what? Three? Seven minutes?"
+t "I have enough information gathered about you to make somewhat correct assumptions."
+y smug"Is that so?"
+y "I suppose you're making some sense there."
+y "And I can't fight against nature."
+hide cat21smile1
+show cat21blep
+y s"Being friendly is just in your blood."
+"He looks at me with eyes closed and tongue out."
+"Stop being so goddamn cute..."
+"Spontaneous topic change time."
+jump afterlie
+"There might be a lie or two in what I said. (Truth)":
+y awkward"Alright, I might've exaggerated how much fun I actually had, just a tiiiny little bit."
+hide cat21sadsmile
+show cat21smug
+t "A-hah."
+t "I had a little nudge."
+t "I appreciate the honesty, even if it's a bit disappointing."
+t "It just means I have to try harder."
+y confused"A 'nudge' you say?"
+y "Why?"
+t "You're a little... unadventurous."
+y bored"You think I'm boring?"
+y angry"I'm not boring!"
+y "I can be lots of fun!"
+t "It's not that I don't believe you, it's just that you didn't give me reasons to trust you on that."
+un bored"Pretty wise words from such a foolish cat."
+y bored"Let's just change the topic."
+jump afterlie
+label afterlie:
+scene junkyard
+show cat20smile
+y simple"If I may ask, why did you need to get out of detention so desperately?"
+y "It didn't seem like that's your first visit there."
+hide cat20smile
+show cat20simple
+t "..."
+t "You're right, I'm quite familiar with punishments, but this time, I had reasons to not want to be stuck there for hours."
+y "Such as?"
+t "It's the same reason I teleported away earlier."
+y "Ah, I get it, then I won't press further."
+y "I'm assuming I won't get an answer anyway."
+hide cat20simple
+show cat21sadsmile
+t "Thanks..."
+t "That reminds me, do you mind if I leave you alone for just a second again?"
+y "If you must, I won't stop you."
+y bored"But if a more adventurous Nightfallen decides to come near the iron-monster's tracks, then my death will be on you."
+hide cat21sadsmile
+show cat20smug
+t "You're hot enough to attract their dicks, not their claws."
+y "That is sooo reassuring."
+t "Be back in a sec."
+t "Thank you again, Cody."
+PL "teleport"
+show cat20teleport
+hide cat20smug with dissolve
+hide cat20teleport with dissolve
+un simple"Cool, you have another free minute."
+un "If not a Nightfallen, hopefully no wild animal will come give your face a taste while we're at it either."
+y smug"I only let cute cats taste this face."
+un suspicious"Stop, literally stop."
+un "I wanted to teach you a very useful spell in the meantime, but you're too distracted by your cat addiction to-."
+y surprised"No no no, wait!"
+y "I'm sorry, I want to learn new spells!"
+y "If there are spells I can learn in under a minute then bring them on! That would be awesome!"
+y s"In fact, you should've said something about that earlier!"
+y "Way earlier."
+un bored"I don't feel like sharing all my ancient knowledge with you just yet, so I'm doing this for two reasons."
+un "One, this spell is easy to get anywhere."
+un "With or without me, you might find it sooner or later."
+un "And two, it might be crucial for your survival."
+y simple"That's ominous, what spell is that?"
+un "Teleportation Canceling."
+y "How is that 'crucial'?"
+un "That cat is one hundred percent going to murder you, he's giving off serial killer vibes."
+y bored"That's because you don't know what a 'friend' is."
+un ang"Are you calling me a loser?!"
+y "I'm calling you uninformed."
+y simple"Tate is a little weird and full of energy, but definitely harmless."
+y "Anyway, even if I don't think it's that important, I'd still want to learn it, I want as much magic as possible."
+y s"What do I have to do?"
+un bored"Fine, just disregard my warnings and use me for your own benefit."
+un "I'm used to it."
+y smug"Yeah yeah grandpa, can we get on with it?"
+un "*sigh*."
+un "First off, find a big stick, a branch, if you may."
+y simple"Alright, let's see."
+"Surprisingly, there aren't many fallen branches around, most likely a result of the lack of wildlife and Nightfallen around the train tracks."
+y "Where do I-"
+un "Just break one off from a tree, it ain't that deep..."
+y bored"Sure, let me just violate a tree real quick."
+show branch1 with dissolve
+"I find a low hanging branch, with the least amount of leaves on it, one that is starting to wither, and break it off."
+y s"Here, now what?"
+un "If you'd allow me, I'd like to use magic to shape it a bit."
+y "Permission granted."
+hide branch1 with dissolve
+show branch2 with dissolve
+"I feel a tiny bit of magic being drained from me, as the bark starts to crack and fall, leaving the naked wood underneath, then even that gets smoothed out."
+"The final product feels almost polished."
+y s"Cool, what now?"
+un simple"Now you take this new and improved branch..."
+un ang"And go fuck yourself with it."
+un "Nobody calls me a grandpa you absolute doorknob."
+y angry"Damn it Scribbles!"
+y "I said I'm sorry!"
+un "No you didn't!"
+un "I would've accepted an apology, but you didn't bother to formulate one!"
+y worried"Then I'm sorry! Ok?"
+y "I got a bit excited about a new spell."
+y simple"You're not a grandpa, you're a sexy, youthful man."
+un sidee"Now call me a dilf."
+y simple"What?"
+y confused"Do you know what that is?"
+un sidee"Your mind mentions this word a lot, so I'm familiar."
+y bored"Are you even a dad?"
+un suspicious"No, but I like the idea and how it sounds, so do it or else no spell for you."
+y "..."
+y pf"You're... a dilf."
+un pride"Why thank you very much for noticing."
+un "Oof, is it hot in here or is that just me?"
+PM "happy20" fadein 2.0 volume 0.3
+y bored"Can we pleaaase resume our business?"
+un bored"Alright, fine, here is the real deal."
+hide branch2 with moveoutright
+"I throw away the smooth branch that I only now realize looks a lot like a dildo."
+"Maybe a bear or something can have fun with it..."
+un "You probably remember the spell is done through a snap of fingers."
+un "In order for the snap to take effect, you need to, one:"
+un "Have the person who's magic you cancel in your vision."
+un "And two, you need a secondary soul to play the role of catalyst."
+un "And that secondary person will lose all their magic for the duration."
+un "Otherwise, if you use this spell on your own, you will cancel both the teleportation, and your own magic altogether."
+y "In other words, I can't learn this, who am I gonna use as a catalyst?"
+un "It's me, genius."
+y simple"Oh."
+un "I'm technically another soul inside your body."
+un "You can't be seen using my magic anyway, so if you ever need to cancel teleportation, it wouldn't matter whether or not I can use spells."
+y "Can just anyone learn this then, as long as they have a person as a catalyst?"
+y "That would make Tate's whole thing kind of... useless."
+un "No, not just anyone."
+un "You need a person you trust with your life, and since we share the same body, technically I have no choice but to trust you with my life."
+un "Although it is easy to learn, only those with light, energy or trickery focused abilities can use it."
+un "Like that tiger friend of yours."
+un "Plus, if someone ten times bigger and stronger than the cat cancels his magic without a second soul, it wouldn't matter, since they could just crush the cat with pure strength."
+un "All that matters is to not let your opponent escape."
+y "I see."
+y "I wonder who Aiden's secondary person is..."
+un "So then, are you ready to learn?"
+y "I'm not sure..."
+un simple"W-what?"
+un squint"The fuck do you mean you're 'not sure'?"
+un "Why did I bother explaining everything to you then?"
+y simple"The problem is that I don't know how Tate would react if he knew I suddenly learned a specific spell just to counter him."
+un suspicious"How, in the actual fuck, is he supposed to know you learned the spell in this exact moment, and not like, five years ago?"
+y worried"I don't know, it just feels weird."
+un "Fine, in that case, give me your final answer right now, if it's a no, you'll have to find the final steps on your own someday."
+un "Because I'm already humiliating myself enough to take this audacity from you, I'm not opening my schedule for whenever you change your mind."
+menu:
+"Should I learn a teleportation canceling spell?"
+"Could be handy.":
+$ Tate_points +=1
+$ spell+=1
+y s"You're right, it could come to be useful in the future."
+y "And he wouldn't know I learned it today."
+un eyeroll"Thank you for not being braindead."
+jump learnspell
+"I'd rather not have that knowledge.":
+y worried"No, Scribbles I couldn't, becau-"
+un pride"Nope, shut the fuck up, I don't need your weak ass reasoning behind this."
+un "I get it, you're stupid, let's move on with our lives and never speak of this again."
+y "But I-"
+un suspicious"SHH!"
+y simple"..."
+"I stand there in silen-"
+un squint"I SAID SH-"
+un simple"Oh, you're just monologuing, sorry, carry on."
+"..."
+"As I was saying, I stand there in silence for another minute, pondering my decision."
+jump afterlearnspell
+label learnspell:
+y s"So how do I activate it?"
+un simple"First off, repeat these words: Inrita fatum, transibit cum illis."
+y simple"Cum?"
+un bored"Not that kind of cum, you slut."
+un "Say that while snapping your fingers."
+un "Usually the activation process goes a bit differently, but that's because you have to touch the catalyst's body to do so and we... well... we can't touch."
+"I do as he says, barely remembering the strange words."
+"As soon as I snap, my fingers glow brightly for a moment, before turning back to normal."
+un "Done, it's activated."
+un "Whenever you want to use it, just think of me and your other target switching places."
+y "It's a whole lot of trouble just to cancel some mobility spells."
+un "Well, canceling ANY spell is hard work, usually, unless your affinity is specifically spell canceling."
+y "Interesting."
+un "One more thing."
+un "Keep in mind this spell can also cancel someone else's cancellation, it's like a common switch."
+un "Not sure if this will ever be useful, but remember it."
+y "Will do."
+jump afterlearnspell
+label afterlearnspell:
+PL "teleport"
+show cat20teleport with dissolve
+show cat20
+hide cat20teleport with dissolve
+"PTSD hits me like a truck as Tate suddenly appears inches from my face, with a smile on."
+"A BIG smile on."
+"Wherever he went, it left him satisfied."
+y scream"Ah!"
+y worried"Can you stop doing that?"
+t "Why?"
+t "You're cute when you're scared."
+y simple"What are you so excited about?"
+t "Secret, for now."
+t "But I do want to share it with you soon."
+y pf"You're such a tease."
+y "In more ways than one."
+hide cat20
+show cat20smug1
+t "I know, but that's what you love about me, right?"
+y bored"You can say that."
+t "The sun is starting to set, come on, we don't want to miss it!"
+y simple"Miss it?"
+hide cat20smug1 with dissolve
+show catfly with dissolve
+t "Hop on!"
+"He gets on his broom and gestures for me to join him."
+stop music fadeout 3.0
+scene black with dissolve
+"I almost forgot we flew all the way here, so it makes sense to do the same on the way back."
+"The ascension along the forest's tree line made me, once again, a little jumpy."
+"Which meant more claws in poor Tate's stomach."
+scene chibitate23 with longdissolve
+PM "wisp"
+"As soon as my eyes got brave enough to peek, I was stunned by the sky's colors."
+"We enjoyed a silent ride for a while, as my eyes jumped from cloud to cloud."
+y smug"I doubt I'll ever get tired of this."
+t "It's a good way to discover new places I can teleport to."
+y s"Ah, so my suspicions were right, you do have to know a place before teleporting to it."
+t "Obviously, otherwise, I'd be in your mom's bedro-"
+"*smack*" with hpunch
+t "Ouch."
+y bored"Keep my mom's name out of your damn mouth, you silly goober."
+t "Your mom's name is 'mom'?"
+y bored"You know what I meant."
+t "Huehueheu, don't read too much into my jokes."
+t "Speaking of names, what do you think of Ray?"
+y simple"Ray?"
+y "Short for 'Raymond', I presume?"
+y "It's pretty nice."
+t "More like 'Rey de la Sombras'..."
+y confused"Huh?"
+y "Doesn't that mean, 'Shadow King'?"
+t "Damn it, of course you speak Spanish..."
+y simple"Wait, Tate, is this about your nickname game?"
+t "Wouldn't call it a game... but sure."
+t "So what about it?"
+y bored"It's silly."
+t "You just said it's nice!"
+y pf"Not the full nickname."
+y "It just feels a bit over the top."
+y "Like 'Tartarus', or 'Shadow Prince' or 'Phantom'..."
+t "Purple Demon?"
+y "No..."
+t "Damn it..."
+y simple"I do have to agree with what Aiden said before, seems a bit disrespectful, or at least weird to be looking for a cool new nickname."
+y "Even if it's for a hunter's career."
+y "Your name is fine as it is."
+t "Yeah, just a cool nickname..."
+t "I suppose you might be right."
+"Tate ends our conversation there, and we continue the rest of the way in silence."
+"Thankfully, it wasn't awkward, since the view was taking our attention away anyway."
+t "Can never get enough of those reds, oranges and yellows."
+t "Some of my favorite colors."
+y s"Not purple?"
+t "Nah, it's just the motif I'm rocking, because let's be honest, I'm slaying it."
+t "Not as much as those piercing pink eyes of yours~"
+y smug"Smooth, but too cheesy."
+y "I prefer sweet over savory."
+t "I HAVE to be cheesy."
+t "Why else did I swoop you off your feet with my broom for?"
+y blush"Stoooop..."
+t "Don't cover your ears, you're gonna fall!"
+y pf"You said it's impossible for me to fall!"
+t "It's impossible to get hurt, but if you break my heart first with your denial, then I won't be able to save you!"
+Y screamblush"Aaaaghh!"
+"He continues to make puns, make cheesy remarks and overall make me smile while blushing all the way back."
+"It was a bit hard not to jump off sometimes, but as much as my ears were scratched by his words, my brain is waiting impatiently to hear what else he comes up with."
+scene black with dissolve
+stop music fadeout 3.0
+"At last, he lands the broom near the academy's front garden, where we left off."
+scene rooftop with dissolve
+PM "pianorelax" fadein 3.0
+"We were just in time to catch two tired figures emerging from the front door of the building."
+"Beaten up might be a better way to describe them, now that they're closer."
+show wolf20dead at right with moveinright
+show tiger20dead at left with moveinleft
+show cat20simple with moveinright
+d "Hey you two."
+d "Hope you didn't get in trouble without us around, haha."
+y simple"Not as much as you did."
+y "What happened?"
+hide cat20simple
+show cat21smug
+t "Let me guess, Aiden's ex's finally decided to team up?"
+t "Not even the defender's leader can stop a crowd that big."
+a "You're lucky my fists are tired, munchkin."
+t "No thanks, not into fisting."
+y surprised"You have that many failed relationships, Aiden?"
+"He looks at me surprised, turning embarrassed."
+a "N-not 'failed'."
+a "We just had... different interests in mind at the time."
+t "His interests were a dickin' while theirs were lovin'."
+a "That's... not entirely false..."
+a "But very broad."
+a "And overly simplified."
+a "I promise I'm not that shallow."
+d "Well, not ex's, but we did have to stop my members from throwing a new summoner student out the window because he accidentally entered our headquarters..."
+a "Then got in a fight with my slayers, but retreated since they had weapons ready."
+hide cat21smug
+show cat21simple
+y simple"Oh wow."
+t "Where was Haima while this was happening?"
+d "Leading the slayers..."
+t "oh."
+a "We finally managed to calm the waters, after me and Dallan did a fake arm wrestling to see 'which Shard is better', and we 'tied'."
+d "Haima was a bit furious about that."
+d "Are you going to be able to manage them?"
+a "They'll be fine, there's always Monty to take their anger on."
+t "Monty's resilient."
+show wolf20sadsmile at right with dissolve
+hide wolf20dead with dissolve
+d "But enough about our day, what about you, Cody?"
+d "What did you think of your first day here?"
+hide tiger20dead with dissolve
+show tiger20bored at left with dissolve
+a "You should probably go take some shots at the nurse's office after spending so much time in close proximity to this cat."
+hide cat21simple
+show cat20smug
+t "Don't listen to him, Cody, he's jealous."
+y simple"Jealous of what exactly?"
+hide tiger20bored
+show tiger20surprised at left
+t "Well obviously it's me because we-"
+a "H-heeyy, why don't you respond to Dallan's question while we head to the cafeteria, I think we are all starving, right?"
+d "You can say that twice."
+hide wolf20sadsmile
+show wolf20simple at right
+d "Actually, don't, it will make me starve more."
+t "I can certainly use more than bread in my system right about now."
+scene black with dissolve
+jump groupdinner
+label groupdinner:
+PM "lunch" fadein 3.0 volume 0.5
+"We make our way to the cafeteria, the three guys take turns leading the way, since I'm the only one that doesn't know where it is."
+"Tate tells Dallan about our forest walk, but he sure as hell likes to exaggerate things."
+scene cafsun with dissolve
+show cat20 with moveinright
+show tiger20bored at left with moveinleft
+show wolf20 at right with moveinright
+t "Then, I make three hoops in the air, while standing up."
+t "Cody stands there, absolutely and utterly safe, while I jump off and call the broom back to me, catching it in mid air and getting back on."
+a "Then everybody clapped..."
+hide cat20
+show cat20ec
+t "Exactly!"
+d "Seems like you had a lot of fun."
+hide cat20ec
+show cat21smug
+t "And Cody gave me some tips on how to teleport things with my mind."
+a "Is that actually true?"
+y awkward"Yeah, pretty much."
+"Tate continues with these stories while I nod along."
+"Aiden, unlike Dallan, obviously doesn't buy most of them, but they're harmless, and we both let it slide."
+"It's pretty late, which means there are fortunately enough empty seats for us four."
+"We are all hungry, so we get multiple trays full of different food for the table."
+"Mine in particular, had half a rotissserie chicken, some mashed potatoes and a large, green salad."
+"Tate got two burgers with a ton of fries."
+"Aiden is a steak kind of guy, with fancy grilled veggies on the side, and Dallan's tray is basically filled with all of our meals combined."
+"That man can eat..."
+"I'm not rushing to be anywhere, and it's a nice, golden, cool evening, so I decide to take it easy on the food and make some conversation with these guys."
+"Or at least the ones I interacted with before in a meaningful way."
+"After all, can't ask someone a personal question if you didn't win any friendship points for them before, right? Haha."
+un curious"Why'd you say it like that?"
+hide wolf20
+show wolf20eat at right
+menu questionss:
+"I'll talk to..."
+"Aiden.":
+if Aiden_points >=1:
+scene cafsun
+show cat20
+show tiger20bored at left
+show wolf20 at right
+y s"Hey Aiden, may I ask you something?"
+A "Go ahead."
+y "Earlier today you ran off as soon as the meeting ended."
+y "Do you mind if I ask why?"
+a "Yes."
+y simple"oh."
+t "Don't waste your breath Cody, he's a time wizard."
+y surprised"Really?"
+hide tiger20bored
+show tiger20iritated at left
+a "I told you a THOUSAND times, I am NOT a time wizard!"
+t "Hmmm, I don't remember it being a thousand, are you sure it's not a different me from another timeline, you slutty time wizard?"
+a "Grrr...yes, I'm sure."
+t "Then why do you always disappear for no reason?"
+d "And have so much free time while completing all your work..."
+a "Not you too..."
+d "I'm JUST saying, I have no other explanations so even that starts to sound plausible."
+y simple"Haima was pretty pissed, as if it happens a lot."
+a "Drop the subject, or I'm getting up right now."
+hide cat21smug
+show cat20simple
+d "..."
+t "..."
+y "..."
+y "Sorry... didn't mean to pressure you."
+hide tiger20iritated
+show tiger20bored at left
+a "It's alright, I understand, but now that YOU understood as well, we can stop thinking about it."
+a "I'm not a time wizard, and my motives don't concern you."
+a "End of story."
+"Questions still dangle above my head, but I don't want to play with the bomb that is his temper, so let's see what else is on the menu."
+jump questionss
+else:
+"I don't think I'm good enough friends with him to deserve answers to my personal questions..."
+"Maybe if I chose his brochure back then, or something."
+"I should try somebody else."
+jump questionss
+"Tate.":
+if Tate_points >=1:
+scene cafsun
+show cat20
+show tiger20bored at left
+show wolf20 at right
+y s"Hey, Tate?"
+t "That's me."
+y simple"So... you're a first year, that means you'll be joining the Sorcery Shard after the auditions, right?"
+t "Yep."
+y pf"So why do you have a badge?"
+hide cat20
+hide cat21smug
+show cat21simple
+hide wolf20eat
+show wolf20bored at right
+hide tiger20bored
+show tiger20iritated at left
+"The two guys next to him give him a sour look."
+d "Yeah, tell him why."
+a "I'm sure it will be a completely innocent reason."
+hide cat21simple
+show cat21scared
+t "I, uhmm."
+t "I stole it."
+y pf"Why?"
+t "I wanted it."
+y simple"You don't usually have stolen goods displayed on your chest like that."
+d "Well we got it back from him, multiple times."
+a "But he always sneaks one out anyway."
+hide cat21scared
+show cat21smile
+t "So they finally decided to give up."
+t "Smartest decision they ever made."
+t "I've had it since I was thirteen."
+hide wolf20bored
+show wolf20frust at right
+"Dallan cringes at the severe rule breaking confession."
+t "The previous leader of the Sorcery Shard thought it was cute that I wanted to be in their Shard so badly, so he didn't try to stop me."
+t "And Merina gave up after my second scavenge."
+y smug"So you're a long lasting, serial troublemaker."
+hide cat21smile
+show cat21smug
+t "Pleasure to meet you."
+"I should change the subject before Dallan manifests the first angry vein in his life."
+hide wolf20frust
+show wolf20eat at right
+hide tiger20iritated
+show tiger20bored at left
+jump questionss
+else:
+"I don't think I'm good enough friends with him to deserve answers to my questions..."
+"Maybe if I chose his brochure back then, or called him cute once, or something."
+"I should try somebody else."
+jump questionss
+"Dallan.":
+if Dallan_points >=1:
+scene cafsun
+show cat20
+show tiger20bored at left
+show wolf20 at right
+y s"Hey Dallan, mind a question?"
+d "Never, shoot ahead!"
+y "How's life like here as a leader?"
+y "I heard it's hard work."
+hide wolf20eat
+show wolf20sadsmile at right
+d "It is, especially for me."
+y s"I bet, you have a lot of members to take care of."
+d "That, and because of my limitations."
+y "I've seen how people gather around you, so it must be hard getting away from people being so popular, I get you."
+d "Yeah, that, among other limitations..."
+d "But the payoff is great!"
+t "Yeah, lucky... he's rich while still being a student..."
+d "I wouldn't say rich... just enough so I don't have to rely on my family while I'm here."
+a "Money and extra credit is one thing, but having eyes follow you around and heads turning everywhere you go must be exhausting."
+t "Aiden is not talking from experience, I just thought I'd clear that up for ya."
+a "If only there weren't so many witnesses..."
+"Even now, just sitting here and enjoying our meal, there are a bunch of students looking our way from time to time, mostly at Dallan."
+y simple"Does that bother you, Dallan?"
+d "I don't see the prying eyes."
+y "Must've taken a while to get that used to it."
+d "Fairly easy actually."
+hide wolf20sadsmile
+show wolf20eat at right
+"The first non-humble thing he said so far."
+"He has a hard time talking since his mouth is stuffed most of the time, so I'll just talk with someone else."
+jump questionss
+else:
+"I don't think I'm good enough friends with him to deserve answers to my questions..."
+"Maybe if I chose his brochure back then, or something."
+"I should try somebody else."
+jump questionss
+"That's about it.":
+jump afterquestionss
+label afterquestionss:
+scene cafsun
+show cat20simple
+show tiger20bored at left
+show wolf20simple at right
+"Now that he's no longer hungry, Dallan happily gives us some more juicy details about what happened today."
+d"So get this, a summoner entered the defender's headquarters by accident."
+a" Obviously they had to overreact, as always."
+d "But the guy wasn't just SOME guy, he was another recommended student, like you."
+d "Everyone was a little disappointed he didn't become a defender, but we already got one of those, so maybe it's for the best."
+a "Yeah, it is definitely for the best."
+hide cat20simple
+show cat21smug
+t "You're just salty that no recommended students chose your shard."
+hide tiger20bored
+show tiger20iritated at left
+a "And how many have you got, pipsqueak?"
+t "One."
+t "That Coal guy."
+hide tiger20iritated
+show tiger20bored at left
+a "I see... so there is still time..."
+"He glances at me for a moment, before returning to his leftovers."
+"Tate kept me a secret, probably doesn't want to stir problems, letting others know his Shard got two recommended students."
+un "Or he forgot you're technically a big deal."
+"That's another possibility, yes..."
+hide wolf20simple
+show wolf20 at right
+d "Speaking of first years, I heard tomorrow you two will have a little special assignment to do."
+y simple"Special?"
+t "The Sorcery auditions."
+y pf"Oh, right, I forgot about that."
+d "I'm sure you'll do great."
+d "I've known Tate for a long time, so I don't doubt he'll have no problems in there."
+a "And recommended students are impossible to fail."
+d "That's usually how it goes, yes."
+y awkward"Can't waaait..."
+un bored"You don't seem too excited."
+"Whaaat?"
+"Nooo..."
+"I'm super excited."
+un "Sure, because that wasn't awkward sarcasm in your voice and I'm totally not sensing panic when you hear the words 'auditions'."
+hide tiger20bored
+show tiger20blushside at left
+a "Hey, so, uhm, Cody."
+a "Tomorrow, I was thinking maybe you'd want, you know, before practice starts, or your auditions."
+hide cat21smug
+show cat21mad2
+hide wolf20
+show wolf20simple at right
+t "The angry cat stands up from his seat."
+hide tiger20blushside
+show tiger20simple at left
+show cat21mad2 at left3 with move
+show tiger20simple at left5 with move
+a "What?"
+a "Why are you narrating yourself?"
+t "And asks the dumb, annoying tiger."
+t "Are you trying to steal my partner?"
+a "P-partner?"
+"He looks at me a little shocked and confused."
+"Completely forgetting the 'dumb and annoying' comment, lucky for Tate."
+hide cat21mad2
+show cat21bored at left3
+t "Hunting partner."
+a "oh."
+hide tiger20simple
+show tiger20bored at left5
+show tiger20bored at left with move
+a "So what if I am?"
+a "I'm just trying to occupy his time with actual important stuff."
+t "Your dick ain't that important."
+show cat21bored at center with move
+hide tiger20bored
+show tiger20angryright at left
+d "oof."
+t "For your information, me and Cody have VERY important things to do tomorrow morning."
+a "Such as?"
+t "None of your business."
+t "Now, peasant."
+t "And Dallan."
+d "Hi."
+t "Clean this table up."
+t "I'm taking this spotted specimen with me, and we'll do unspeakable things to each other somewhere else."
+hide tiger20angryright
+show tiger20surprised at left
+"W-what is he talking about?"
+hide cat21bored with moveoutright
+"Tate picks me up by one arm and drags me along."
+"Aiden is, once again, stunned by his words, while Dallan just a tad oblivious."
+hide wolf20simple
+show wolf20ec at right
+d "Alright, don't get into too much trouble."
+hide tiger20surprised
+show tiger20angry at left
+a "HOLD ON NOW!"
+a "I AIN'T CLEANING YOUR FUCKING MESS!"
+a "COME BACK HERE!"
+stop music fadeout 3.0
+scene black with dissolve
+a "AND WHAT DO YOU MEAN BY 'THINGS'?!"
+a "HEY!"
+"We are now too far away for Aiden to start chasing."
+"I look back over my shoulder apologetically as I continue to be dragged along."
+"I manage to catch Aiden's face softening as our eyes meet."
+"Then he and Dallan pick up our trays and head for the kitchen."
+t "Don't be sorry for him."
+t "We had to assert dominance."
+y simple"Still, wasn't it a little mean?"
+y "The way we left like that?"
+t "I had to get you out before they asked about your powers."
+t "The conversation seemed to be going in that direction."
+t "You trust me, don't you?"
+y "Yeah."
+"With every ounce of my being, although that might be foolish to do."
+scene nightpark with longdissolve
+PM "guitar" fadein 3.0
+if refuse >=1:
+show cat20smile with moveinright
+t "Hey, Cody."
+t "Do you think Merina's done with her weird date thing?"
+y simple"It's not a 'weird date thing', it's just dinner."
+y "I'd say it's possible, we finished so why wouldn't they?"
+hide cat20smile
+show cat20bored
+t "Are they at that restaurant by the coast?"
+y "I believe so."
+t "Bleh, the fish place."
+jump tateasksmerina
+else:
+show cat20smile with moveinright
+t "Since today is Tuesday, Merina must have dinner with Oliver at that disgusting fish restaurant by the coast."
+t "So I'll sacrifice my dignity and step foot in that place for our sake."
+y simple"It seems a bit rude to interrupt them like that."
+t "They must be about done anyway, how long can someone possibly have dinner for?"
+jump tateasksmerina
+label tateasksmerina:
+scene nightpark
+show cat20smile
+t "Stay here, I'm going to ask them about our rooms and get our keys."
+t "Be back in a minute."
+y confused"If you're going to teleport, can't you just take me with you?"
+t "I already used my teleportation a lot today, if I take you with me, I'd be drained."
+y simple"Understandable, then I'll wait for you."
+y "Hopefully I won't end up sleeping on this bench."
+PL "teleport"
+show cat20teleport
+hide cat20smile with dissolve
+hide cat20teleport with dissolve
+"He gives me a final salute before the blue light makes him vanish."
+"Still can not believe I forgot to ask about my room..."
+"Good thing Tate is almost as airheaded as me."
+"I now realize how much distance we've covered by running from the cafeteria, enough to the middle of this secluded park."
+"It doesn't seem like a random location either, there is a single, illuminated bench by the sidewalk, surrounded by the occasional wild daisy through the grassy floor and flower filled bushes."
+y s"This is quite nice, actually."
+y smug"I wouldn't even mind sleeping here tonight."
+un pride"Well, I'm not sleeping in anything other than a soft bed."
+un "It's the least you can do for me."
+y confused"'The least I can do for you'?"
+y "Am I in your debt or something and didn't know?"
+un surprised"Wha-"
+un cry"But how could you ever deny me a basic need such as soft sheets?"
+un "I've been imprisoned for centuries!"
+un "Do you have no heart?"
+y bored"You are so dramatic."
+y "Besides, I was joking, I don't want to sleep with bugs swarming around."
+un relaxed"Phew~"
+"I take a seat on the bench and wait."
+"The night sky is brighter than expected, with no clouds in sight, it makes it easy for the stars and the moons to demonstrate their full potential."
+un simple"Are you afraid of the dark?"
+y pf"That would be such a creepy thing to say if you didn't have that squeaky little baby voice."
+un ang"I told you already... IT'S JUST HOW YOUR MIND IMAGINES IT!"
+un "IT'S NOT MY FAULT!"
+un bored"Damn, I can't have a normal conversation with you, can I?"
+y smug"Did we ever?"
+un "I'll be in the back of your mind for a while."
+un "Good luck being alone with your thoughts."
+un "Your...stupid, meaningless thoughts."
+"Scribbles is right, my mind can create some scary things on its own, and some stupid ones too."
+"Thankfully, I won't have to overthink too much, as a bright light appears in front of me again."
+PL "teleport"
+show cat20teleport with dissolve
+show cat20smug
+hide cat20teleport with dissolve
+t "I'm back!"
+hide cat20smug with dissolve
+show cat21bow with dissolve
+t "The cat says, bowing profoundly to the spotted feline in front of him, whom has been awaiting his return with a held breath."
+y "Thou art a most wondrous poet and gleek'r, I knoweth yond, but what news doth thee bringeth from lady Merina?"
+y"Wouldst thou beest so kind as to shareth thy inf'rmation with me, oh lief Tate."
+hide cat21bow with dissolve
+show cat21simple with dissolve
+t "Huh."
+t "And here I thought those guys from earlier were nerds."
+t "I also hate the fact that I understood you..."
+hide cat21simple
+show cat20smile
+y simple"Was Merina busy?"
+y "I really hope we didn't mess up their night."
+t "She was a little tipsy, flirting with the waiter, but I doubt I ruined anything."
+hide cat20smile
+show cat20ec
+t "Here's the tea."
+t "First off, we were placed in the same building!"
+y ec"That's awesome!"
+hide cat20ec
+show cat21smile
+t "Unfortunately, we are on different floors and wings, we'll still be pretty far away from each other."
+t "Now, I know what you're thinking."
+t "But Merina specified we won't get to change our rooms if either of our neighbors mysteriously disappear."
+y simple"I wasn't thinking that."
+hide cat21smile
+show cat21smile
+t "Shh, it's ok, I'm not judging you."
+t "I was thinking about it as well."
+hide cat21smile
+show cat21smile1
+t "Here's your lunch and dinner card."
+t "With this, we won't have to pay for meals, except breakfast, for some reason."
+y "Shoot, we didn't pay for dinner tonight... did we?"
+t "Don't worry about it, Aiden acts like a bitch sometimes, but he often pays for my meals."
+t "And Dallan does it without hesitation."
+y "Is it ok to take advantage of them like that?"
+hide cat21smile1
+show cat20angry
+t "Hey, they're rich!"
+t "Do you even know how much these leaders and vice leaders are being paid?"
+y "Uhm, I assume a lot?"
+t "A LOT!"
+hide cat20angry
+show cat21smug
+t "So no, I decided not to feel bad about it."
+un simple"I agree with him."
+un bored"Eat the rich, or make them buy you something to eat."
+t "Aaand here is your key card, room 72."
+t "Mine is 123."
+y s"Sweet, shall we go check them out?"
+t "Of course, but aren't you missing anything?"
+y confused"Missing?"
+t "Perhaps something personal and important people usually bring on trips?"
+y simple"I don't think-"
+y surprised"Wait."
+y "Damn it!"
+y worried"My luggage is still inside the academy."
+y "I gotta go get it."
+t "Don't bother, the meeting room where you left it is closed."
+hide cat21smug
+show cat21bow
+t "But worry not, oh thou fair maiden!"
+t "I shall bringeth it to thee!"
+hide cat21bow
+show cat21smug
+t "Ey? How'd I do? Did I sound all old and fancy?"
+y smug"It was pretty good, although you'd want to replace 'shall' with 'shalt' for the best effect."
+t "Sorry, I can't actually pretend to care anymore."
+t "I'll just teleport into the meeting room and get your bags sometime later."
+hide cat21smug with dissolve
+show catfly with dissolve
+t "Now let's get a move on."
+t "Hop back on!"
+y ec"'Hop' is slowly becoming my favorite word, I will not say no to another broom ride."
+scene chibitate25 with longdissolve
+"We soar up just enough to pass the rooftops of some nearby houses from the residential area, once past, the dorm buildings were easy to spot."
+"All of them were relatively close to one another, divided by either very tall trees or the occasional narrow street."
+stop music fadeout 3.0
+t "Let's see, bricks...number three...vines...number- ah, there it is."
+"We land in front of a six story building, made of diamond patterned bricks, with a reddish hue."
+"A wall of greenery partially covering two of its sides, with various plants and vines also trying to make their way up the front wall."
+"That's all I managed to observe, alongside the big number three on the front door, before Tate flings it open and drags me inside."
+PM "firstday" fadein 4.0
+scene dorm with longdissolve
+"The interior is very well furnished considering it's a common room, where anyone comes and goes as they please."
+"There were bookshelves filled with- you guessed it, magical items."
+"Oh, and some books too, here and there."
+"Tall pillars hold the spiral staircase I'm being rushed to climb, and numerous paintings decorate the walls besides the crystal powered lamps."
+scene dormhall with dissolve
+"As we get to the third floor, Tate finally slows down, but he still buzzes with excitement."
+show cat20smile with moveinleft
+"We stop in front of a door."
+"72."
+t "Here we are, this one is yours."
+t "Lets see how lucky you got."
+y simple"Aren't all dorm rooms the same?"
+"I fish out the card Tate gave me, and try to figure out how to use it."
+hide cat20smile
+show cat20simple
+t "Not even close, you should see Dallan's dorm, or Aiden's!"
+t "Those guys have a mansion inside a building."
+t "Merina's is legit just a penthouse."
+t "Kind of comes with the position."
+y smug"Then as unimportant first years with no achievements, we should be thankful we at least don't have roommates, huh?"
+hide cat20simple
+show cat21smug
+t "I wouldn't mind having a particular someone as a roommate."
+"My mind is a little too focused on how the hell this keycard works to respond to Tate's bold statement."
+t "It's new, you gotta peel off the protective seal."
+"Yep, he's right, a thin layer of plastic comes off after a short inspection."
+y bored"A regular key would've been less trouble."
+t "I'm pretty sure magic easily beats a regular key mechanism."
+y "You might be right."
+y "Wouldn't want unexpected guests in the middle of the night."
+scene dormroomnight with dissolve
+"I push open the door and try to find a light switch, just to find there is no lightbulb."
+y pf"wow..."
+show cat20smile with moveinleft
+"Tate ducks under my arm to get a good look inside."
+t "Not baaad, oh, and look, there's a door there, maybe there are more rooms, you're a 'special little guy' after all!"
+hide cat20smile with moveoutright
+"He invites himself in, spinning around while walking towards the other door, trying to see everything he can."
+"The room resembled my old bedroom, except that it was slightly bigger, with a nicer window but smaller bed."
+scene shower with dissolve
+"I follow the curious cat as he opens the second door."
+show cat21bored with moveinright
+"Annoyance can be seen on his face, as a plain bathroom comes into view, but this is fantastic news for me."
+"I have no need for more space than the one bedroom, and my own bathroom is a big win."
+"The lights work fine, but it looks like the shower is missing its shower head..."
+"I'm gonna need to bring up these missing objects to someone in charge."
+"But hey, at least I don't have to pay to stay here."
+hide cat21bored
+show cat20simple
+"Tate's ears suddenly perk up."
+t "I gotta go."
+y s"Hmm, what was that?"
+hide cat20simple
+show cat21scared
+t "Sorry, I can't stay anymore, nice dorm room, you're gonna have to come see mine sometime, but I seriously need to go, see you in the morning, sleep tight!"
+PL "teleport"
+show cat20teleport with dissolve
+hide cat21scared
+hide cat20teleport with dissolve
+"Before I can protest, he's gone."
+un sidee"Wow, this bathroom really bummed him out."
+y bored"Yeah, pretty sure that's not the reason."
+scene dormroomnight with dissolve
+y simple"He's just a weird one."
+y simple"There are a lot of 'maybes' and 'what ifs' to be thrown around when it comes to Tate, so I shouldn't bother."
+y "He said he'll tell me everything soon, and I trust him."
+jump tomyroom
+label tomyroom:
+y sleepy"*Yaaawn*"
+y "I'm super tired."
+y "Today was waaaay too socially tiring."
+un curious"Aren't you going to shower?"
+y "I would, but all the spare clothes are in my luggage."
+y "Actually, it's pretty warm in here, I'll just sleep naked, and hopefully Tate comes back with my stuff in the morning."
+y "It would've been pretty nice if he had a phone so I can text him about it..."
+"I take off my tie and unbutton my shirt, feeling the fur on my chest along the way."
+"Rough, coarse, dusty."
+y "Eh, who am I kidding? I feel all dirty and sticky."
+PL "shower2" volume 0.2
+scene shower with dissolve
+"I decide not to be a filthy little guy today, and hop in the shower, headless as it is."
+"At least the water is hot, even if it feels like being hosed down."
+"Bathroom appliances are included too, even if they're not my favorite brands."
+if dinner>=1:
+menu:
+"As tired as I am, here, under the hot water, I can't help but think about..."
+"Oliver.":
+$ Ollie_points +=1
+"Ollie..."
+"That mouse sure lives in my head rent free as of today."
+"Something about him makes me go wild."
+"That might be an overstatement, but still, while around him, I feel my instincts come out, making me want to chase him, grope him, pin him down or bend him over."
+"That petite figure, so easy to pick up."
+"And surprisingly, I get the same feelings thinking about the roles being reversed."
+"All in all, I suppose it boils down to having the hots for him."
+un bored"A seveeeeere case of the hots, I dare say."
+un "But I can't blame you."
+un "The shy types were always fun to break in, back in my days."
+jump showercum
+"Merina.":
+"Merina..."
+$ Merina_points +=1
+"I know it's very ironic to say this, but her foxy persona, the way she moves so casually yet seductively is enough to make anyone drool over her."
+"A perfect contrast of sexiness and beauty, and despite all that, her confidence gives off hints of innocence."
+"As intimidatingly inferior she makes me feel with her mere presence, I would risk it all for a night with her."
+"My fingers through her silky hair, or her fingers in mine, doesn't matter, as long as I get to be inside her, at the end of the day."
+un bored"She would absolutely be the one pegging you, and you'd love it."
+un "Whore."
+jump showercum
+"Tate.":
+$ Tate_points +=1
+"Even if I chose to not go on that adventure with him, he keeps popping in my mind."
+"Athletic, lithe body, with the belly always exposed, pants worn a little lower than he's supposed to, he knows what he's doing."
+"And it's working better than he imagines."
+"My imagination goes a little wild, images of him flashing on and off."
+"He's bouncing up and down while I relax on my back, his hands intertwined with mine."
+"Then he's holding my face, making me look him in the eyes as he's thrusting with a smirk."
+"Now he's clenching the bed sheets as my whole weight stands on top of him."
+un "The whole thirteen pounds of skin and bone..."
+un "Actually, he's kind of muscular for someone of his size, I'll give him that."
+"It might be wrong to think this way about him, since we literally met today, but don't you ever see someone so fine just casually walking down the street, that you can't help but fantasize about them for weeks on end?"
+jump showercum
+else:
+$ Tate_points +=1
+"As tired as I am, here, under the hot water, I can't help but think about Tate..."
+"My new feline friend that loves to tease, because he probably has a hunch about how that body of his makes me feel..."
+"Athletic, lithe body, with the belly always exposed, he knows what he's doing."
+"And it's working better than he thinks."
+"My imagination goes a little wild, explicit images of him and I flashing on and off."
+"At first, he's bouncing up and down while I relax on my back, his hands intertwined with mine."
+"Then he's holding my chin up, making me look him in the eyes as he's thrusting with a smirk."
+"Now he's clenching the bed sheets, eyes rolled back as my whole weight stands on top of him."
+un bored"The whole thirteen pounds of skin and bone..."
+"I hope these things can come at least close to reality, In the future."
+"No matter how long that might take."
+jump showercum
+label showercum:
+stop music fadeout 3.0
+stop sound fadeout 1.0
+scene black with dissolve
+"Needless to say, this erection of mine did not last long with the vivid images popping in."
+"With a sigh of satisfaction, I step out of the shower."
+"Down the drain goes the only evidence of the lewd thoughts I had."
+scene dormroomnight with dissolve
+PM "nightsounds" volume 0.3
+"I drag my legs to the bed after a quick drying, and flop on it, ready to dream."
+un curious"Just like that?"
+un "Legs spread, ass out, no covers?"
+"*Muffled noises*"
+un eyeroll"Suit yourself."
+un bored"Maybe I'll experience my first cold in...ever."
+un "It could be fun."
+scene black with longdissolve
+stop music fadeout 2.0
+"."
+"..."
+"....."
+scene snowdreambg with longdissolve
+PM "blizzard"
+un simple"Huh, what is this?"
+un "I don't think I've seen this part of your brain before."
+un "Hey."
+un "Hey, mortal."
+un bored"Hmm."
+un "I suppose he's still asleep."
+un simple"Oh! Could this be?"
+un "He's dreaming."
+un "Ooh, what's that?"
+un surprised"What's that other thing?"
+un suspicious"Is that a person?"
+un simple"This is pretty interesting."
+un "."
+un bored"..."
+un "~...~"
+un bored "*hummm~*"
+un "..."
+un "*lip smack* *lip smack*"
+un sidee "hm..."
+un "Snow..."
+un "....."
+un "The silence is a bit suffocating, not gonna lie."
+un bored"All of these new images would usually be narrated by you, but since your mind is constructing this dream, it's a little busy at the moment."
+un "I might as well try to do it in your place, maybe it's fun."
+un "Why else would you do it all day long?"
+un "The secret is to say every word with the confidence of a God, even if you have no idea what is happening."
+scene snow1 with longdissolve
+un pride"*cough cough*"
+un simple"We find ourselves in the middle of a winter night, the town's road being covered by about a foot worth of snow, the wind is blowing hard enough to mimic a snowstorm by lifting the outermost layer of snowflakes, carrying it around with intense, irregular movements."
+un "I'm assuming this scenery is here because you decided to go to sleep without a blanket like a fucking moron, and now you're cold as hell."
+scene snow2 with dissolve
+scene CGc49
+un "A shot of a foot, dramatically stepping in the snow, is presented in this frame."
+un "The foot belongs to a small, cloaked figure, which struggles to move through the thick, white blanket, ready to pass out at any moment."
+un "The wind is strong enough to not only take the cloak away flying at the first opportunity, but their whole body with it, toying with them like a puppet."
+un "A sad, dramatic scenery."
+un "Then-"
+scene black with dissolve
+stop music
+un suspicious"huh?"
+un simple"What's happening?"
+un squint"What? That's it?"
+un "What kind of fucking dream was that?"
+un ang"That made no sense!"
+un "Who dreams only the beginning of a story?"
+PM "knocking" volume 0.2
+un bored"I'm disappointed, to say the least."
+un curious"And what's with this knocking?!"
+scene dormroomnighttate2 with llongdissolve
+show blink with dissolve
+"I wake up to the sound of knocking in the middle of the night."
+un simple"Oh, you're up."
+"I slowly open my eyes and regain my senses."
+"A cold feeling surges through me."
+"The chilled sheets don't help much, pressed against my stomach, face, thighs and... dick?"
+PM "knocking" volume 0.6
+"Right, I'm naked."
+"The knocking becomes faster and louder, signaling impatience."
+y nakedasleep"Who in the hell...?"
+y "It's coming from the window?"
+y "Aren't I on the third floor?"
+PM "nightsounds" volume 0.5
+scene dormroomnighttate with dissolve
+"The sleep rubs away, replaced by confusion and curiosity."
+"A figure stands... no, floats outside my window."
+y nakedblush"*Gasp*, Tate!"
+y "Wait."
+"His eyes are fixed on my uncovered butt, sprawled on the bed."
+"Thankfully the parts that really matter are covered by my tail, still, that doesn't stop me from panicking, reaching for the blanket, instantly becoming a cocoon of shame."
+t "I'M TELEPORTING INSIDE!"
+PM "sweetwind" fadein 3.0 volume 0.1
+scene dormroomnight with dissolve
+PL "teleport"
+show cat20teleport with dissolve
+show cat20smug
+hide cat20teleport with dissolve
+"The next second the purple cat is at the foot of my bed, smiling widely."
+"I'm not sure if I should be happy to see him, mad he woke me up, or outright terrified by his presence here, so I stay quiet, staring with a judging expression."
+t "I brought your luggage."
+y nakedblush2"Thanks?"
+y "Could...could that not have waited until morning?"
+y "What time is it?"
+t "It's 'get out of bed and come with me right now' o'clock."
+"I would argue, or at least ask more questions, but I doubt I'll end up going back to sleep in any case."
+y nakedbored"Damn it..."
+y "Fine, let me get dressed."
+t "Hurry up."
+y "..."
+y "Well?"
+t "Well?"
+y nakedangry"Turn around!"
+y "Or go in the other room."
+t "I already saw everything there is to see from the window, you don't have to be shy."
+y "I am not changing in front of you!"
+hide cat20smug
+show cat21bored
+t "Ughhhh, can't watch a good show nowadays without being shunned."
+hide cat21bored with moveoutright
+"He walks into the bathroom and closes the door."
+"I pick out some clothes from my luggage and get started."
+"I have multiple pairs of the same jeans, shirt and tie, because why would I change perfection?"
+"Except that this time, I put on some nicer underwear, just in case..."
+un bored"I admit that you have surprisingly high chances of getting laid."
+"You think so?"
+un eyeroll"Absolutely, most of these people are hornier than me!"
+un "And I'm a lust demon!"
+t "Are you done yet?"
+t "You have like four things to put on, it can't be that complicated, unless...*gasp*!"
+t "Are you hinting you need my help to get dressed?"
+t "Well, if you insist!"
+show cat20smug with moveinright
+"He bursts through the door, face dropping when he sees me pinning the last shirt button."
+hide cat20smug
+show cat21bored
+y smug"A little late."
+t "Too bad."
+t "At least now we can go."
+hide cat21bored with dissolve
+show catfly with dissolve
+t "Get on, we don't have time!"
+"Goodbye sweet bed, my new, weird and hot friend needs me."
+jump flytoegg
+File: alvy
+ alvy
+label alvy:
+menu:
+"Looks like you already completed day 1 of Alvy's route, jump to day 2?"
+"Yes.":
+jump alvyday2
+"No.":
+pass
+show horse
+Y hurt2"I’m sorry I…"
+"What just happened to me…?"
+y"What was the question again?"
+y "I think I’m having a migraine."
+show horse ecclose
+th "That’s alright, it wasn’t important."
+hide horse ecclose with moveoutright
+q "He walks over to his desk with idle, lackadaisical movement, and the slightest forced smile on the side of his mouth."
+th "If I may ask, who do you plan on spending time with now?"
+th "I wouldn’t want to appear nosy, but it is a question I just can’t shun, for whatever reason."
+y smileworry"I do have someone in mind I’d like to meet for a little apology. I believe we met on the wrong foot earlier."
+y simple"But I’m not sure if he’d want to ‘spend time’ with someone like me."
+show horse with moveinright
+q "He turns around, and with rapid steps closes the distance. You feel threatened only for half a second as he stops in front of you."
+q "From the drawer you realized he retrieved a pill, which he places in the palm of his hand as he waits."
+th "For the headache."
+y sadsmile"Thank you."
+y "Uhmm, what about-"
+q "You hesitate for a second looking around, but the horse is ready to ease your worry."
+show waterglass with dissolve
+q "He summons a glass of water from his earring."
+th "Didn’t forget."
+y shoked"Summoned water!"
+y "This is gonna be interesting."
+hide waterglass with moveoutbottom
+q "You pop the pill in your mouth and take a big sip of the water."
+q "You deduce that it… tastes like water."
+q "A trail of blue smoke escapes through your nostrils."
+y "Just enough to wash down a pill but not enough to satiate thirst, it disappears right back into the crystal."
+show horse smug
+th "Would you look at that, you know a thing or two about summoning after all."
+"Did I… ever say I don’t?"
+"I mean I don’t, but I didn’t say it, did I?"
+un bored"You just give off ‘simple-minded individual‘."
+"Can’t be so simple minded if I can resist mind control."
+un pride"Your head is so empty my magic had nothing to anchor to, the only explanation I can fathom."
+"Cope harder."
+un suspicious"Suck my dick harder."
+"If you’re offering-"
+un curious"What?"
+th "In any case, as expected..."
+th "I had a feeling that’s what you’ll say."
+show horse ecclose
+th "Don’t let me stop you."
+th "I have a lot of paperwork to do still."
+show horse smug
+th "But don’t think you’ve escaped my eye just yet, heh."
+y awkward"Of course, recommended student and all, haha."
+q "He holds your gaze with half closed eyes, in silence and undisturbed as you chuckle awkwardly."
+y "W-well."
+y "Catch you later, alligator!"
+scene hallway3 with llongdissolve
+q "You walk backwards doing finger guns at him… because that surely was the best way to end the encounter."
+q "The door closes behind you slowly with a creak, like it got second hand embarrassment from what you just did."
+y angry"It’s not MY fault, ok?! I’m not good in social situations, you should know that."
+un bored"I know that all toooo well."
+un sidee"Even so, I’m impressed by your ability to refuse him in the first place."
+un "I thought you liked him-"
+un suspicious"Scratch that, I thought you were drooling over him."
+un "Is he not one of the reasons you chose this shard?"
+y simple"Not really. He’s hot, for sure, but no, I have other people in mind for romance."
+un eyeroll"Like the three idiots?"
+y s"They are all possibilities still, yes."
+un bored"Could you explain to me again where we’re going then? I was not really paying attention, with narrating and all."
+y ec"Speaking of, your narration has already gotten much better! And it’s been less than an hour."
+y smug"Practice makes perfect? Who needs practice when you’re such a natural, eh?"
+un sidee"Yeah… no practice at all, all natural."
+y bored"Not the reaction I was expecting from a once in a blue moon compliment but ok."
+un bored"Maybe with some conditioning it will become a consistent thing."
+y "Only if it’s reciprocated."
+un "Pass."
+y pf"Expected."
+un ang"Now answer my previous question."
+y smug"Where’s the magic word?"
+un bored"Abracadabra, bitch."
+y "Close enough."
+stop music fadeout 2.0
+scene chibibg
+show chibialone5
+with dissolve
+y simple"So, Therium..."
+PM "chibitherium"
+y "He did strike me as someone I’d like to know better at first… but there is a certain someone that grabbed me by my wrist and yanked me even harder than him."
+un bored"What even is that analogy?"
+y bored"I’m talking about Alvy."
+y sadsmile"He reminds me of… me."
+un tease"Scrawny, timid and pathetic looking?"
+y bored"A lone and lost recommended student…"
+un simple"So we’re really going after him now?"
+un eyeroll"Aghh, you’re making the worst possible choices."
+un suspicious"Why can’t you just be normal and go for the popular leader wolf, or the autistic cat, or the bipolar tiger?"
+y "Do you not like Alvy already?"
+un bored"At least he’s better than the horse, but no, not really."
+un sidee"I’d rather you just-"
+un "Just…"
+y "Just what? Not choose anyone?"
+un "Is that not an option?"
+un suspicious"Is it really so much to ask to not be a slut on the first day of school?!"
+y worried"I know there is nobody that fits your acquired taste in this world, but can’t you at least give them a chance?"
+y pf"Judging a book by its cover is bad."
+un bored"If people want a chance from me they better not give me a reason to hate them from the start."
+un pride"If your ‘cover’ is dirty I’ll forever think of you as inferior."
+y simple"I was dirty when we met."
+un "Touche."
+y bored"…"
+y pf"Continuing my previous explanation-"
+y simple"I need to apologize for acting like a lunatic."
+y worried"Besides, we left him alone right after we met that creepy thing, what if it got him?"
+un simple"The cloaked figure?"
+un bored"For all we know, that could’ve been the Tooth Fairy."
+y bored"So someone who breaks in and steals teeth… very reassuring."
+un "At least has the decency to leave a couple of coins in exchange."
+y "Not a very fair exchange."
+un "Do you even have a plan to find him? Or will you jump straight to begging for my help again?"
+y simple"I haven’t asked for your help that much already, have I?"
+un "Eh, might be misremembering, considering how pathetic you are."
+un "And you’ve been wandering around and talking to yourself for over ten minutes without a destination or plan in mind."
+y "When you put it like that..."
+y awkward1"I could very much use a tiiiny bit of help."
+un eyeroll"Ughh, fine... just cause I’m bored and it seems like I’m not changing your mind soon."
+y ec"Thank youuu!"
+un simple"…"
+hide chibialone5
+show chibialone2
+with dissolve
+y"…"
+un squint"…"
+y simple"W-wait…"
